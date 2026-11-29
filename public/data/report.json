@@ -1,58 +1,128 @@
 {
   "schemaVersion": 2,
   "baseline": false,
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "periodStart": "2026-11-28",
-  "periodEnd": "2026-11-28",
+  "periodEnd": "2026-11-29",
   "summary": {
     "newModels": 0,
     "newNotableReleases": 0,
     "becameFree": 0,
     "noLongerFree": 0,
-    "priceChanges": 5,
+    "priceChanges": 6,
     "availabilityAdded": 0,
-    "availabilityRemoved": 0,
+    "availabilityRemoved": 1,
     "newOpenModels": 0,
     "deprecations": 0,
     "historicalChanges": 0,
     "modelUpdates": 0,
     "modelRemovals": 0,
-    "availabilityUpdates": 5
+    "availabilityUpdates": 6
   },
   "highlights": [
     {
-      "id": "change:1494528c786eb498c223fb85:pricing",
+      "id": "change:0d4957744f3a1cc518c4ad7e:pricing",
+      "level": "fact",
+      "text": "MiniMax: MiniMax M3.1 Flash's token pricing changed on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:53c9c971192921dc837dd9a7:pricing",
       "level": "fact",
       "text": "MoonshotAI: Kimi K3.1 Pro's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:c7c2e5cd487da0805674738f:pricing",
+      "id": "change:948b3ff1db5595c169f16a37:pricing",
       "level": "fact",
-      "text": "NVIDIA: Nemotron 3 Ultra's token pricing changed on openrouter.",
+      "text": "OpenAI: gpt-oss-20b's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:f09e70802e362239c7a1f2ce:pricing",
+      "id": "change:a09b6de4e490c4662492f019:pricing",
       "level": "fact",
       "text": "Qwen: Qwen3.5-9B's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:56b1c874b02e1c3a0799115e:pricing",
+      "id": "change:6bdc836baf3142493ebda7ef:pricing",
       "level": "fact",
       "text": "Tencent: Hy3's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:db73be4a929da85067cd9470:pricing",
+      "id": "change:653892291354d50a038aeaf6:pricing",
       "level": "fact",
       "text": "Tencent: Hy4 preview's token pricing changed on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:a5a0a99c137fab496d9eb928",
+      "level": "fact",
+      "text": "MoonshotAI: Kimi K2 0711 is no longer listed as available on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     }
   ],
   "modelChanges": [],
   "availabilityChanges": [
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:minimax/minimax-m3.1-flash",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.0075,
+          "currency": "USD",
+          "input": 0.075,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:minimax/minimax-m3.1-flash",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:0d4957744f3a1cc518c4ad7e"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:moonshotai/kimi-k2",
+      "operation": "updated",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "available"
+      },
+      "after": {
+        "status": "removed"
+      },
+      "type": "availability_removed",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:moonshotai/kimi-k2",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:a5a0a99c137fab496d9eb928"
+    },
     {
       "dataset": "availability",
       "entityId": "openrouter:moonshotai/kimi-k3.1-pro",
@@ -61,15 +131,6 @@
         "pricing"
       ],
       "before": {
-        "pricing": {
-          "cachedInput": 0.19999999999999998,
-          "currency": "USD",
-          "input": 0.2403,
-          "output": 8.402299999999999,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
         "pricing": {
           "cachedInput": 0.19999999999999998,
           "currency": "USD",
@@ -78,50 +139,59 @@
           "unit": "1M tokens"
         }
       },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.18,
+          "currency": "USD",
+          "input": 0.253,
+          "output": 8.8,
+          "unit": "1M tokens"
+        }
+      },
       "type": "availability_updated",
-      "date": "2026-11-28",
-      "observedAt": "2026-11-28",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
       "modelId": "openrouter:moonshotai/kimi-k3.1-pro",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:1494528c786eb498c223fb85"
+      "id": "change:53c9c971192921dc837dd9a7"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:nvidia/nemotron-3-ultra-550b-a55b",
+      "entityId": "openrouter:openai/gpt-oss-20b",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.09999999999999999,
+          "cachedInput": 0.03,
           "currency": "USD",
-          "input": 0.5,
-          "output": 2.2,
+          "input": 0.03,
+          "output": 0.13,
           "unit": "1M tokens"
         }
       },
       "after": {
         "pricing": {
-          "cachedInput": 0.09999999999999999,
+          "cachedInput": 0.0375,
           "currency": "USD",
-          "input": 0.5,
-          "output": 2.1500000000000004,
+          "input": 0.075,
+          "output": 0.3,
           "unit": "1M tokens"
         }
       },
       "type": "availability_updated",
-      "date": "2026-11-28",
-      "observedAt": "2026-11-28",
-      "modelId": "openrouter:nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:openai/gpt-oss-20b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:c7c2e5cd487da0805674738f"
+      "id": "change:948b3ff1db5595c169f16a37"
     },
     {
       "dataset": "availability",
@@ -132,15 +202,6 @@
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.0765,
-          "currency": "USD",
-          "input": 0.08499999999999999,
-          "output": 0.125,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
           "cachedInput": 0.06899999999999999,
           "currency": "USD",
           "input": 0.077,
@@ -148,15 +209,24 @@
           "unit": "1M tokens"
         }
       },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.0765,
+          "currency": "USD",
+          "input": 0.08499999999999999,
+          "output": 0.125,
+          "unit": "1M tokens"
+        }
+      },
       "type": "availability_updated",
-      "date": "2026-11-28",
-      "observedAt": "2026-11-28",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
       "modelId": "openrouter:qwen/qwen3.5-9b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:f09e70802e362239c7a1f2ce"
+      "id": "change:a09b6de4e490c4662492f019"
     },
     {
       "dataset": "availability",
@@ -167,15 +237,6 @@
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.032999999999999995,
-          "currency": "USD",
-          "input": 0.13199999999999998,
-          "output": 0.5279999999999999,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
           "cachedInput": 0.020625,
           "currency": "USD",
           "input": 0.0825,
@@ -183,15 +244,24 @@
           "unit": "1M tokens"
         }
       },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.032999999999999995,
+          "currency": "USD",
+          "input": 0.13199999999999998,
+          "output": 0.5279999999999999,
+          "unit": "1M tokens"
+        }
+      },
       "type": "availability_updated",
-      "date": "2026-11-28",
-      "observedAt": "2026-11-28",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
       "modelId": "openrouter:tencent/hy3",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:56b1c874b02e1c3a0799115e"
+      "id": "change:6bdc836baf3142493ebda7ef"
     },
     {
       "dataset": "availability",
@@ -202,15 +272,6 @@
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.041999999999999996,
-          "currency": "USD",
-          "input": 0.834,
-          "output": 2.501,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
           "cachedInput": 0.0378,
           "currency": "USD",
           "input": 0.7505999999999999,
@@ -218,18 +279,58 @@
           "unit": "1M tokens"
         }
       },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.041999999999999996,
+          "currency": "USD",
+          "input": 0.834,
+          "output": 2.501,
+          "unit": "1M tokens"
+        }
+      },
       "type": "availability_updated",
-      "date": "2026-11-28",
-      "observedAt": "2026-11-28",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
       "modelId": "openrouter:tencent/hy4-preview",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:db73be4a929da85067cd9470"
+      "id": "change:653892291354d50a038aeaf6"
     }
   ],
   "pricingChanges": [
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:minimax/minimax-m3.1-flash",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "cachedInput": 0.0075,
+        "currency": "USD",
+        "input": 0.075,
+        "output": 0.3,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.015,
+        "currency": "USD",
+        "input": 0.15,
+        "output": 0.6,
+        "unit": "1M tokens"
+      },
+      "type": "price_change",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:minimax/minimax-m3.1-flash",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:0d4957744f3a1cc518c4ad7e:pricing"
+    },
     {
       "dataset": "availability",
       "entityId": "openrouter:moonshotai/kimi-k3.1-pro",
@@ -241,56 +342,56 @@
         "cachedInput": 0.19999999999999998,
         "currency": "USD",
         "input": 0.2403,
-        "output": 8.402299999999999,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.19999999999999998,
-        "currency": "USD",
-        "input": 0.2403,
         "output": 8.1523,
         "unit": "1M tokens"
       },
+      "after": {
+        "cachedInput": 0.18,
+        "currency": "USD",
+        "input": 0.253,
+        "output": 8.8,
+        "unit": "1M tokens"
+      },
       "type": "price_change",
-      "date": "2026-11-28",
-      "observedAt": "2026-11-28",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
       "modelId": "openrouter:moonshotai/kimi-k3.1-pro",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:1494528c786eb498c223fb85:pricing"
+      "id": "change:53c9c971192921dc837dd9a7:pricing"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:nvidia/nemotron-3-ultra-550b-a55b",
+      "entityId": "openrouter:openai/gpt-oss-20b",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.09999999999999999,
+        "cachedInput": 0.03,
         "currency": "USD",
-        "input": 0.5,
-        "output": 2.2,
+        "input": 0.03,
+        "output": 0.13,
         "unit": "1M tokens"
       },
       "after": {
-        "cachedInput": 0.09999999999999999,
+        "cachedInput": 0.0375,
         "currency": "USD",
-        "input": 0.5,
-        "output": 2.1500000000000004,
+        "input": 0.075,
+        "output": 0.3,
         "unit": "1M tokens"
       },
       "type": "price_change",
-      "date": "2026-11-28",
-      "observedAt": "2026-11-28",
-      "modelId": "openrouter:nvidia/nemotron-3-ultra-550b-a55b",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:openai/gpt-oss-20b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:c7c2e5cd487da0805674738f:pricing"
+      "id": "change:948b3ff1db5595c169f16a37:pricing"
     },
     {
       "dataset": "availability",
@@ -300,28 +401,28 @@
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.0765,
-        "currency": "USD",
-        "input": 0.08499999999999999,
-        "output": 0.125,
-        "unit": "1M tokens"
-      },
-      "after": {
         "cachedInput": 0.06899999999999999,
         "currency": "USD",
         "input": 0.077,
         "output": 0.113,
         "unit": "1M tokens"
       },
+      "after": {
+        "cachedInput": 0.0765,
+        "currency": "USD",
+        "input": 0.08499999999999999,
+        "output": 0.125,
+        "unit": "1M tokens"
+      },
       "type": "price_change",
-      "date": "2026-11-28",
-      "observedAt": "2026-11-28",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
       "modelId": "openrouter:qwen/qwen3.5-9b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:f09e70802e362239c7a1f2ce:pricing"
+      "id": "change:a09b6de4e490c4662492f019:pricing"
     },
     {
       "dataset": "availability",
@@ -331,28 +432,28 @@
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.032999999999999995,
-        "currency": "USD",
-        "input": 0.13199999999999998,
-        "output": 0.5279999999999999,
-        "unit": "1M tokens"
-      },
-      "after": {
         "cachedInput": 0.020625,
         "currency": "USD",
         "input": 0.0825,
         "output": 0.33,
         "unit": "1M tokens"
       },
+      "after": {
+        "cachedInput": 0.032999999999999995,
+        "currency": "USD",
+        "input": 0.13199999999999998,
+        "output": 0.5279999999999999,
+        "unit": "1M tokens"
+      },
       "type": "price_change",
-      "date": "2026-11-28",
-      "observedAt": "2026-11-28",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
       "modelId": "openrouter:tencent/hy3",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:56b1c874b02e1c3a0799115e:pricing"
+      "id": "change:6bdc836baf3142493ebda7ef:pricing"
     },
     {
       "dataset": "availability",
@@ -362,28 +463,28 @@
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.041999999999999996,
-        "currency": "USD",
-        "input": 0.834,
-        "output": 2.501,
-        "unit": "1M tokens"
-      },
-      "after": {
         "cachedInput": 0.0378,
         "currency": "USD",
         "input": 0.7505999999999999,
         "output": 2.2509,
         "unit": "1M tokens"
       },
+      "after": {
+        "cachedInput": 0.041999999999999996,
+        "currency": "USD",
+        "input": 0.834,
+        "output": 2.501,
+        "unit": "1M tokens"
+      },
       "type": "price_change",
-      "date": "2026-11-28",
-      "observedAt": "2026-11-28",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
       "modelId": "openrouter:tencent/hy4-preview",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:db73be4a929da85067cd9470:pricing"
+      "id": "change:653892291354d50a038aeaf6:pricing"
     }
   ],
   "openModelChanges": [],
@@ -183058,6 +183159,239 @@
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
       "id": "change:db73be4a929da85067cd9470"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:minimax/minimax-m3.1-flash",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.0075,
+          "currency": "USD",
+          "input": 0.075,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:minimax/minimax-m3.1-flash",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:0d4957744f3a1cc518c4ad7e"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:moonshotai/kimi-k2",
+      "operation": "updated",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "available"
+      },
+      "after": {
+        "status": "removed"
+      },
+      "type": "availability_removed",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:moonshotai/kimi-k2",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:a5a0a99c137fab496d9eb928"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:moonshotai/kimi-k3.1-pro",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.19999999999999998,
+          "currency": "USD",
+          "input": 0.2403,
+          "output": 8.1523,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.18,
+          "currency": "USD",
+          "input": 0.253,
+          "output": 8.8,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:moonshotai/kimi-k3.1-pro",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:53c9c971192921dc837dd9a7"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:openai/gpt-oss-20b",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.03,
+          "currency": "USD",
+          "input": 0.03,
+          "output": 0.13,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.0375,
+          "currency": "USD",
+          "input": 0.075,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:openai/gpt-oss-20b",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:948b3ff1db5595c169f16a37"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3.5-9b",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.06899999999999999,
+          "currency": "USD",
+          "input": 0.077,
+          "output": 0.113,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.0765,
+          "currency": "USD",
+          "input": 0.08499999999999999,
+          "output": 0.125,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:qwen/qwen3.5-9b",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:a09b6de4e490c4662492f019"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:tencent/hy3",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.020625,
+          "currency": "USD",
+          "input": 0.0825,
+          "output": 0.33,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.032999999999999995,
+          "currency": "USD",
+          "input": 0.13199999999999998,
+          "output": 0.5279999999999999,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:tencent/hy3",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:6bdc836baf3142493ebda7ef"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:tencent/hy4-preview",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.0378,
+          "currency": "USD",
+          "input": 0.7505999999999999,
+          "output": 2.2509,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.041999999999999996,
+          "currency": "USD",
+          "input": 0.834,
+          "output": 2.501,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-11-29",
+      "observedAt": "2026-11-29",
+      "modelId": "openrouter:tencent/hy4-preview",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:653892291354d50a038aeaf6"
     }
   ],
   "watchlist": [
@@ -183095,16 +183429,16 @@
     }
   ],
   "health": {
-    "checkedAt": "2026-11-28",
+    "checkedAt": "2026-11-29",
     "sources": 25,
     "failedSources": 9
   },
   "snapshot": {
     "trackedModels": 1025,
     "canonicalModels": 920,
-    "availableEndpoints": 501,
+    "availableEndpoints": 500,
     "freeEndpoints": 13,
-    "paidEndpoints": 458,
+    "paidEndpoints": 457,
     "openModels": 101,
     "openSource": 94,
     "openWeights": 7,
