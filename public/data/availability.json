@@ -6939,9 +6939,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.045599999999999995,
-      "output": 0.27,
-      "cachedInput": 0.035,
+      "input": 0.04532,
+      "output": 0.13596,
+      "cachedInput": 0.001442,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -7071,6 +7071,43 @@
       }
     ],
     "firstSeen": "2026-09-18",
+    "lastChecked": "2026-11-30",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:~moonshotai/kimi-pro-latest",
+    "modelId": "openrouter:~moonshotai/kimi-pro-latest",
+    "provider": "openrouter",
+    "providerModelId": "~moonshotai/kimi-pro-latest",
+    "status": "available",
+    "free": false,
+    "context": 1048576,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "pricing": {
+      "input": 0.2403,
+      "output": 8.1523,
+      "cachedInput": 0.19999999999999998,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-11-30"
+      }
+    ],
+    "firstSeen": "2026-11-30",
     "lastChecked": "2026-11-30",
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
@@ -10396,8 +10433,8 @@
       "text"
     ],
     "pricing": {
-      "input": 0.888188,
-      "output": 1.5069,
+      "input": 0.821372,
+      "output": 1.5393000000000001,
       "cachedInput": 0.19999999999999998,
       "cachedOutput": null,
       "currency": "USD",
@@ -10539,9 +10576,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.3,
-      "output": 1.2,
-      "cachedInput": 0.006,
+      "input": 0.15,
+      "output": 0.6,
+      "cachedInput": 0.003,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -12516,9 +12553,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.0675,
-      "output": 0.22499999999999998,
-      "cachedInput": 0.0375,
+      "input": 0.09,
+      "output": 0.3,
+      "cachedInput": 0.049999999999999996,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -13194,7 +13231,7 @@
     "modelId": "openrouter:inclusionai/ling-3.0-tiny",
     "provider": "openrouter",
     "providerModelId": "inclusionai/ling-3.0-tiny",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 262144,
     "reasoning": true,
@@ -13222,7 +13259,8 @@
     ],
     "firstSeen": "2026-11-05",
     "lastChecked": "2026-11-30",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-11-30"
   },
   {
     "id": "openrouter:inclusionai/ling-3.1-flash",
@@ -16175,9 +16213,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.6,
-      "output": 3,
-      "cachedInput": 0.12,
+      "input": 0.63,
+      "output": 3.5,
+      "cachedInput": 0.15,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -23566,9 +23604,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.077,
-      "output": 0.113,
-      "cachedInput": 0.06899999999999999,
+      "input": 0.08499999999999999,
+      "output": 0.125,
+      "cachedInput": 0.0765,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -27513,7 +27551,7 @@
     "modelId": "openrouter:z-ai/glm-5.2:batch",
     "provider": "openrouter",
     "providerModelId": "z-ai/glm-5.2:batch",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 1048576,
     "reasoning": true,
@@ -27541,7 +27579,8 @@
     ],
     "firstSeen": "2026-09-18",
     "lastChecked": "2026-11-30",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-11-30"
   },
   {
     "id": "openrouter:z-ai/glm-5.2:free",
@@ -27631,9 +27670,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.105,
-      "output": 0.33999999999999997,
-      "cachedInput": 0.02,
+      "input": 0.0356,
+      "output": 0.08149999999999999,
+      "cachedInput": 0.03,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
