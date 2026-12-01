@@ -7246,6 +7246,63 @@
         "openrouter:inclusionai/ling-3.0-tiny",
         "openrouter:z-ai/glm-5.2:batch"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "provider": "opencode",
+      "available": 109,
+      "free": 11,
+      "paid": 76,
+      "unknown": 22,
+      "baseline": false,
+      "upsert": [],
+      "removed": [
+        "opencode:kimi-k2.7-code"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "provider": "openrouter",
+      "available": 472,
+      "free": 13,
+      "paid": 451,
+      "unknown": 8,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "openrouter:~google/gemini-carbon-latest",
+          "modelId": "openrouter:~google/gemini-carbon-latest",
+          "free": false
+        },
+        {
+          "id": "openrouter:~google/gemini-hydrogen-latest",
+          "modelId": "openrouter:~google/gemini-hydrogen-latest",
+          "free": false
+        },
+        {
+          "id": "openrouter:~google/gemini-neon-latest",
+          "modelId": "openrouter:~google/gemini-neon-latest",
+          "free": false
+        },
+        {
+          "id": "openrouter:inclusionai/ling-3.2-air",
+          "modelId": "openrouter:inclusionai/ling-3.2-air",
+          "free": false
+        },
+        {
+          "id": "openrouter:stepfun/step-5",
+          "modelId": "openrouter:stepfun/step-5",
+          "free": false
+        }
+      ],
+      "removed": [
+        "openrouter:anthropic/claude-sonnet-4.5:batch",
+        "openrouter:moondream/moondream3-preview",
+        "openrouter:moondream/moondream3.1-9b-a2b",
+        "openrouter:nex-agi/nex-n2.5-mini",
+        "openrouter:nex-agi/nex-n2.5-pro",
+        "openrouter:nex-agi/nex-n2.6"
+      ]
     }
   ]
 }
