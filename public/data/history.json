@@ -7303,6 +7303,47 @@
         "openrouter:nex-agi/nex-n2.5-pro",
         "openrouter:nex-agi/nex-n2.6"
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "provider": "opencode",
+      "available": 108,
+      "free": 10,
+      "paid": 76,
+      "unknown": 22,
+      "baseline": false,
+      "upsert": [],
+      "removed": [
+        "opencode:beam-free"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "provider": "openrouter",
+      "available": 469,
+      "free": 13,
+      "paid": 448,
+      "unknown": 8,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "openrouter:amazon/ergo-1.0",
+          "modelId": "openrouter:amazon/ergo-1.0",
+          "free": false
+        },
+        {
+          "id": "openrouter:scaledown/toolcall:free",
+          "modelId": "openrouter:scaledown/toolcall:free",
+          "free": true
+        }
+      ],
+      "removed": [
+        "openrouter:google/gemini-2.5-flash",
+        "openrouter:google/gemini-2.5-pro",
+        "openrouter:openai/gpt-5-image-mini",
+        "openrouter:particle-ai/particle-1:free",
+        "openrouter:sao10k/l3.1-euryale-70b"
+      ]
     }
   ]
 }
