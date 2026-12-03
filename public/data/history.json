@@ -7344,6 +7344,62 @@
         "openrouter:particle-ai/particle-1:free",
         "openrouter:sao10k/l3.1-euryale-70b"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "provider": "opencode",
+      "available": 108,
+      "free": 10,
+      "paid": 76,
+      "unknown": 22,
+      "baseline": false,
+      "upsert": [],
+      "removed": []
+    },
+    {
+      "date": "2026-12-03",
+      "provider": "openrouter",
+      "available": 467,
+      "free": 13,
+      "paid": 445,
+      "unknown": 9,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "openrouter:~recursive/flint-latest",
+          "modelId": "openrouter:~recursive/flint-latest",
+          "free": null
+        },
+        {
+          "id": "openrouter:deepseek/deepseek-v4.1-flash-1017:tee",
+          "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1017:tee",
+          "free": false
+        },
+        {
+          "id": "openrouter:recursive/flint-v1.1:free",
+          "modelId": "openrouter:recursive/flint-v1.1:free",
+          "free": true
+        },
+        {
+          "id": "openrouter:z-ai/glm-5.3-flash:tee",
+          "modelId": "openrouter:z-ai/glm-5.3-flash:tee",
+          "free": false
+        },
+        {
+          "id": "openrouter:z-ai/glm-5.4",
+          "modelId": "openrouter:z-ai/glm-5.4",
+          "free": false
+        }
+      ],
+      "removed": [
+        "openrouter:inclusionai/ling-3.2-flash",
+        "openrouter:moonshotai/kimi-k2-0905",
+        "openrouter:openai/gpt-4-turbo:batch",
+        "openrouter:openai/gpt-4.1-nano:batch",
+        "openrouter:openai/o3-mini:batch",
+        "openrouter:openai/o4-mini:batch",
+        "openrouter:recursive/flint-v1.0:free"
+      ]
     }
   ]
 }
