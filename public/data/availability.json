@@ -2014,8 +2014,14 @@
     "sources": [
       {
         "url": "https://models.dev/api.json",
-        "label": "Secondary catalog prices; not verified official pricing",
+        "label": "Secondary catalog capabilities; exact provider model ID",
         "confidence": "observed",
+        "lastChecked": "2026-12-04"
+      },
+      {
+        "url": "https://opencode.ai/docs/zen/",
+        "label": "Official published Zen token prices",
+        "confidence": "official",
         "lastChecked": "2026-12-04"
       },
       {
@@ -2059,8 +2065,14 @@
     "sources": [
       {
         "url": "https://models.dev/api.json",
-        "label": "Secondary catalog prices; not verified official pricing",
+        "label": "Secondary catalog capabilities; exact provider model ID",
         "confidence": "observed",
+        "lastChecked": "2026-12-04"
+      },
+      {
+        "url": "https://opencode.ai/docs/zen/",
+        "label": "Official published Zen token prices",
+        "confidence": "official",
         "lastChecked": "2026-12-04"
       },
       {
@@ -6480,6 +6492,55 @@
     "removedAt": "2026-10-16"
   },
   {
+    "id": "opencode:subq-savant-1.4-free",
+    "modelId": "opencode:subq-savant-1.4-free",
+    "provider": "opencode",
+    "providerModelId": "subq-savant-1.4-free",
+    "status": "available",
+    "free": true,
+    "context": 4194304,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "pdf",
+      "text"
+    ],
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "cachedInput": 0,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://models.dev/api.json",
+        "label": "Secondary catalog capabilities; exact provider model ID",
+        "confidence": "observed",
+        "lastChecked": "2026-12-04"
+      },
+      {
+        "url": "https://opencode.ai/docs/zen/",
+        "label": "Official published Zen token prices",
+        "confidence": "official",
+        "lastChecked": "2026-12-04"
+      },
+      {
+        "url": "https://opencode.ai/zen/v1/models",
+        "label": "Official Zen membership; not maker attribution or release date",
+        "confidence": "official",
+        "lastChecked": "2026-12-04"
+      }
+    ],
+    "firstSeen": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
+  },
+  {
     "id": "opencode:test",
     "modelId": "opencode:test",
     "provider": "opencode",
@@ -6942,9 +7003,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.24947999999999998,
-      "output": 0.7484400000000001,
-      "cachedInput": 0.007937999999999999,
+      "input": 0.1307,
+      "output": 4.4,
+      "cachedInput": 0.13,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -6977,7 +7038,7 @@
       "text"
     ],
     "pricing": {
-      "input": 0.045599999999999995,
+      "input": 0.0458,
       "output": 0.27,
       "cachedInput": 0.035,
       "cachedOutput": null,
@@ -7962,8 +8023,8 @@
       "video"
     ],
     "pricing": {
-      "input": 0.3,
-      "output": 2.5,
+      "input": 0.33,
+      "output": 2.75,
       "cachedInput": null,
       "cachedOutput": null,
       "currency": "USD",
@@ -8564,6 +8625,117 @@
       }
     ],
     "firstSeen": "2026-10-07",
+    "lastChecked": "2026-12-04",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:anthropic/claude-mythos-5",
+    "modelId": "openrouter:anthropic/claude-mythos-5",
+    "provider": "openrouter",
+    "providerModelId": "anthropic/claude-mythos-5",
+    "status": "available",
+    "free": false,
+    "context": 1000000,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "file",
+      "image",
+      "text"
+    ],
+    "pricing": {
+      "input": 10,
+      "output": 50,
+      "cachedInput": 1,
+      "cachedOutput": 12.5,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-04"
+      }
+    ],
+    "firstSeen": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:anthropic/claude-mythos-5.1",
+    "modelId": "openrouter:anthropic/claude-mythos-5.1",
+    "provider": "openrouter",
+    "providerModelId": "anthropic/claude-mythos-5.1",
+    "status": "available",
+    "free": false,
+    "context": 1000000,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "file",
+      "image",
+      "text"
+    ],
+    "pricing": {
+      "input": 10,
+      "output": 50,
+      "cachedInput": 0.25,
+      "cachedOutput": 12.5,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-04"
+      }
+    ],
+    "firstSeen": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:anthropic/claude-mythos-5.2",
+    "modelId": "openrouter:anthropic/claude-mythos-5.2",
+    "provider": "openrouter",
+    "providerModelId": "anthropic/claude-mythos-5.2",
+    "status": "available",
+    "free": false,
+    "context": 1000000,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "file",
+      "image",
+      "text"
+    ],
+    "pricing": {
+      "input": 8,
+      "output": 40,
+      "cachedInput": 0.19999999999999998,
+      "cachedOutput": 10,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-04"
+      }
+    ],
+    "firstSeen": "2026-12-04",
     "lastChecked": "2026-12-04",
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
@@ -10443,9 +10615,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.25899999999999995,
-      "output": 0.7999999999999999,
-      "cachedInput": 0.14,
+      "input": 0.26,
+      "output": 0.38,
+      "cachedInput": 0.13,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -10727,9 +10899,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.87894,
-      "output": 1.5069,
-      "cachedInput": 0.19999999999999998,
+      "input": 0.67614,
+      "output": 1.5569000000000002,
+      "cachedInput": 0.21,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -10762,9 +10934,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.2506,
+      "input": 0.1307,
       "output": 4.4,
-      "cachedInput": 0.25,
+      "cachedInput": 0.13,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -12885,9 +13057,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.09,
-      "output": 0.3,
-      "cachedInput": 0.049999999999999996,
+      "input": 0.0675,
+      "output": 0.22499999999999998,
+      "cachedInput": 0.0375,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -15276,9 +15448,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cachedInput": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cachedInput": 0.0075,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -16660,7 +16832,7 @@
     ],
     "pricing": {
       "input": 0.192,
-      "output": 16,
+      "output": 15.9,
       "cachedInput": 0.182,
       "cachedOutput": null,
       "currency": "USD",
@@ -19812,6 +19984,42 @@
       }
     ],
     "firstSeen": "2026-09-18",
+    "lastChecked": "2026-12-04",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:openai/gpt-5.6-cyber",
+    "modelId": "openrouter:openai/gpt-5.6-cyber",
+    "provider": "openrouter",
+    "providerModelId": "openai/gpt-5.6-cyber",
+    "status": "available",
+    "free": false,
+    "context": 400000,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "pricing": {
+      "input": 12.5,
+      "output": 75,
+      "cachedInput": 1.25,
+      "cachedOutput": 15.625,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-04"
+      }
+    ],
+    "firstSeen": "2026-12-04",
     "lastChecked": "2026-12-04",
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
@@ -24888,6 +25096,43 @@
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
   {
+    "id": "openrouter:qwen/qwen4-35b-a3b",
+    "modelId": "openrouter:qwen/qwen4-35b-a3b",
+    "provider": "openrouter",
+    "providerModelId": "qwen/qwen4-35b-a3b",
+    "status": "available",
+    "free": false,
+    "context": 1048576,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "pricing": {
+      "input": 0.06,
+      "output": 0.36,
+      "cachedInput": 0.003,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-04"
+      }
+    ],
+    "firstSeen": "2026-12-04",
+    "lastChecked": "2026-12-04",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
     "id": "openrouter:qwen/qwen4-max",
     "modelId": "openrouter:qwen/qwen4-max",
     "provider": "openrouter",
@@ -25988,9 +26233,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.13199999999999998,
-      "output": 0.5279999999999999,
-      "cachedInput": 0.032999999999999995,
+      "input": 0.0825,
+      "output": 0.33,
+      "cachedInput": 0.020625,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -26131,9 +26376,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.834,
-      "output": 2.501,
-      "cachedInput": 0.041999999999999996,
+      "input": 0.7505999999999999,
+      "output": 2.2509,
+      "cachedInput": 0.0378,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
