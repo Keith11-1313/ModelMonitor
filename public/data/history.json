@@ -7400,6 +7400,59 @@
         "openrouter:openai/o4-mini:batch",
         "openrouter:recursive/flint-v1.0:free"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "provider": "opencode",
+      "available": 108,
+      "free": 10,
+      "paid": 76,
+      "unknown": 22,
+      "baseline": false,
+      "upsert": [],
+      "removed": []
+    },
+    {
+      "date": "2026-12-04",
+      "provider": "openrouter",
+      "available": 468,
+      "free": 15,
+      "paid": 445,
+      "unknown": 8,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "openrouter:~deepseek/deepseek-flash-latest:tee",
+          "modelId": "openrouter:~deepseek/deepseek-flash-latest:tee",
+          "free": false
+        },
+        {
+          "id": "openrouter:~recursive/flint-latest:free",
+          "modelId": "openrouter:~recursive/flint-latest:free",
+          "free": true
+        },
+        {
+          "id": "openrouter:~z-ai/glm-flash-latest:tee",
+          "modelId": "openrouter:~z-ai/glm-flash-latest:tee",
+          "free": false
+        },
+        {
+          "id": "openrouter:minimax/minimax-m4",
+          "modelId": "openrouter:minimax/minimax-m4",
+          "free": false
+        },
+        {
+          "id": "openrouter:particle-ai/particle-1:free",
+          "modelId": "openrouter:particle-ai/particle-1:free",
+          "free": true
+        }
+      ],
+      "removed": [
+        "openrouter:~recursive/flint-latest",
+        "openrouter:stepfun/step-5-preview",
+        "openrouter:tngtech/deepseek-r1t2-chimera",
+        "openrouter:upstage/solar-mini4"
+      ]
     }
   ]
 }
