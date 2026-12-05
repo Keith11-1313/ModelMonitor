@@ -7524,6 +7524,44 @@
         }
       ],
       "removed": []
+    },
+    {
+      "date": "2026-12-05",
+      "provider": "opencode",
+      "available": 110,
+      "free": 12,
+      "paid": 76,
+      "unknown": 22,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "opencode:tinsel-alpha-free",
+          "modelId": "opencode:tinsel-alpha-free",
+          "free": true
+        }
+      ],
+      "removed": []
+    },
+    {
+      "date": "2026-12-05",
+      "provider": "openrouter",
+      "available": 472,
+      "free": 16,
+      "paid": 448,
+      "unknown": 8,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "openrouter:stealth/tinsel-alpha",
+          "modelId": "openrouter:stealth/tinsel-alpha",
+          "free": true
+        }
+      ],
+      "removed": [
+        "openrouter:anthracite-org/magnum-v4-72b",
+        "openrouter:mancer/weaver",
+        "openrouter:undi95/remm-slerp-l2-13b"
+      ]
     }
   ]
 }
