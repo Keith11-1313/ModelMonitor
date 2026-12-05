@@ -117,6 +117,27 @@
     }
   },
   {
+    "id": "event:219388003c1b4b0a6822c4ea",
+    "date": "2026-12-05",
+    "type": "availability_removed",
+    "modelId": "openrouter:mistralai/mixtral-8x22b-instruct",
+    "title": "availability removed: mistralai/mixtral-8x22b-instruct",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
     "id": "event:238105fcc86262856f48c074",
     "date": "2026-12-05",
     "type": "price_change",
@@ -195,6 +216,27 @@
     }
   },
   {
+    "id": "event:39376484fb60dcbe5ab71bc0",
+    "date": "2026-12-05",
+    "type": "availability_removed",
+    "modelId": "openrouter:mistralai/devstral-2512",
+    "title": "availability removed: mistralai/devstral-2512",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
     "id": "event:3cb5baac559d7f9fdc1890da",
     "date": "2026-12-05",
     "type": "availability_removed",
@@ -248,6 +290,45 @@
         "input": 0.08499999999999999,
         "output": 0.125,
         "cachedInput": 0.0765,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:543c3291e9d241825fac5e15",
+    "date": "2026-12-05",
+    "type": "price_change",
+    "modelId": "openrouter:deepseek/deepseek-v3.2",
+    "title": "price change: deepseek/deepseek-v3.2",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.25899999999999995,
+        "output": 0.7999999999999999,
+        "cachedInput": 0.14,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.28,
+        "output": 0.42,
+        "cachedInput": 0.028,
         "cachedOutput": null,
         "currency": "USD",
         "unit": "1M tokens"
@@ -348,6 +429,27 @@
     }
   },
   {
+    "id": "event:695596d3d644e45b28c649f8",
+    "date": "2026-12-05",
+    "type": "availability_removed",
+    "modelId": "openrouter:mistralai/mistral-saba",
+    "title": "availability removed: mistralai/mistral-saba",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
     "id": "event:7a639966f0a3d7c926f285bf",
     "date": "2026-12-05",
     "type": "price_change",
@@ -408,6 +510,123 @@
     "after": "available"
   },
   {
+    "id": "event:85643962e1b025d609758c18",
+    "date": "2026-12-05",
+    "type": "price_change",
+    "modelId": "openrouter:qwen/qwen3.6-35b-a3b",
+    "title": "price change: qwen/qwen3.6-35b-a3b",
+    "provider": "openrouter",
+    "notable": false,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.102,
+        "output": 0.765,
+        "cachedInput": 0.092,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.10700000000000001,
+        "output": 0.805,
+        "cachedInput": 0.09699999999999999,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:867e74138140213454e899b6",
+    "date": "2026-12-05",
+    "type": "price_change",
+    "modelId": "openrouter:openai/gpt-oss-20b",
+    "title": "price change: openai/gpt-oss-20b",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.16999999999999998,
+        "output": 0.36,
+        "cachedInput": 0.09,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.03,
+        "output": 0.13,
+        "cachedInput": 0.03,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:86f821d26eb4682593986dd3",
+    "date": "2026-12-05",
+    "type": "price_change",
+    "modelId": "openrouter:tencent/hy3",
+    "title": "price change: tencent/hy3",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.13199999999999998,
+        "output": 0.5279999999999999,
+        "cachedInput": 0.032999999999999995,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.0825,
+        "output": 0.33,
+        "cachedInput": 0.020625,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
     "id": "event:91794f038de3ddc80b135cc5",
     "date": "2026-12-05",
     "type": "price_change",
@@ -440,6 +659,123 @@
         "input": 0.079,
         "output": 0.116,
         "cachedInput": 0.071,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:956d38b11b669f54bb912c63",
+    "date": "2026-12-05",
+    "type": "price_change",
+    "modelId": "openrouter:minimax/minimax-m3.1-flash",
+    "title": "price change: minimax/minimax-m3.1-flash",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6,
+        "cachedInput": 0.015,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.075,
+        "output": 0.3,
+        "cachedInput": 0.0075,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:9c4f3b9c55735b625f1abd25",
+    "date": "2026-12-05",
+    "type": "price_change",
+    "modelId": "openrouter:tencent/hy4-preview",
+    "title": "price change: tencent/hy4-preview",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.834,
+        "output": 2.501,
+        "cachedInput": 0.041999999999999996,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.7505999999999999,
+        "output": 2.2509,
+        "cachedInput": 0.0378,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:9cdea43390e53d6863f0a2c9",
+    "date": "2026-12-05",
+    "type": "price_change",
+    "modelId": "openrouter:deepseek/deepseek-v4-pro",
+    "title": "price change: deepseek/deepseek-v4-pro",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.26039999999999996,
+        "output": 1.5637999999999999,
+        "cachedInput": 0.24,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.8899999999999999,
+        "output": 1.5069,
+        "cachedInput": 0.19999999999999998,
         "cachedOutput": null,
         "currency": "USD",
         "unit": "1M tokens"
@@ -486,6 +822,27 @@
     }
   },
   {
+    "id": "event:b262aec4e8744e1e53f423dc",
+    "date": "2026-12-05",
+    "type": "availability_removed",
+    "modelId": "openrouter:mistralai/mistral-large",
+    "title": "availability removed: mistralai/mistral-large",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
     "id": "event:b49514e68a745d5b763ab144",
     "date": "2026-12-05",
     "type": "price_change",
@@ -523,6 +880,48 @@
         "unit": "1M tokens"
       }
     }
+  },
+  {
+    "id": "event:b4dd09bd359dc682b46d6a11",
+    "date": "2026-12-05",
+    "type": "availability_removed",
+    "modelId": "openrouter:openai/gpt-3.5-turbo-0613",
+    "title": "availability removed: openai/gpt-3.5-turbo-0613",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
+    "id": "event:bb461b12400915d3725dc144",
+    "date": "2026-12-05",
+    "type": "availability_removed",
+    "modelId": "openrouter:mistralai/mistral-large-2407",
+    "title": "availability removed: mistralai/mistral-large-2407",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
   },
   {
     "id": "event:bdbe7c0e6a9d043841fe1856",
@@ -564,6 +963,27 @@
     }
   },
   {
+    "id": "event:c8c92945271aee66cb4d0106",
+    "date": "2026-12-05",
+    "type": "availability_removed",
+    "modelId": "openrouter:openai/gpt-3.5-turbo-16k",
+    "title": "availability removed: openai/gpt-3.5-turbo-16k",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
     "id": "event:cff62b4e2780b62fd5a0f2f3",
     "date": "2026-12-05",
     "type": "context_change",
@@ -587,6 +1007,27 @@
     "after": {
       "context": 4096
     }
+  },
+  {
+    "id": "event:d828c11d37d2498db80c34d4",
+    "date": "2026-12-05",
+    "type": "availability_removed",
+    "modelId": "openrouter:openai/gpt-4",
+    "title": "availability removed: openai/gpt-4",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
   },
   {
     "id": "event:e88812831a6a24d11e111c21",
@@ -660,6 +1101,45 @@
         "input": 0.102,
         "output": 0.765,
         "cachedInput": 0.092,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:eb1f95c1dec4090d51a8b537",
+    "date": "2026-12-05",
+    "type": "price_change",
+    "modelId": "openrouter:qwen/qwen3.5-9b",
+    "title": "price change: qwen/qwen3.5-9b",
+    "provider": "openrouter",
+    "notable": false,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-05"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.08499999999999999,
+        "output": 0.125,
+        "cachedInput": 0.0765,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.078,
+        "output": 0.11499999999999999,
+        "cachedInput": 0.07,
         "cachedOutput": null,
         "currency": "USD",
         "unit": "1M tokens"
