@@ -1419,6 +1419,54 @@
     "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
   },
   {
+    "id": "opencode:deepseek-v4.1-flash-ultra-fast",
+    "modelId": "opencode:deepseek-v4.1-flash-ultra-fast",
+    "provider": "opencode",
+    "providerModelId": "deepseek-v4.1-flash-ultra-fast",
+    "status": "available",
+    "free": false,
+    "context": 1000000,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "pricing": {
+      "input": 1.2,
+      "output": 4.8,
+      "cachedInput": 0.024,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://models.dev/api.json",
+        "label": "Secondary catalog capabilities; exact provider model ID",
+        "confidence": "observed",
+        "lastChecked": "2026-12-07"
+      },
+      {
+        "url": "https://opencode.ai/docs/zen/",
+        "label": "Official published Zen token prices",
+        "confidence": "official",
+        "lastChecked": "2026-12-07"
+      },
+      {
+        "url": "https://opencode.ai/zen/v1/models",
+        "label": "Official Zen membership; not maker attribution or release date",
+        "confidence": "official",
+        "lastChecked": "2026-12-07"
+      }
+    ],
+    "firstSeen": "2026-12-07",
+    "lastChecked": "2026-12-07",
+    "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
+  },
+  {
     "id": "opencode:exo-free",
     "modelId": "opencode:exo-free",
     "provider": "opencode",
@@ -7054,9 +7102,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.3,
-      "output": 4.4,
-      "cachedInput": 0.3,
+      "input": 0.21647999999999998,
+      "output": 0.64944,
+      "cachedInput": 0.006888,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -9796,7 +9844,7 @@
     "modelId": "openrouter:baidu/ernie-5.5-flash-preview",
     "provider": "openrouter",
     "providerModelId": "baidu/ernie-5.5-flash-preview",
-    "status": "removed",
+    "status": "available",
     "free": false,
     "context": 1024000,
     "reasoning": true,
@@ -9819,20 +9867,19 @@
         "url": "https://openrouter.ai/api/v1/models",
         "label": "Official OpenRouter model catalog availability and token pricing",
         "confidence": "official",
-        "lastChecked": "2026-11-11"
+        "lastChecked": "2026-12-07"
       }
     ],
     "firstSeen": "2026-11-10",
-    "lastChecked": "2026-11-11",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
-    "removedAt": "2026-11-11"
+    "lastChecked": "2026-12-07",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
   {
     "id": "openrouter:baidu/ernie-5.5-flash-preview:free",
     "modelId": "openrouter:baidu/ernie-5.5-flash-preview:free",
     "provider": "openrouter",
     "providerModelId": "baidu/ernie-5.5-flash-preview:free",
-    "status": "available",
+    "status": "removed",
     "free": true,
     "context": 1024000,
     "reasoning": true,
@@ -9860,7 +9907,8 @@
     ],
     "firstSeen": "2026-11-11",
     "lastChecked": "2026-12-07",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-12-07"
   },
   {
     "id": "openrouter:baidu/ernie-light-dt-1.0-intl",
@@ -10951,8 +10999,8 @@
       "text"
     ],
     "pricing": {
-      "input": 0.8899999999999999,
-      "output": 1.5069,
+      "input": 0.84852,
+      "output": 1.5217,
       "cachedInput": 0.19999999999999998,
       "cachedOutput": null,
       "currency": "USD",
@@ -10986,9 +11034,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.3,
+      "input": 0.2173,
       "output": 4.4,
-      "cachedInput": 0.3,
+      "cachedInput": 0.22,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -13109,9 +13157,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.0675,
-      "output": 0.22499999999999998,
-      "cachedInput": 0.0375,
+      "input": 0.09,
+      "output": 0.27,
+      "cachedInput": 0.045,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -13979,9 +14027,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.06,
-      "output": 0.18,
-      "cachedInput": 0.012,
+      "input": 0.12,
+      "output": 0.36,
+      "cachedInput": 0.024,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -20249,10 +20297,10 @@
       "text"
     ],
     "pricing": {
-      "input": 5.5,
-      "output": 33,
-      "cachedInput": 0.55,
-      "cachedOutput": 6.875,
+      "input": 5,
+      "output": 30,
+      "cachedInput": 0.5,
+      "cachedOutput": 6.25,
       "currency": "USD",
       "unit": "1M tokens"
     },
@@ -24477,7 +24525,7 @@
     ],
     "pricing": {
       "input": 0.25,
-      "output": 2,
+      "output": 2.43,
       "cachedInput": 0.024999999999999998,
       "cachedOutput": null,
       "currency": "USD",
@@ -24513,9 +24561,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.12,
-      "output": 0.8999999999999999,
-      "cachedInput": 0.108,
+      "input": 0.117,
+      "output": 0.878,
+      "cachedInput": 0.105,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -27900,9 +27948,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.25,
-      "output": 0.5,
-      "cachedInput": 0.024999999999999998,
+      "input": 0.5,
+      "output": 1,
+      "cachedInput": 0.049999999999999996,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"

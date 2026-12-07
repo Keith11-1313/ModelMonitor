@@ -7626,6 +7626,42 @@
       "baseline": false,
       "upsert": [],
       "removed": []
+    },
+    {
+      "date": "2026-12-07",
+      "provider": "opencode",
+      "available": 111,
+      "free": 12,
+      "paid": 77,
+      "unknown": 22,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "opencode:deepseek-v4.1-flash-ultra-fast",
+          "modelId": "opencode:deepseek-v4.1-flash-ultra-fast",
+          "free": false
+        }
+      ],
+      "removed": []
+    },
+    {
+      "date": "2026-12-07",
+      "provider": "openrouter",
+      "available": 464,
+      "free": 15,
+      "paid": 441,
+      "unknown": 8,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "openrouter:baidu/ernie-5.5-flash-preview",
+          "modelId": "openrouter:baidu/ernie-5.5-flash-preview",
+          "free": false
+        }
+      ],
+      "removed": [
+        "openrouter:baidu/ernie-5.5-flash-preview:free"
+      ]
     }
   ]
 }
