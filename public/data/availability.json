@@ -7150,9 +7150,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.3,
+      "input": 0.1259,
       "output": 4.4,
-      "cachedInput": 0.3,
+      "cachedInput": 0.13,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -8149,6 +8149,41 @@
       }
     ],
     "firstSeen": "2026-12-02",
+    "lastChecked": "2026-12-08",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:amazon/ergo-1.0:tee",
+    "modelId": "openrouter:amazon/ergo-1.0:tee",
+    "provider": "openrouter",
+    "providerModelId": "amazon/ergo-1.0:tee",
+    "status": "available",
+    "free": false,
+    "context": 1048576,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "text"
+    ],
+    "pricing": {
+      "input": 0.765,
+      "output": 2.3850000000000002,
+      "cachedInput": 0.025627499999999998,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-12-08",
     "lastChecked": "2026-12-08",
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
@@ -10869,9 +10904,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.06,
-      "output": 0.18,
-      "cachedInput": 0.015,
+      "input": 0.0458,
+      "output": 0.27,
+      "cachedInput": 0.035,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -11048,8 +11083,8 @@
       "text"
     ],
     "pricing": {
-      "input": 0.8899999999999999,
-      "output": 1.5069,
+      "input": 0.7978200000000001,
+      "output": 1.564,
       "cachedInput": 0.19999999999999998,
       "cachedOutput": null,
       "currency": "USD",
@@ -11083,9 +11118,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.3,
+      "input": 0.1259,
       "output": 4.4,
-      "cachedInput": 0.3,
+      "cachedInput": 0.13,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -11155,7 +11190,7 @@
       "text"
     ],
     "pricing": {
-      "input": 0.0503,
+      "input": 0.049999999999999996,
       "output": 0.48,
       "cachedInput": 0.018,
       "cachedOutput": null,
@@ -12036,6 +12071,42 @@
       }
     ],
     "firstSeen": "2026-09-18",
+    "lastChecked": "2026-12-08",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:google/gemini-3.1-flash-lite-image:batch",
+    "modelId": "openrouter:google/gemini-3.1-flash-lite-image:batch",
+    "provider": "openrouter",
+    "providerModelId": "google/gemini-3.1-flash-lite-image:batch",
+    "status": "available",
+    "free": false,
+    "context": 65536,
+    "reasoning": true,
+    "tools": null,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "pricing": {
+      "input": 0.125,
+      "output": 0.75,
+      "cachedInput": 0.012499999999999999,
+      "cachedOutput": 0,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-12-08",
     "lastChecked": "2026-12-08",
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
@@ -12973,6 +13044,42 @@
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
   {
+    "id": "openrouter:google/gemini-nano-banana-2.1:batch",
+    "modelId": "openrouter:google/gemini-nano-banana-2.1:batch",
+    "provider": "openrouter",
+    "providerModelId": "google/gemini-nano-banana-2.1:batch",
+    "status": "available",
+    "free": false,
+    "context": 65536,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "pricing": {
+      "input": 0.75,
+      "output": 3.75,
+      "cachedInput": 0.075,
+      "cachedOutput": 0,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-12-08",
+    "lastChecked": "2026-12-08",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
     "id": "openrouter:google/gemini-omni-1.1-flash",
     "modelId": "openrouter:google/gemini-omni-1.1-flash",
     "provider": "openrouter",
@@ -13371,6 +13478,43 @@
       }
     ],
     "firstSeen": "2026-09-18",
+    "lastChecked": "2026-12-08",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:google/gemma-4-31b-it:tee",
+    "modelId": "openrouter:google/gemma-4-31b-it:tee",
+    "provider": "openrouter",
+    "providerModelId": "google/gemma-4-31b-it:tee",
+    "status": "available",
+    "free": false,
+    "context": 131072,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "pricing": {
+      "input": 0.096,
+      "output": 0.296,
+      "cachedInput": 0.0096,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-12-08",
     "lastChecked": "2026-12-08",
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
@@ -14882,6 +15026,45 @@
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
   {
+    "id": "openrouter:meta/muse-ember-1.1:free",
+    "modelId": "openrouter:meta/muse-ember-1.1:free",
+    "provider": "openrouter",
+    "providerModelId": "meta/muse-ember-1.1:free",
+    "status": "available",
+    "free": true,
+    "context": 1048576,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "pricing": {
+      "input": 0,
+      "output": 0,
+      "cachedInput": null,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-12-08",
+    "lastChecked": "2026-12-08",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
     "id": "openrouter:meta/muse-glimmer-30b",
     "modelId": "openrouter:meta/muse-glimmer-30b",
     "provider": "openrouter",
@@ -15634,9 +15817,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cachedInput": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cachedInput": 0.0075,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -24333,6 +24516,43 @@
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
   {
+    "id": "openrouter:qwen/qwen3.5-27b:tee",
+    "modelId": "openrouter:qwen/qwen3.5-27b:tee",
+    "provider": "openrouter",
+    "providerModelId": "qwen/qwen3.5-27b:tee",
+    "status": "available",
+    "free": false,
+    "context": 262144,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "pricing": {
+      "input": 0.18,
+      "output": 1.5,
+      "cachedInput": 0.018,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-12-08",
+    "lastChecked": "2026-12-08",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
     "id": "openrouter:qwen/qwen3.5-35b-a3b",
     "modelId": "openrouter:qwen/qwen3.5-35b-a3b",
     "provider": "openrouter",
@@ -24630,6 +24850,43 @@
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
   {
+    "id": "openrouter:qwen/qwen3.6-27b:tee",
+    "modelId": "openrouter:qwen/qwen3.6-27b:tee",
+    "provider": "openrouter",
+    "providerModelId": "qwen/qwen3.6-27b:tee",
+    "status": "available",
+    "free": false,
+    "context": 262144,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "pricing": {
+      "input": 0.25,
+      "output": 2.43,
+      "cachedInput": 0.024999999999999998,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-12-08",
+    "lastChecked": "2026-12-08",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
     "id": "openrouter:qwen/qwen3.6-35b-a3b",
     "modelId": "openrouter:qwen/qwen3.6-35b-a3b",
     "provider": "openrouter",
@@ -24864,10 +25121,10 @@
       "text"
     ],
     "pricing": {
-      "input": 0.32,
-      "output": 1.28,
-      "cachedInput": 0.064,
-      "cachedOutput": 0.39999999999999997,
+      "input": 0.2208,
+      "output": 0.8808,
+      "cachedInput": 0.0448,
+      "cachedOutput": 0.2752,
       "currency": "USD",
       "unit": "1M tokens"
     },
@@ -25104,6 +25361,43 @@
     "removedAt": "2026-10-05"
   },
   {
+    "id": "openrouter:qwen/qwen3.8-27b:tee",
+    "modelId": "openrouter:qwen/qwen3.8-27b:tee",
+    "provider": "openrouter",
+    "providerModelId": "qwen/qwen3.8-27b:tee",
+    "status": "available",
+    "free": false,
+    "context": 262144,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "pricing": {
+      "input": 0.034,
+      "output": 1.25,
+      "cachedInput": 0.0034,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-08"
+      }
+    ],
+    "firstSeen": "2026-12-08",
+    "lastChecked": "2026-12-08",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
     "id": "openrouter:qwen/qwen3.8-flash",
     "modelId": "openrouter:qwen/qwen3.8-flash",
     "provider": "openrouter",
@@ -25120,10 +25414,10 @@
       "video"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 0.47,
-      "cachedInput": 0.016,
-      "cachedOutput": 0.19999999999999998,
+      "input": 0.113,
+      "output": 0.382,
+      "cachedInput": 0.014,
+      "cachedOutput": 0.17700000000000002,
       "currency": "USD",
       "unit": "1M tokens"
     },
@@ -26503,9 +26797,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.13199999999999998,
-      "output": 0.5279999999999999,
-      "cachedInput": 0.032999999999999995,
+      "input": 0.0825,
+      "output": 0.33,
+      "cachedInput": 0.020625,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -28571,9 +28865,9 @@
       "text"
     ],
     "pricing": {
-      "input": 1.4,
-      "output": 4.4,
-      "cachedInput": 0.26,
+      "input": 0.8498,
+      "output": 2.6708,
+      "cachedInput": 0.15782,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -28738,7 +29032,7 @@
     "modelId": "openrouter:z-ai/glm-5.2:tee",
     "provider": "openrouter",
     "providerModelId": "z-ai/glm-5.2:tee",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 1048576,
     "reasoning": true,
@@ -28766,7 +29060,8 @@
     ],
     "firstSeen": "2026-12-08",
     "lastChecked": "2026-12-08",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-12-08"
   },
   {
     "id": "openrouter:z-ai/glm-5.3",
