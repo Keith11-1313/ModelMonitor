@@ -8110,6 +8110,33 @@
       "baseline": false,
       "upsert": [],
       "removed": []
+    },
+    {
+      "date": "2026-12-14",
+      "provider": "openrouter",
+      "available": 469,
+      "free": 16,
+      "paid": 445,
+      "unknown": 8,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "openrouter:~z-ai/glm-latest:free",
+          "modelId": "openrouter:~z-ai/glm-latest:free",
+          "free": true
+        },
+        {
+          "id": "openrouter:deepseek/deepseek-v4.1-flash-1214",
+          "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
+          "free": false
+        },
+        {
+          "id": "openrouter:z-ai/glm-5.3:free",
+          "modelId": "openrouter:z-ai/glm-5.3:free",
+          "free": true
+        }
+      ],
+      "removed": []
     }
   ]
 }
