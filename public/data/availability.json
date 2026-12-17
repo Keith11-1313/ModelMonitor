@@ -6167,6 +6167,32 @@
     "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
   },
   {
+    "id": "opencode:muse-image-2.0",
+    "modelId": "opencode:muse-image-2.0",
+    "provider": "opencode",
+    "providerModelId": "muse-image-2.0",
+    "status": "available",
+    "free": null,
+    "context": null,
+    "reasoning": null,
+    "tools": null,
+    "structuredOutput": null,
+    "modalities": [],
+    "pricing": null,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://opencode.ai/zen/v1/models",
+        "label": "Official Zen membership; not maker attribution or release date",
+        "confidence": "official",
+        "lastChecked": "2026-12-17"
+      }
+    ],
+    "firstSeen": "2026-12-17",
+    "lastChecked": "2026-12-17",
+    "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
+  },
+  {
     "id": "opencode:muse-spark-1.2",
     "modelId": "opencode:muse-spark-1.2",
     "provider": "opencode",
@@ -6365,6 +6391,32 @@
     "lastChecked": "2026-10-17",
     "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source.",
     "removedAt": "2026-10-17"
+  },
+  {
+    "id": "opencode:muse-video-2.0",
+    "modelId": "opencode:muse-video-2.0",
+    "provider": "opencode",
+    "providerModelId": "muse-video-2.0",
+    "status": "available",
+    "free": null,
+    "context": null,
+    "reasoning": null,
+    "tools": null,
+    "structuredOutput": null,
+    "modalities": [],
+    "pricing": null,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://opencode.ai/zen/v1/models",
+        "label": "Official Zen membership; not maker attribution or release date",
+        "confidence": "official",
+        "lastChecked": "2026-12-17"
+      }
+    ],
+    "firstSeen": "2026-12-17",
+    "lastChecked": "2026-12-17",
+    "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
   },
   {
     "id": "opencode:muse-wonder-1.0",
@@ -7878,9 +7930,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.66,
-      "output": 1.9800000000000002,
-      "cachedInput": 0.022,
+      "input": 1.32,
+      "output": 3.9600000000000004,
+      "cachedInput": 0.044,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -11847,9 +11899,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.6237499999999999,
-      "output": 1.5086,
-      "cachedInput": 0.22,
+      "input": 0.888188,
+      "output": 1.5082,
+      "cachedInput": 0.19999999999999998,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -11882,9 +11934,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.66,
-      "output": 1.9800000000000002,
-      "cachedInput": 0.022,
+      "input": 1.32,
+      "output": 3.9600000000000004,
+      "cachedInput": 0.044,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -14185,9 +14237,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.0765,
-      "output": 0.2295,
-      "cachedInput": 0.03825,
+      "input": 0.09,
+      "output": 0.27,
+      "cachedInput": 0.045,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -16802,9 +16854,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.075,
-      "output": 0.3,
-      "cachedInput": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "cachedInput": 0.015,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -18947,9 +18999,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.5,
-      "output": 2.2,
-      "cachedInput": 0.09999999999999999,
+      "input": 0.3,
+      "output": 1.2,
+      "cachedInput": 0.06,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -25974,9 +26026,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.12,
-      "output": 0.8999999999999999,
-      "cachedInput": 0.108,
+      "input": 0.117,
+      "output": 0.878,
+      "cachedInput": 0.105,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -26510,7 +26562,7 @@
     "modelId": "openrouter:qwen/qwen3.8-flash-next",
     "provider": "openrouter",
     "providerModelId": "qwen/qwen3.8-flash-next",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 262144,
     "reasoning": true,
@@ -26540,7 +26592,8 @@
     ],
     "firstSeen": "2026-12-16",
     "lastChecked": "2026-12-17",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-12-17"
   },
   {
     "id": "openrouter:qwen/qwen3.8-max-0902",
@@ -26708,8 +26761,8 @@
       "video"
     ],
     "pricing": {
-      "input": 0.024,
-      "output": 0.144,
+      "input": 0.02,
+      "output": 0.15,
       "cachedInput": 0.0012,
       "cachedOutput": null,
       "currency": "USD",
@@ -30011,9 +30064,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.9393999999999999,
-      "output": 2.9524,
-      "cachedInput": 0.17445999999999998,
+      "input": 1.4,
+      "output": 4.4,
+      "cachedInput": 0.26,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
