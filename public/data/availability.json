@@ -5178,6 +5178,32 @@
     "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
   },
   {
+    "id": "opencode:jev-1.16",
+    "modelId": "opencode:jev-1.16",
+    "provider": "opencode",
+    "providerModelId": "jev-1.16",
+    "status": "available",
+    "free": null,
+    "context": null,
+    "reasoning": null,
+    "tools": null,
+    "structuredOutput": null,
+    "modalities": [],
+    "pricing": null,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://opencode.ai/zen/v1/models",
+        "label": "Official Zen membership; not maker attribution or release date",
+        "confidence": "official",
+        "lastChecked": "2026-12-18"
+      }
+    ],
+    "firstSeen": "2026-12-18",
+    "lastChecked": "2026-12-18",
+    "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
+  },
+  {
     "id": "opencode:kimi-k2.5",
     "modelId": "opencode:kimi-k2.5",
     "provider": "opencode",
@@ -7859,9 +7885,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.15,
+      "input": 0.034,
       "output": 0.6,
-      "cachedInput": 0.003,
+      "cachedInput": 0.016499999999999997,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -7895,9 +7921,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.6,
-      "output": 1.4500000000000002,
-      "cachedInput": 0.01,
+      "input": 0.55,
+      "output": 1.4,
+      "cachedInput": 0.077,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -8064,11 +8090,50 @@
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
   {
+    "id": "openrouter:~google/gemini-helium-latest",
+    "modelId": "openrouter:~google/gemini-helium-latest",
+    "provider": "openrouter",
+    "providerModelId": "~google/gemini-helium-latest",
+    "status": "available",
+    "free": false,
+    "context": 1048576,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "pricing": {
+      "input": 1.5,
+      "output": 7.5,
+      "cachedInput": 0.075,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-18"
+      }
+    ],
+    "firstSeen": "2026-12-18",
+    "lastChecked": "2026-12-18",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
     "id": "openrouter:~google/gemini-hydrogen-latest",
     "modelId": "openrouter:~google/gemini-hydrogen-latest",
     "provider": "openrouter",
     "providerModelId": "~google/gemini-hydrogen-latest",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 1048576,
     "reasoning": true,
@@ -8100,7 +8165,8 @@
     ],
     "firstSeen": "2026-12-01",
     "lastChecked": "2026-12-18",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-12-18"
   },
   {
     "id": "openrouter:~google/gemini-neon-latest",
@@ -12150,9 +12216,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.15,
+      "input": 0.034,
       "output": 0.6,
-      "cachedInput": 0.003,
+      "cachedInput": 0.016499999999999997,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -12222,9 +12288,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.6,
-      "output": 1.4500000000000002,
-      "cachedInput": 0.01,
+      "input": 0.55,
+      "output": 1.4,
+      "cachedInput": 0.077,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -13928,6 +13994,84 @@
       }
     ],
     "firstSeen": "2026-11-19",
+    "lastChecked": "2026-12-18",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:google/gemini-helium",
+    "modelId": "openrouter:google/gemini-helium",
+    "provider": "openrouter",
+    "providerModelId": "google/gemini-helium",
+    "status": "available",
+    "free": false,
+    "context": 1048576,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "pricing": {
+      "input": 1.5,
+      "output": 7.5,
+      "cachedInput": 0.075,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-18"
+      }
+    ],
+    "firstSeen": "2026-12-18",
+    "lastChecked": "2026-12-18",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:google/gemini-helium:batch",
+    "modelId": "openrouter:google/gemini-helium:batch",
+    "provider": "openrouter",
+    "providerModelId": "google/gemini-helium:batch",
+    "status": "available",
+    "free": false,
+    "context": 1048576,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "audio",
+      "file",
+      "image",
+      "text",
+      "video"
+    ],
+    "pricing": {
+      "input": 0.75,
+      "output": 3.75,
+      "cachedInput": 0.0375,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-18"
+      }
+    ],
+    "firstSeen": "2026-12-18",
     "lastChecked": "2026-12-18",
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
@@ -16153,9 +16297,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.13,
-      "output": 0.8999999999999999,
-      "cachedInput": 0.02,
+      "input": 0.3,
+      "output": 1.2,
+      "cachedInput": 0.04,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -18660,6 +18804,42 @@
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
   {
+    "id": "openrouter:nex-agi/nex-ic",
+    "modelId": "openrouter:nex-agi/nex-ic",
+    "provider": "openrouter",
+    "providerModelId": "nex-agi/nex-ic",
+    "status": "available",
+    "free": false,
+    "context": 262144,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "pricing": {
+      "input": 0.6,
+      "output": 2.4,
+      "cachedInput": 0.012,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-18"
+      }
+    ],
+    "firstSeen": "2026-12-18",
+    "lastChecked": "2026-12-18",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
     "id": "openrouter:nex-agi/nex-n2.5-mini",
     "modelId": "openrouter:nex-agi/nex-n2.5-mini",
     "provider": "openrouter",
@@ -19246,7 +19426,7 @@
     "providerModelId": "nvidia/nemotron-3.5-lightning",
     "status": "available",
     "free": false,
-    "context": 1048576,
+    "context": 262144,
     "reasoning": true,
     "tools": true,
     "structuredOutput": true,
@@ -19254,9 +19434,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.03,
-      "output": 0.15,
-      "cachedInput": 0.006,
+      "input": 0.02,
+      "output": 0.096,
+      "cachedInput": 0.01,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"

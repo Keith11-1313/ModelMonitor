@@ -5,250 +5,488 @@
   "periodStart": "2026-12-18",
   "periodEnd": "2026-12-18",
   "summary": {
-    "newModels": 0,
+    "newModels": 5,
     "newNotableReleases": 0,
     "becameFree": 0,
     "noLongerFree": 0,
     "priceChanges": 6,
-    "availabilityAdded": 0,
-    "availabilityRemoved": 0,
+    "availabilityAdded": 5,
+    "availabilityRemoved": 1,
     "newOpenModels": 0,
     "deprecations": 0,
     "historicalChanges": 0,
-    "modelUpdates": 4,
+    "modelUpdates": 1,
     "modelRemovals": 0,
     "availabilityUpdates": 6
   },
   "highlights": [
     {
-      "id": "change:3157c19ecb41d822eb209d47:pricing",
-      "level": "fact",
-      "text": "DeepSeek: DeepSeek V3's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:254662f997470660acad4418:pricing",
-      "level": "fact",
-      "text": "DeepSeek: DeepSeek V4 Pro 0423's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:5dcff4276becbea780729820:pricing",
+      "id": "change:cf755b756bb82cff426b050b:pricing",
       "level": "fact",
       "text": "DeepSeek: DeepSeek V4.1 Flash 1214's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:b43aca15b9c54f93652d6eb9:pricing",
+      "id": "change:6bd0f5401e601be045b2aa87:pricing",
       "level": "fact",
-      "text": "MiniMax: MiniMax M3.1 Flash's token pricing changed on openrouter.",
+      "text": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)'s token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:a3b70715137339021a2a152e:pricing",
+      "id": "change:8e8b91a882f3a09140479f85:pricing",
       "level": "fact",
-      "text": "Qwen: Qwen3.6 35B A3B's token pricing changed on openrouter.",
+      "text": "Meta: Muse Glimmer 30B's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:50cbb490a078ac84bfae15dd:pricing",
+      "id": "change:9d76b75a5dce68f50cce4aea:pricing",
+      "level": "fact",
+      "text": "NVIDIA: Nemotron 3.5 Lightning's token pricing changed on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:5b192c7aba2842aff1278aee:pricing",
       "level": "fact",
       "text": "DeepSeek: DeepSeek Flash Latest's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:bb5833780992dca922b41414",
+      "id": "change:a8fcc500e5cc5c0708ea3595:pricing",
       "level": "fact",
-      "text": "NemoChonk-Flash-422B-A24B-Preview changed: modalities.",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
-    },
-    {
-      "id": "change:7369fa8d91cd6256a7bcd37d",
-      "level": "fact",
-      "text": "NemoChonk-Nano-95B-A7B-Preview changed: modalities.",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
-    },
-    {
-      "id": "change:fee2155724128953ba1d843d",
-      "level": "fact",
-      "text": "Mistral: Mistral 5 Flash changed: Hugging Face ID.",
+      "text": "DeepSeek: DeepSeek Flash Latest (TEE)'s token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:0545cd3880fce1218da500d3",
+      "id": "change:5847964545ad83f4001513e8",
+      "level": "derived",
+      "text": "jev-1.16 was added to the tracked model catalog.",
+      "url": "https://opencode.ai/zen/v1/models"
+    },
+    {
+      "id": "change:720c9315ba520f329253ae41",
       "level": "fact",
-      "text": "Mistral: Mistral 5 Nano changed: Hugging Face ID.",
+      "text": "Google: Gemini Helium was added to the tracked model catalog.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:1d69a1f1af6202478c5a7fdb",
+      "level": "fact",
+      "text": "Google: Gemini Helium (batch) was added to the tracked model catalog.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:71e75322bc5ec6b1178b5374",
+      "level": "fact",
+      "text": "Nex AGI: Nex-IC was added to the tracked model catalog.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:cbc1a68795d82b9307f16391",
+      "level": "fact",
+      "text": "NVIDIA: Nemotron 3.5 Lightning changed: context window.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:a4113cb37cb569ee150e05be",
+      "level": "fact",
+      "text": "Google: Gemini Helium Latest was added to the tracked model catalog.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:79f41c0b8aab008b41df303c",
+      "level": "fact",
+      "text": "jev-1.16 became available on opencode.",
+      "url": "https://opencode.ai/zen/v1/models"
+    },
+    {
+      "id": "change:9edbbfba6db6446c8b8506ad",
+      "level": "fact",
+      "text": "Google: Gemini Helium became available on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:8c9884f26f419e0a070514b4",
+      "level": "fact",
+      "text": "Google: Gemini Helium (batch) became available on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:2e0154cbb58aff120b8ed054",
+      "level": "fact",
+      "text": "Nex AGI: Nex-IC became available on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:4dd125b8139490d6b4772540",
+      "level": "fact",
+      "text": "Google: Gemini Helium Latest became available on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:f23bcdf3540b42b1a35b985a",
+      "level": "fact",
+      "text": "Google: Gemini Hydrogen Latest is no longer listed as available on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     }
   ],
   "modelChanges": [
     {
       "dataset": "models",
-      "entityId": "hf:mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "operation": "updated",
+      "entityId": "opencode:jev-1.16",
+      "operation": "added",
       "fields": [
-        "modalities"
+        "aliases",
+        "baseModels",
+        "confidence",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "type"
       ],
-      "before": {
-        "modalities": []
-      },
+      "before": null,
       "after": {
-        "modalities": [
-          "image",
-          "text"
-        ]
+        "aliases": [
+          "opencode/jev-1.16"
+        ],
+        "baseModels": [],
+        "confidence": "observed",
+        "identity": "unknown",
+        "modalities": [],
+        "name": "jev-1.16",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "type": "model"
       },
-      "type": "model_updated",
+      "type": "model_added",
       "date": "2026-12-18",
       "observedAt": "2026-12-18",
-      "modelId": "hf:mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "provider": "Mistral AI",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
-      "id": "change:bb5833780992dca922b41414"
+      "modelId": "opencode:jev-1.16",
+      "provider": "Unknown",
+      "confidence": "observed",
+      "level": "derived",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:5847964545ad83f4001513e8"
     },
     {
       "dataset": "models",
-      "entityId": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "operation": "updated",
+      "entityId": "openrouter:google/gemini-helium",
+      "operation": "added",
       "fields": [
-        "modalities"
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "reasoning",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
       ],
-      "before": {
-        "modalities": []
-      },
+      "before": null,
       "after": {
+        "aliases": [
+          "google/gemini-helium",
+          "openrouter/google/gemini-helium"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 1048576,
+        "identity": "unknown",
         "modalities": [
+          "audio",
+          "file",
           "image",
-          "text"
-        ]
+          "text",
+          "video"
+        ],
+        "name": "Google: Gemini Helium",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
       },
-      "type": "model_updated",
+      "type": "model_added",
       "date": "2026-12-18",
       "observedAt": "2026-12-18",
-      "modelId": "hf:mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "provider": "Mistral AI",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
-      "id": "change:7369fa8d91cd6256a7bcd37d"
-    },
-    {
-      "dataset": "models",
-      "entityId": "openrouter:mistralai/mistral-5-flash",
-      "operation": "updated",
-      "fields": [
-        "hfId"
-      ],
-      "before": {
-        "hfId": null
-      },
-      "after": {
-        "hfId": "mistralai/NemoChonk-Flash-422B-A24B-Preview"
-      },
-      "type": "model_updated",
-      "date": "2026-12-18",
-      "observedAt": "2026-12-18",
-      "modelId": "openrouter:mistralai/mistral-5-flash",
+      "modelId": "openrouter:google/gemini-helium",
       "provider": "Unknown",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:fee2155724128953ba1d843d"
+      "id": "change:720c9315ba520f329253ae41"
     },
     {
       "dataset": "models",
-      "entityId": "openrouter:mistralai/mistral-5-nano",
-      "operation": "updated",
+      "entityId": "openrouter:google/gemini-helium:batch",
+      "operation": "added",
       "fields": [
-        "hfId"
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "reasoning",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
       ],
-      "before": {
-        "hfId": null
-      },
+      "before": null,
       "after": {
-        "hfId": "mistralai/NemoChonk-Nano-95B-A7B-Preview"
+        "aliases": [
+          "google/gemini-helium:batch",
+          "openrouter/google/gemini-helium:batch"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 1048576,
+        "identity": "unknown",
+        "modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "name": "Google: Gemini Helium (batch)",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
       },
-      "type": "model_updated",
+      "type": "model_added",
       "date": "2026-12-18",
       "observedAt": "2026-12-18",
-      "modelId": "openrouter:mistralai/mistral-5-nano",
+      "modelId": "openrouter:google/gemini-helium:batch",
       "provider": "Unknown",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:0545cd3880fce1218da500d3"
+      "id": "change:1d69a1f1af6202478c5a7fdb"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:nex-agi/nex-ic",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "hfId",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "reasoning",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "nex-agi/nex-ic",
+          "openrouter/nex-agi/nex-ic"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 262144,
+        "hfId": "nex-agi/Nex-IC",
+        "identity": "unknown",
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "name": "Nex AGI: Nex-IC",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:nex-agi/nex-ic",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:71e75322bc5ec6b1178b5374"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:nvidia/nemotron-3.5-lightning",
+      "operation": "updated",
+      "fields": [
+        "context"
+      ],
+      "before": {
+        "context": 1048576
+      },
+      "after": {
+        "context": 262144
+      },
+      "type": "model_updated",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:nvidia/nemotron-3.5-lightning",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:cbc1a68795d82b9307f16391"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:~google/gemini-helium-latest",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "reasoning",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "openrouter/~google/gemini-helium-latest",
+          "~google/gemini-helium-latest"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 1048576,
+        "identity": "unknown",
+        "modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "name": "Google: Gemini Helium Latest",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:~google/gemini-helium-latest",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:a4113cb37cb569ee150e05be"
     }
   ],
   "availabilityChanges": [
     {
       "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-chat",
-      "operation": "updated",
+      "entityId": "opencode:jev-1.16",
+      "operation": "added",
       "fields": [
-        "pricing"
+        "confidence",
+        "modalities",
+        "modelId",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status"
       ],
-      "before": {
-        "pricing": {
-          "currency": "USD",
-          "input": 0.32,
-          "output": 0.8899999999999999,
-          "unit": "1M tokens"
-        }
-      },
+      "before": null,
       "after": {
-        "pricing": {
-          "currency": "USD",
-          "input": 0.2574,
-          "output": 1.0287,
-          "unit": "1M tokens"
-        }
+        "confidence": "official",
+        "modalities": [],
+        "modelId": "opencode:jev-1.16",
+        "provider": "opencode",
+        "providerModelId": "jev-1.16",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "status": "available"
       },
-      "type": "availability_updated",
+      "type": "availability_added",
       "date": "2026-12-18",
       "observedAt": "2026-12-18",
-      "modelId": "openrouter:deepseek/deepseek-chat",
-      "provider": "openrouter",
+      "modelId": "opencode:jev-1.16",
+      "provider": "opencode",
       "confidence": "official",
       "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:3157c19ecb41d822eb209d47"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-v4-pro",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.19999999999999998,
-          "currency": "USD",
-          "input": 0.888188,
-          "output": 1.5082,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.19999999999999998,
-          "currency": "USD",
-          "input": 0.8812279999999999,
-          "output": 1.5082,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-18",
-      "observedAt": "2026-12-18",
-      "modelId": "openrouter:deepseek/deepseek-v4-pro",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:254662f997470660acad4418"
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:79f41c0b8aab008b41df303c"
     },
     {
       "dataset": "availability",
@@ -259,18 +497,18 @@
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.009,
+          "cachedInput": 0.003,
           "currency": "USD",
-          "input": 0.034,
-          "output": 0.45999999999999996,
+          "input": 0.15,
+          "output": 0.6,
           "unit": "1M tokens"
         }
       },
       "after": {
         "pricing": {
-          "cachedInput": 0.003,
+          "cachedInput": 0.016499999999999997,
           "currency": "USD",
-          "input": 0.15,
+          "input": 0.034,
           "output": 0.6,
           "unit": "1M tokens"
         }
@@ -283,77 +521,301 @@
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:5dcff4276becbea780729820"
+      "id": "change:cf755b756bb82cff426b050b"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:minimax/minimax-m3.1-flash",
+      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214:tee",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.015,
+          "cachedInput": 0.01,
           "currency": "USD",
-          "input": 0.15,
-          "output": 0.6,
+          "input": 0.6,
+          "output": 1.4500000000000002,
           "unit": "1M tokens"
         }
       },
       "after": {
         "pricing": {
-          "cachedInput": 0.0075,
+          "cachedInput": 0.077,
           "currency": "USD",
-          "input": 0.075,
-          "output": 0.3,
+          "input": 0.55,
+          "output": 1.4,
           "unit": "1M tokens"
         }
       },
       "type": "availability_updated",
       "date": "2026-12-18",
       "observedAt": "2026-12-18",
-      "modelId": "openrouter:minimax/minimax-m3.1-flash",
+      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214:tee",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:b43aca15b9c54f93652d6eb9"
+      "id": "change:6bd0f5401e601be045b2aa87"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:qwen/qwen3.6-35b-a3b",
+      "entityId": "openrouter:google/gemini-helium",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "reasoning",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 1048576,
+        "free": false,
+        "modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "modelId": "openrouter:google/gemini-helium",
+        "pricing": {
+          "cachedInput": 0.075,
+          "currency": "USD",
+          "input": 1.5,
+          "output": 7.5,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "google/gemini-helium",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:google/gemini-helium",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:9edbbfba6db6446c8b8506ad"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:google/gemini-helium:batch",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "reasoning",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 1048576,
+        "free": false,
+        "modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "modelId": "openrouter:google/gemini-helium:batch",
+        "pricing": {
+          "cachedInput": 0.0375,
+          "currency": "USD",
+          "input": 0.75,
+          "output": 3.75,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "google/gemini-helium:batch",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:google/gemini-helium:batch",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:8c9884f26f419e0a070514b4"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:meta/muse-glimmer-30b",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.105,
+          "cachedInput": 0.02,
           "currency": "USD",
-          "input": 0.117,
-          "output": 0.878,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.108,
-          "currency": "USD",
-          "input": 0.12,
+          "input": 0.13,
           "output": 0.8999999999999999,
           "unit": "1M tokens"
         }
       },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.04,
+          "currency": "USD",
+          "input": 0.3,
+          "output": 1.2,
+          "unit": "1M tokens"
+        }
+      },
       "type": "availability_updated",
       "date": "2026-12-18",
       "observedAt": "2026-12-18",
-      "modelId": "openrouter:qwen/qwen3.6-35b-a3b",
+      "modelId": "openrouter:meta/muse-glimmer-30b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:a3b70715137339021a2a152e"
+      "id": "change:8e8b91a882f3a09140479f85"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:nex-agi/nex-ic",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "reasoning",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 262144,
+        "free": false,
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "modelId": "openrouter:nex-agi/nex-ic",
+        "pricing": {
+          "cachedInput": 0.012,
+          "currency": "USD",
+          "input": 0.6,
+          "output": 2.4,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "nex-agi/nex-ic",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:nex-agi/nex-ic",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:2e0154cbb58aff120b8ed054"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:nvidia/nemotron-3.5-lightning",
+      "operation": "updated",
+      "fields": [
+        "context",
+        "pricing"
+      ],
+      "before": {
+        "context": 1048576,
+        "pricing": {
+          "cachedInput": 0.006,
+          "currency": "USD",
+          "input": 0.03,
+          "output": 0.15,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "context": 262144,
+        "pricing": {
+          "cachedInput": 0.01,
+          "currency": "USD",
+          "input": 0.02,
+          "output": 0.096,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:nvidia/nemotron-3.5-lightning",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:9d76b75a5dce68f50cce4aea"
     },
     {
       "dataset": "availability",
@@ -364,18 +826,18 @@
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.009,
+          "cachedInput": 0.003,
           "currency": "USD",
-          "input": 0.034,
-          "output": 0.45999999999999996,
+          "input": 0.15,
+          "output": 0.6,
           "unit": "1M tokens"
         }
       },
       "after": {
         "pricing": {
-          "cachedInput": 0.003,
+          "cachedInput": 0.016499999999999997,
           "currency": "USD",
-          "input": 0.15,
+          "input": 0.034,
           "output": 0.6,
           "unit": "1M tokens"
         }
@@ -388,88 +850,149 @@
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:50cbb490a078ac84bfae15dd"
+      "id": "change:5b192c7aba2842aff1278aee"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:~deepseek/deepseek-flash-latest:tee",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.01,
+          "currency": "USD",
+          "input": 0.6,
+          "output": 1.4500000000000002,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.077,
+          "currency": "USD",
+          "input": 0.55,
+          "output": 1.4,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:~deepseek/deepseek-flash-latest:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:a8fcc500e5cc5c0708ea3595"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:~google/gemini-helium-latest",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "reasoning",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 1048576,
+        "free": false,
+        "modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "modelId": "openrouter:~google/gemini-helium-latest",
+        "pricing": {
+          "cachedInput": 0.075,
+          "currency": "USD",
+          "input": 1.5,
+          "output": 7.5,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "~google/gemini-helium-latest",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:~google/gemini-helium-latest",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:4dd125b8139490d6b4772540"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:~google/gemini-hydrogen-latest",
+      "operation": "updated",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "available"
+      },
+      "after": {
+        "status": "removed"
+      },
+      "type": "availability_removed",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:~google/gemini-hydrogen-latest",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:f23bcdf3540b42b1a35b985a"
     }
   ],
   "pricingChanges": [
     {
       "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-chat",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "currency": "USD",
-        "input": 0.32,
-        "output": 0.8899999999999999,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "currency": "USD",
-        "input": 0.2574,
-        "output": 1.0287,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-18",
-      "observedAt": "2026-12-18",
-      "modelId": "openrouter:deepseek/deepseek-chat",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:3157c19ecb41d822eb209d47:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-v4-pro",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.19999999999999998,
-        "currency": "USD",
-        "input": 0.888188,
-        "output": 1.5082,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.19999999999999998,
-        "currency": "USD",
-        "input": 0.8812279999999999,
-        "output": 1.5082,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-18",
-      "observedAt": "2026-12-18",
-      "modelId": "openrouter:deepseek/deepseek-v4-pro",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:254662f997470660acad4418:pricing"
-    },
-    {
-      "dataset": "availability",
       "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.009,
-        "currency": "USD",
-        "input": 0.034,
-        "output": 0.45999999999999996,
-        "unit": "1M tokens"
-      },
-      "after": {
         "cachedInput": 0.003,
         "currency": "USD",
         "input": 0.15,
+        "output": 0.6,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.016499999999999997,
+        "currency": "USD",
+        "input": 0.034,
         "output": 0.6,
         "unit": "1M tokens"
       },
@@ -481,69 +1004,101 @@
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:5dcff4276becbea780729820:pricing"
+      "id": "change:cf755b756bb82cff426b050b:pricing"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:minimax/minimax-m3.1-flash",
+      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214:tee",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.015,
+        "cachedInput": 0.01,
         "currency": "USD",
-        "input": 0.15,
-        "output": 0.6,
+        "input": 0.6,
+        "output": 1.4500000000000002,
         "unit": "1M tokens"
       },
       "after": {
-        "cachedInput": 0.0075,
+        "cachedInput": 0.077,
         "currency": "USD",
-        "input": 0.075,
-        "output": 0.3,
+        "input": 0.55,
+        "output": 1.4,
         "unit": "1M tokens"
       },
       "type": "price_change",
       "date": "2026-12-18",
       "observedAt": "2026-12-18",
-      "modelId": "openrouter:minimax/minimax-m3.1-flash",
+      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214:tee",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:b43aca15b9c54f93652d6eb9:pricing"
+      "id": "change:6bd0f5401e601be045b2aa87:pricing"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:qwen/qwen3.6-35b-a3b",
+      "entityId": "openrouter:meta/muse-glimmer-30b",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.105,
+        "cachedInput": 0.02,
         "currency": "USD",
-        "input": 0.117,
-        "output": 0.878,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.108,
-        "currency": "USD",
-        "input": 0.12,
+        "input": 0.13,
         "output": 0.8999999999999999,
         "unit": "1M tokens"
       },
+      "after": {
+        "cachedInput": 0.04,
+        "currency": "USD",
+        "input": 0.3,
+        "output": 1.2,
+        "unit": "1M tokens"
+      },
       "type": "price_change",
       "date": "2026-12-18",
       "observedAt": "2026-12-18",
-      "modelId": "openrouter:qwen/qwen3.6-35b-a3b",
+      "modelId": "openrouter:meta/muse-glimmer-30b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:a3b70715137339021a2a152e:pricing"
+      "id": "change:8e8b91a882f3a09140479f85:pricing"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:nvidia/nemotron-3.5-lightning",
+      "operation": "updated",
+      "fields": [
+        "context",
+        "pricing"
+      ],
+      "before": {
+        "cachedInput": 0.006,
+        "currency": "USD",
+        "input": 0.03,
+        "output": 0.15,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.01,
+        "currency": "USD",
+        "input": 0.02,
+        "output": 0.096,
+        "unit": "1M tokens"
+      },
+      "type": "price_change",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:nvidia/nemotron-3.5-lightning",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:9d76b75a5dce68f50cce4aea:pricing"
     },
     {
       "dataset": "availability",
@@ -553,16 +1108,16 @@
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.009,
-        "currency": "USD",
-        "input": 0.034,
-        "output": 0.45999999999999996,
-        "unit": "1M tokens"
-      },
-      "after": {
         "cachedInput": 0.003,
         "currency": "USD",
         "input": 0.15,
+        "output": 0.6,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.016499999999999997,
+        "currency": "USD",
+        "input": 0.034,
         "output": 0.6,
         "unit": "1M tokens"
       },
@@ -574,7 +1129,38 @@
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:50cbb490a078ac84bfae15dd:pricing"
+      "id": "change:5b192c7aba2842aff1278aee:pricing"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:~deepseek/deepseek-flash-latest:tee",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "cachedInput": 0.01,
+        "currency": "USD",
+        "input": 0.6,
+        "output": 1.4500000000000002,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.077,
+        "currency": "USD",
+        "input": 0.55,
+        "output": 1.4,
+        "unit": "1M tokens"
+      },
+      "type": "price_change",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:~deepseek/deepseek-flash-latest:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:a8fcc500e5cc5c0708ea3595:pricing"
     }
   ],
   "openModelChanges": [],
@@ -211706,6 +212292,847 @@
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
       "id": "change:50cbb490a078ac84bfae15dd"
+    },
+    {
+      "dataset": "models",
+      "entityId": "opencode:jev-1.16",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "opencode/jev-1.16"
+        ],
+        "baseModels": [],
+        "confidence": "observed",
+        "identity": "unknown",
+        "modalities": [],
+        "name": "jev-1.16",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "opencode:jev-1.16",
+      "provider": "Unknown",
+      "confidence": "observed",
+      "level": "derived",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:5847964545ad83f4001513e8"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:google/gemini-helium",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "reasoning",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "google/gemini-helium",
+          "openrouter/google/gemini-helium"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 1048576,
+        "identity": "unknown",
+        "modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "name": "Google: Gemini Helium",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:google/gemini-helium",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:720c9315ba520f329253ae41"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:google/gemini-helium:batch",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "reasoning",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "google/gemini-helium:batch",
+          "openrouter/google/gemini-helium:batch"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 1048576,
+        "identity": "unknown",
+        "modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "name": "Google: Gemini Helium (batch)",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:google/gemini-helium:batch",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:1d69a1f1af6202478c5a7fdb"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:nex-agi/nex-ic",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "hfId",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "reasoning",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "nex-agi/nex-ic",
+          "openrouter/nex-agi/nex-ic"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 262144,
+        "hfId": "nex-agi/Nex-IC",
+        "identity": "unknown",
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "name": "Nex AGI: Nex-IC",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:nex-agi/nex-ic",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:71e75322bc5ec6b1178b5374"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:nvidia/nemotron-3.5-lightning",
+      "operation": "updated",
+      "fields": [
+        "context"
+      ],
+      "before": {
+        "context": 1048576
+      },
+      "after": {
+        "context": 262144
+      },
+      "type": "model_updated",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:nvidia/nemotron-3.5-lightning",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:cbc1a68795d82b9307f16391"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:~google/gemini-helium-latest",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "reasoning",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "openrouter/~google/gemini-helium-latest",
+          "~google/gemini-helium-latest"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 1048576,
+        "identity": "unknown",
+        "modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "name": "Google: Gemini Helium Latest",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:~google/gemini-helium-latest",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:a4113cb37cb569ee150e05be"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "opencode:jev-1.16",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "modalities",
+        "modelId",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "modalities": [],
+        "modelId": "opencode:jev-1.16",
+        "provider": "opencode",
+        "providerModelId": "jev-1.16",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "status": "available"
+      },
+      "type": "availability_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "opencode:jev-1.16",
+      "provider": "opencode",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:79f41c0b8aab008b41df303c"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.003,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.016499999999999997,
+          "currency": "USD",
+          "input": 0.034,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:cf755b756bb82cff426b050b"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214:tee",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.01,
+          "currency": "USD",
+          "input": 0.6,
+          "output": 1.4500000000000002,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.077,
+          "currency": "USD",
+          "input": 0.55,
+          "output": 1.4,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:6bd0f5401e601be045b2aa87"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:google/gemini-helium",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "reasoning",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 1048576,
+        "free": false,
+        "modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "modelId": "openrouter:google/gemini-helium",
+        "pricing": {
+          "cachedInput": 0.075,
+          "currency": "USD",
+          "input": 1.5,
+          "output": 7.5,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "google/gemini-helium",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:google/gemini-helium",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:9edbbfba6db6446c8b8506ad"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:google/gemini-helium:batch",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "reasoning",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 1048576,
+        "free": false,
+        "modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "modelId": "openrouter:google/gemini-helium:batch",
+        "pricing": {
+          "cachedInput": 0.0375,
+          "currency": "USD",
+          "input": 0.75,
+          "output": 3.75,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "google/gemini-helium:batch",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:google/gemini-helium:batch",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:8c9884f26f419e0a070514b4"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:meta/muse-glimmer-30b",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.02,
+          "currency": "USD",
+          "input": 0.13,
+          "output": 0.8999999999999999,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.04,
+          "currency": "USD",
+          "input": 0.3,
+          "output": 1.2,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:meta/muse-glimmer-30b",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:8e8b91a882f3a09140479f85"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:nex-agi/nex-ic",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "reasoning",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 262144,
+        "free": false,
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "modelId": "openrouter:nex-agi/nex-ic",
+        "pricing": {
+          "cachedInput": 0.012,
+          "currency": "USD",
+          "input": 0.6,
+          "output": 2.4,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "nex-agi/nex-ic",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:nex-agi/nex-ic",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:2e0154cbb58aff120b8ed054"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:nvidia/nemotron-3.5-lightning",
+      "operation": "updated",
+      "fields": [
+        "context",
+        "pricing"
+      ],
+      "before": {
+        "context": 1048576,
+        "pricing": {
+          "cachedInput": 0.006,
+          "currency": "USD",
+          "input": 0.03,
+          "output": 0.15,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "context": 262144,
+        "pricing": {
+          "cachedInput": 0.01,
+          "currency": "USD",
+          "input": 0.02,
+          "output": 0.096,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:nvidia/nemotron-3.5-lightning",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:9d76b75a5dce68f50cce4aea"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:~deepseek/deepseek-flash-latest",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.003,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.016499999999999997,
+          "currency": "USD",
+          "input": 0.034,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:~deepseek/deepseek-flash-latest",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:5b192c7aba2842aff1278aee"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:~deepseek/deepseek-flash-latest:tee",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.01,
+          "currency": "USD",
+          "input": 0.6,
+          "output": 1.4500000000000002,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.077,
+          "currency": "USD",
+          "input": 0.55,
+          "output": 1.4,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:~deepseek/deepseek-flash-latest:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:a8fcc500e5cc5c0708ea3595"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:~google/gemini-helium-latest",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "reasoning",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 1048576,
+        "free": false,
+        "modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "modelId": "openrouter:~google/gemini-helium-latest",
+        "pricing": {
+          "cachedInput": 0.075,
+          "currency": "USD",
+          "input": 1.5,
+          "output": 7.5,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "~google/gemini-helium-latest",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:~google/gemini-helium-latest",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:4dd125b8139490d6b4772540"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:~google/gemini-hydrogen-latest",
+      "operation": "updated",
+      "fields": [
+        "status"
+      ],
+      "before": {
+        "status": "available"
+      },
+      "after": {
+        "status": "removed"
+      },
+      "type": "availability_removed",
+      "date": "2026-12-18",
+      "observedAt": "2026-12-18",
+      "modelId": "openrouter:~google/gemini-hydrogen-latest",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:f23bcdf3540b42b1a35b985a"
     }
   ],
   "watchlist": [
@@ -211727,7 +213154,7 @@
     },
     {
       "kind": "incomplete",
-      "text": "50 current endpoints do not have complete, fresh pricing evidence, so they are not counted as free or paid."
+      "text": "51 current endpoints do not have complete, fresh pricing evidence, so they are not counted as free or paid."
     },
     {
       "kind": "source",
@@ -211748,16 +213175,16 @@
     "failedSources": 11
   },
   "snapshot": {
-    "trackedModels": 1136,
-    "canonicalModels": 1031,
-    "availableEndpoints": 515,
+    "trackedModels": 1141,
+    "canonicalModels": 1036,
+    "availableEndpoints": 519,
     "freeEndpoints": 17,
-    "paidEndpoints": 448,
+    "paidEndpoints": 451,
     "openModels": 113,
     "openSource": 106,
     "openWeights": 7,
     "proprietary": 0,
-    "unknownOpenness": 918,
+    "unknownOpenness": 923,
     "providers": 9,
     "notableReleasesThisYear": 8,
     "notableReleasesThisMonth": 0
