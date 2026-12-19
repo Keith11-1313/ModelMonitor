@@ -5,1063 +5,92 @@
   "periodStart": "2026-12-19",
   "periodEnd": "2026-12-19",
   "summary": {
-    "newModels": 7,
+    "newModels": 0,
     "newNotableReleases": 0,
     "becameFree": 0,
     "noLongerFree": 0,
-    "priceChanges": 12,
-    "availabilityAdded": 7,
-    "availabilityRemoved": 3,
+    "priceChanges": 3,
+    "availabilityAdded": 0,
+    "availabilityRemoved": 0,
     "newOpenModels": 0,
     "deprecations": 0,
     "historicalChanges": 0,
     "modelUpdates": 1,
     "modelRemovals": 0,
-    "availabilityUpdates": 14
+    "availabilityUpdates": 4
   },
   "highlights": [
     {
-      "id": "change:8c8ee2542a5b78e5afdfec57:pricing",
-      "level": "fact",
-      "text": "DeepSeek: DeepSeek V3's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:1bd01a6321df8a155ac2f45c:pricing",
-      "level": "fact",
-      "text": "DeepSeek: DeepSeek V4.1 Flash 1214's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:6d0d30e27d1f98e9f980e394:pricing",
-      "level": "fact",
-      "text": "Google: Gemma 3 27B's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:08bf7c43c1131ce1727c7053:pricing",
+      "id": "change:241fd2028d21a8053d088e59:pricing",
       "level": "fact",
       "text": "MiniMax: MiniMax M3.1 Flash's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:4f8bbca77872a6cc65473cc8:pricing",
-      "level": "fact",
-      "text": "MoonshotAI: Kimi K3.1 Pro's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:10cacf988080463a073aa416:pricing",
-      "level": "fact",
-      "text": "OpenAI: gpt-oss-120b's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:2318378a988df4e191f9d2ee:pricing",
+      "id": "change:168c11067272cef5c3e2a3fc:pricing",
       "level": "fact",
       "text": "Qwen: Qwen3.5-9B's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:9c75effb0378ec56fd5502a5:pricing",
+      "id": "change:452d4b079bedfb9251591c17:pricing",
       "level": "fact",
-      "text": "Z.ai: GLM 4.7's token pricing changed on openrouter.",
+      "text": "Qwen: Qwen3.6 35B A3B's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:2791cf0265fa7ba4944cf2df:pricing",
+      "id": "change:cbc38ebdd6d816b3c2766ca3",
       "level": "fact",
-      "text": "Z.ai: GLM 5's token pricing changed on openrouter.",
+      "text": "Meta: Muse Glimmer 1.5 changed: tool support.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:1538697315ac86a551fb75e6:pricing",
+      "id": "change:b956150cfbc217ddc166aa68",
       "level": "fact",
-      "text": "Z.ai: GLM 5.1's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:5a014b86a992fb058c8a5531:pricing",
-      "level": "fact",
-      "text": "DeepSeek: DeepSeek Flash Latest's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:3e3cc456a3b6e4b3a287c265:pricing",
-      "level": "fact",
-      "text": "MoonshotAI: Kimi Pro Latest's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:66eb66ef3ae2abe183c5f1eb",
-      "level": "derived",
-      "text": "GLM 5.3 Fast was added to the tracked model catalog.",
-      "url": "https://models.dev/api.json"
-    },
-    {
-      "id": "change:57ba1cd93d029bcd0d37e23f",
-      "level": "derived",
-      "text": "Kimi K3.1 Pro Fast was added to the tracked model catalog.",
-      "url": "https://models.dev/api.json"
-    },
-    {
-      "id": "change:59211bb53885a8b710963427",
-      "level": "fact",
-      "text": "Amazon Ergo (batch) was added to the tracked model catalog.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:198a894d3b0dccfb0f588d8e",
-      "level": "fact",
-      "text": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch) changed: structured output, tool support.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:37cb7e67a9a6bae5cf5a0ace",
-      "level": "fact",
-      "text": "Meta: Muse Glimmer 1.5 was added to the tracked model catalog.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:b0fd70cc9cf35c727f351ca1",
-      "level": "fact",
-      "text": "Prime Intellect: INTELLECT-4 was added to the tracked model catalog.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:061f0bbd6241eb9f1951f013",
-      "level": "fact",
-      "text": "Prime Intellect: INTELLECT-4 (free) was added to the tracked model catalog.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:fbd0afb6a1203163b1169ffe",
-      "level": "fact",
-      "text": "Qwen: Qwen4 35B A3B (batch) was added to the tracked model catalog.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:9dfa1ae16729ecb22d786984",
-      "level": "derived",
-      "text": "Gemini Helium's availability record changed on opencode: source evidence.",
-      "url": "https://models.dev/api.json"
-    },
-    {
-      "id": "change:0fb2a21a393e8780ea12337e",
-      "level": "derived",
-      "text": "GLM 5.3 Fast became available on opencode.",
-      "url": "https://models.dev/api.json"
-    },
-    {
-      "id": "change:796037a5882f804f8b9ddbb3",
-      "level": "derived",
-      "text": "Kimi K3.1 Pro Fast became available on opencode.",
-      "url": "https://models.dev/api.json"
-    },
-    {
-      "id": "change:6356d5cf5bd80ce4ed1e2e74",
-      "level": "fact",
-      "text": "Amazon Ergo (batch) became available on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:3e80c8a8cac23c67e6e54ffc",
-      "level": "fact",
-      "text": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)'s availability record changed on openrouter: structured output, tool support.",
+      "text": "Meta: Muse Glimmer 1.5's availability record changed on openrouter: tool support.",
       "url": "https://openrouter.ai/api/v1/models"
     }
   ],
   "modelChanges": [
     {
       "dataset": "models",
-      "entityId": "opencode:glm-5.3-fast",
-      "operation": "added",
-      "fields": [
-        "aliases",
-        "baseModels",
-        "confidence",
-        "context",
-        "identity",
-        "modalities",
-        "name",
-        "openness",
-        "provider",
-        "reasoning",
-        "sources",
-        "structuredOutput",
-        "tools",
-        "type"
-      ],
-      "before": null,
-      "after": {
-        "aliases": [
-          "opencode/glm-5.3-fast"
-        ],
-        "baseModels": [],
-        "confidence": "observed",
-        "context": 1000000,
-        "identity": "unknown",
-        "modalities": [
-          "text"
-        ],
-        "name": "GLM 5.3 Fast",
-        "openness": "unknown",
-        "provider": "Unknown",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "observed",
-            "label": "Secondary catalog capabilities; exact provider model ID",
-            "url": "https://models.dev/api.json"
-          },
-          {
-            "confidence": "official",
-            "label": "Official Zen membership; not maker attribution or release date",
-            "url": "https://opencode.ai/zen/v1/models"
-          }
-        ],
-        "structuredOutput": true,
-        "tools": true,
-        "type": "model"
-      },
-      "type": "model_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "opencode:glm-5.3-fast",
-      "provider": "Unknown",
-      "confidence": "observed",
-      "level": "derived",
-      "url": "https://models.dev/api.json",
-      "id": "change:66eb66ef3ae2abe183c5f1eb"
-    },
-    {
-      "dataset": "models",
-      "entityId": "opencode:kimi-k3.1-pro-fast",
-      "operation": "added",
-      "fields": [
-        "aliases",
-        "baseModels",
-        "confidence",
-        "context",
-        "identity",
-        "modalities",
-        "name",
-        "openness",
-        "provider",
-        "reasoning",
-        "sources",
-        "structuredOutput",
-        "tools",
-        "type"
-      ],
-      "before": null,
-      "after": {
-        "aliases": [
-          "opencode/kimi-k3.1-pro-fast"
-        ],
-        "baseModels": [],
-        "confidence": "observed",
-        "context": 1048576,
-        "identity": "unknown",
-        "modalities": [
-          "image",
-          "text",
-          "video"
-        ],
-        "name": "Kimi K3.1 Pro Fast",
-        "openness": "unknown",
-        "provider": "Unknown",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "observed",
-            "label": "Secondary catalog capabilities; exact provider model ID",
-            "url": "https://models.dev/api.json"
-          },
-          {
-            "confidence": "official",
-            "label": "Official Zen membership; not maker attribution or release date",
-            "url": "https://opencode.ai/zen/v1/models"
-          }
-        ],
-        "structuredOutput": true,
-        "tools": true,
-        "type": "model"
-      },
-      "type": "model_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "opencode:kimi-k3.1-pro-fast",
-      "provider": "Unknown",
-      "confidence": "observed",
-      "level": "derived",
-      "url": "https://models.dev/api.json",
-      "id": "change:57ba1cd93d029bcd0d37e23f"
-    },
-    {
-      "dataset": "models",
-      "entityId": "openrouter:amazon/ergo-1.0:batch",
-      "operation": "added",
-      "fields": [
-        "aliases",
-        "baseModels",
-        "confidence",
-        "context",
-        "hfId",
-        "identity",
-        "modalities",
-        "name",
-        "openness",
-        "provider",
-        "reasoning",
-        "sources",
-        "structuredOutput",
-        "tools",
-        "type"
-      ],
-      "before": null,
-      "after": {
-        "aliases": [
-          "amazon/ergo-1.0:batch",
-          "openrouter/amazon/ergo-1.0:batch"
-        ],
-        "baseModels": [],
-        "confidence": "official",
-        "context": 1048576,
-        "hfId": "Amazon-FMR/Ergo",
-        "identity": "unknown",
-        "modalities": [
-          "text"
-        ],
-        "name": "Amazon Ergo (batch)",
-        "openness": "unknown",
-        "provider": "Unknown",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "official",
-            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
-            "url": "https://openrouter.ai/api/v1/models"
-          }
-        ],
-        "structuredOutput": true,
-        "tools": true,
-        "type": "model"
-      },
-      "type": "model_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:amazon/ergo-1.0:batch",
-      "provider": "Unknown",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:59211bb53885a8b710963427"
-    },
-    {
-      "dataset": "models",
-      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
+      "entityId": "openrouter:meta/muse-glimmer-1.5",
       "operation": "updated",
       "fields": [
-        "structuredOutput",
         "tools"
       ],
       "before": {
-        "structuredOutput": null,
         "tools": null
       },
       "after": {
-        "structuredOutput": true,
         "tools": true
       },
       "type": "model_updated",
       "date": "2026-12-19",
       "observedAt": "2026-12-19",
-      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
-      "provider": "Unknown",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:198a894d3b0dccfb0f588d8e"
-    },
-    {
-      "dataset": "models",
-      "entityId": "openrouter:meta/muse-glimmer-1.5",
-      "operation": "added",
-      "fields": [
-        "aliases",
-        "baseModels",
-        "confidence",
-        "context",
-        "hfId",
-        "identity",
-        "modalities",
-        "name",
-        "openness",
-        "provider",
-        "reasoning",
-        "sources",
-        "structuredOutput",
-        "type"
-      ],
-      "before": null,
-      "after": {
-        "aliases": [
-          "meta/muse-glimmer-1.5",
-          "openrouter/meta/muse-glimmer-1.5"
-        ],
-        "baseModels": [],
-        "confidence": "official",
-        "context": 1048576,
-        "hfId": "meta-models/Muse-Glimmer-1.5-30B",
-        "identity": "unknown",
-        "modalities": [
-          "image",
-          "text",
-          "video"
-        ],
-        "name": "Meta: Muse Glimmer 1.5",
-        "openness": "unknown",
-        "provider": "Unknown",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "official",
-            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
-            "url": "https://openrouter.ai/api/v1/models"
-          }
-        ],
-        "structuredOutput": true,
-        "type": "model"
-      },
-      "type": "model_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
       "modelId": "openrouter:meta/muse-glimmer-1.5",
       "provider": "Unknown",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:37cb7e67a9a6bae5cf5a0ace"
-    },
-    {
-      "dataset": "models",
-      "entityId": "openrouter:prime-intellect/intellect-4",
-      "operation": "added",
-      "fields": [
-        "aliases",
-        "baseModels",
-        "confidence",
-        "context",
-        "hfId",
-        "identity",
-        "modalities",
-        "name",
-        "openness",
-        "provider",
-        "reasoning",
-        "sources",
-        "structuredOutput",
-        "tools",
-        "type"
-      ],
-      "before": null,
-      "after": {
-        "aliases": [
-          "openrouter/prime-intellect/intellect-4",
-          "prime-intellect/intellect-4"
-        ],
-        "baseModels": [],
-        "confidence": "official",
-        "context": 1048576,
-        "hfId": "PrimeIntellect/INTELLECT-4",
-        "identity": "unknown",
-        "modalities": [
-          "text"
-        ],
-        "name": "Prime Intellect: INTELLECT-4",
-        "openness": "unknown",
-        "provider": "Unknown",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "official",
-            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
-            "url": "https://openrouter.ai/api/v1/models"
-          }
-        ],
-        "structuredOutput": true,
-        "tools": true,
-        "type": "model"
-      },
-      "type": "model_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:prime-intellect/intellect-4",
-      "provider": "Unknown",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:b0fd70cc9cf35c727f351ca1"
-    },
-    {
-      "dataset": "models",
-      "entityId": "openrouter:prime-intellect/intellect-4:free",
-      "operation": "added",
-      "fields": [
-        "aliases",
-        "baseModels",
-        "confidence",
-        "context",
-        "hfId",
-        "identity",
-        "modalities",
-        "name",
-        "openness",
-        "provider",
-        "reasoning",
-        "sources",
-        "structuredOutput",
-        "tools",
-        "type"
-      ],
-      "before": null,
-      "after": {
-        "aliases": [
-          "openrouter/prime-intellect/intellect-4:free",
-          "prime-intellect/intellect-4:free"
-        ],
-        "baseModels": [],
-        "confidence": "official",
-        "context": 1048576,
-        "hfId": "PrimeIntellect/INTELLECT-4",
-        "identity": "unknown",
-        "modalities": [
-          "text"
-        ],
-        "name": "Prime Intellect: INTELLECT-4 (free)",
-        "openness": "unknown",
-        "provider": "Unknown",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "official",
-            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
-            "url": "https://openrouter.ai/api/v1/models"
-          }
-        ],
-        "structuredOutput": true,
-        "tools": true,
-        "type": "model"
-      },
-      "type": "model_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:prime-intellect/intellect-4:free",
-      "provider": "Unknown",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:061f0bbd6241eb9f1951f013"
-    },
-    {
-      "dataset": "models",
-      "entityId": "openrouter:qwen/qwen4-35b-a3b:batch",
-      "operation": "added",
-      "fields": [
-        "aliases",
-        "baseModels",
-        "confidence",
-        "context",
-        "hfId",
-        "identity",
-        "modalities",
-        "name",
-        "openness",
-        "provider",
-        "reasoning",
-        "sources",
-        "structuredOutput",
-        "tools",
-        "type"
-      ],
-      "before": null,
-      "after": {
-        "aliases": [
-          "openrouter/qwen/qwen4-35b-a3b:batch",
-          "qwen/qwen4-35b-a3b:batch"
-        ],
-        "baseModels": [],
-        "confidence": "official",
-        "context": 1048576,
-        "hfId": "Qwen/Qwen4-35B-A3B",
-        "identity": "unknown",
-        "modalities": [
-          "image",
-          "text",
-          "video"
-        ],
-        "name": "Qwen: Qwen4 35B A3B (batch)",
-        "openness": "unknown",
-        "provider": "Unknown",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "official",
-            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
-            "url": "https://openrouter.ai/api/v1/models"
-          }
-        ],
-        "structuredOutput": true,
-        "tools": true,
-        "type": "model"
-      },
-      "type": "model_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:qwen/qwen4-35b-a3b:batch",
-      "provider": "Unknown",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:fbd0afb6a1203163b1169ffe"
+      "id": "change:cbc38ebdd6d816b3c2766ca3"
     }
   ],
   "availabilityChanges": [
     {
       "dataset": "availability",
-      "entityId": "opencode:gemini-helium",
+      "entityId": "openrouter:meta/muse-glimmer-1.5",
       "operation": "updated",
       "fields": [
-        "sources"
-      ],
-      "before": {
-        "sources": [
-          {
-            "confidence": "observed",
-            "label": "Secondary catalog capabilities; exact provider model ID",
-            "url": "https://models.dev/api.json"
-          },
-          {
-            "confidence": "observed",
-            "label": "Secondary catalog prices; not verified official pricing",
-            "url": "https://models.dev/api.json"
-          },
-          {
-            "confidence": "official",
-            "label": "Official Zen membership; not maker attribution or release date",
-            "url": "https://opencode.ai/zen/v1/models"
-          }
-        ]
-      },
-      "after": {
-        "sources": [
-          {
-            "confidence": "observed",
-            "label": "Secondary catalog capabilities; exact provider model ID",
-            "url": "https://models.dev/api.json"
-          },
-          {
-            "confidence": "official",
-            "label": "Official Zen membership; not maker attribution or release date",
-            "url": "https://opencode.ai/zen/v1/models"
-          },
-          {
-            "confidence": "official",
-            "label": "Official published Zen token prices",
-            "url": "https://opencode.ai/docs/zen/"
-          }
-        ]
-      },
-      "type": "availability_updated",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "opencode:gemini-helium",
-      "provider": "opencode",
-      "confidence": "observed",
-      "level": "derived",
-      "url": "https://models.dev/api.json",
-      "id": "change:9dfa1ae16729ecb22d786984"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "opencode:glm-5.3-fast",
-      "operation": "added",
-      "fields": [
-        "confidence",
-        "context",
-        "free",
-        "modalities",
-        "modelId",
-        "pricing",
-        "provider",
-        "providerModelId",
-        "reasoning",
-        "sources",
-        "status",
-        "structuredOutput",
-        "tools"
-      ],
-      "before": null,
-      "after": {
-        "confidence": "official",
-        "context": 1000000,
-        "free": false,
-        "modalities": [
-          "text"
-        ],
-        "modelId": "opencode:glm-5.3-fast",
-        "pricing": {
-          "cachedInput": 0.52,
-          "currency": "USD",
-          "input": 2.8,
-          "output": 8.8,
-          "unit": "1M tokens"
-        },
-        "provider": "opencode",
-        "providerModelId": "glm-5.3-fast",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "observed",
-            "label": "Secondary catalog capabilities; exact provider model ID",
-            "url": "https://models.dev/api.json"
-          },
-          {
-            "confidence": "official",
-            "label": "Official Zen membership; not maker attribution or release date",
-            "url": "https://opencode.ai/zen/v1/models"
-          },
-          {
-            "confidence": "official",
-            "label": "Official published Zen token prices",
-            "url": "https://opencode.ai/docs/zen/"
-          }
-        ],
-        "status": "available",
-        "structuredOutput": true,
-        "tools": true
-      },
-      "type": "availability_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "opencode:glm-5.3-fast",
-      "provider": "opencode",
-      "confidence": "observed",
-      "level": "derived",
-      "url": "https://models.dev/api.json",
-      "id": "change:0fb2a21a393e8780ea12337e"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "opencode:kimi-k3.1-pro-fast",
-      "operation": "added",
-      "fields": [
-        "confidence",
-        "context",
-        "free",
-        "modalities",
-        "modelId",
-        "pricing",
-        "provider",
-        "providerModelId",
-        "reasoning",
-        "sources",
-        "status",
-        "structuredOutput",
-        "tools"
-      ],
-      "before": null,
-      "after": {
-        "confidence": "official",
-        "context": 1048576,
-        "free": false,
-        "modalities": [
-          "image",
-          "text",
-          "video"
-        ],
-        "modelId": "opencode:kimi-k3.1-pro-fast",
-        "pricing": {
-          "cachedInput": 0.4,
-          "cachedOutput": 4,
-          "currency": "USD",
-          "input": 4,
-          "output": 20,
-          "unit": "1M tokens"
-        },
-        "provider": "opencode",
-        "providerModelId": "kimi-k3.1-pro-fast",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "observed",
-            "label": "Secondary catalog capabilities; exact provider model ID",
-            "url": "https://models.dev/api.json"
-          },
-          {
-            "confidence": "official",
-            "label": "Official Zen membership; not maker attribution or release date",
-            "url": "https://opencode.ai/zen/v1/models"
-          },
-          {
-            "confidence": "official",
-            "label": "Official published Zen token prices",
-            "url": "https://opencode.ai/docs/zen/"
-          }
-        ],
-        "status": "available",
-        "structuredOutput": true,
-        "tools": true
-      },
-      "type": "availability_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "opencode:kimi-k3.1-pro-fast",
-      "provider": "opencode",
-      "confidence": "observed",
-      "level": "derived",
-      "url": "https://models.dev/api.json",
-      "id": "change:796037a5882f804f8b9ddbb3"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:amazon/ergo-1.0:batch",
-      "operation": "added",
-      "fields": [
-        "confidence",
-        "context",
-        "free",
-        "modalities",
-        "modelId",
-        "pricing",
-        "provider",
-        "providerModelId",
-        "reasoning",
-        "sources",
-        "status",
-        "structuredOutput",
-        "tools"
-      ],
-      "before": null,
-      "after": {
-        "confidence": "official",
-        "context": 1048576,
-        "free": false,
-        "modalities": [
-          "text"
-        ],
-        "modelId": "openrouter:amazon/ergo-1.0:batch",
-        "pricing": {
-          "cachedInput": 0.015,
-          "currency": "USD",
-          "input": 0.5,
-          "output": 1.5,
-          "unit": "1M tokens"
-        },
-        "provider": "openrouter",
-        "providerModelId": "amazon/ergo-1.0:batch",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "official",
-            "label": "Official OpenRouter model catalog availability and token pricing",
-            "url": "https://openrouter.ai/api/v1/models"
-          }
-        ],
-        "status": "available",
-        "structuredOutput": true,
-        "tools": true
-      },
-      "type": "availability_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:amazon/ergo-1.0:batch",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:6356d5cf5bd80ce4ed1e2e74"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-chat",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "currency": "USD",
-          "input": 0.32,
-          "output": 0.8899999999999999,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "currency": "USD",
-          "input": 0.2574,
-          "output": 1.0287,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:deepseek/deepseek-chat",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:8c8ee2542a5b78e5afdfec57"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.016499999999999997,
-          "currency": "USD",
-          "input": 0.034,
-          "output": 0.6,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.003,
-          "currency": "USD",
-          "input": 0.15,
-          "output": 0.6,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:1bd01a6321df8a155ac2f45c"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
-      "operation": "updated",
-      "fields": [
-        "structuredOutput",
         "tools"
       ],
       "before": {
-        "structuredOutput": null,
         "tools": null
       },
       "after": {
-        "structuredOutput": true,
         "tools": true
       },
       "type": "availability_updated",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:3e80c8a8cac23c67e6e54ffc"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:google/gemma-3-27b-it",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.04,
-          "currency": "USD",
-          "input": 0.08,
-          "output": 0.44999999999999996,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.04,
-          "currency": "USD",
-          "input": 0.08,
-          "output": 0.16,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:google/gemma-3-27b-it",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:6d0d30e27d1f98e9f980e394"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:meta/muse-glimmer-1.5",
-      "operation": "added",
-      "fields": [
-        "confidence",
-        "context",
-        "free",
-        "modalities",
-        "modelId",
-        "pricing",
-        "provider",
-        "providerModelId",
-        "reasoning",
-        "sources",
-        "status",
-        "structuredOutput"
-      ],
-      "before": null,
-      "after": {
-        "confidence": "official",
-        "context": 1048576,
-        "free": false,
-        "modalities": [
-          "image",
-          "text",
-          "video"
-        ],
-        "modelId": "openrouter:meta/muse-glimmer-1.5",
-        "pricing": {
-          "cachedInput": 0.04,
-          "currency": "USD",
-          "input": 0.3,
-          "output": 1.2,
-          "unit": "1M tokens"
-        },
-        "provider": "openrouter",
-        "providerModelId": "meta/muse-glimmer-1.5",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "official",
-            "label": "Official OpenRouter model catalog availability and token pricing",
-            "url": "https://openrouter.ai/api/v1/models"
-          }
-        ],
-        "status": "available",
-        "structuredOutput": true
-      },
-      "type": "availability_added",
       "date": "2026-12-19",
       "observedAt": "2026-12-19",
       "modelId": "openrouter:meta/muse-glimmer-1.5",
@@ -1069,7 +98,7 @@
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:7f0c7e94d166bfb7c784fb51"
+      "id": "change:b956150cfbc217ddc166aa68"
     },
     {
       "dataset": "availability",
@@ -1079,6 +108,15 @@
         "pricing"
       ],
       "before": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
         "pricing": {
           "cachedInput": 0.0075,
           "currency": "USD",
@@ -1087,15 +125,6 @@
           "unit": "1M tokens"
         }
       },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.015,
-          "currency": "USD",
-          "input": 0.15,
-          "output": 0.6,
-          "unit": "1M tokens"
-        }
-      },
       "type": "availability_updated",
       "date": "2026-12-19",
       "observedAt": "2026-12-19",
@@ -1104,194 +133,7 @@
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:08bf7c43c1131ce1727c7053"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:moonshotai/kimi-k3.1-pro",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.135,
-          "currency": "USD",
-          "input": 1.35,
-          "output": 6.75,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.155,
-          "currency": "USD",
-          "input": 0.207,
-          "output": 8.1,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:moonshotai/kimi-k3.1-pro",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:4f8bbca77872a6cc65473cc8"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:openai/gpt-oss-120b",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.03,
-          "currency": "USD",
-          "input": 0.09,
-          "output": 0.36,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.0185,
-          "currency": "USD",
-          "input": 0.037,
-          "output": 0.16999999999999998,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:openai/gpt-oss-120b",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:10cacf988080463a073aa416"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:prime-intellect/intellect-4",
-      "operation": "added",
-      "fields": [
-        "confidence",
-        "context",
-        "free",
-        "modalities",
-        "modelId",
-        "pricing",
-        "provider",
-        "providerModelId",
-        "reasoning",
-        "sources",
-        "status",
-        "structuredOutput",
-        "tools"
-      ],
-      "before": null,
-      "after": {
-        "confidence": "official",
-        "context": 1048576,
-        "free": false,
-        "modalities": [
-          "text"
-        ],
-        "modelId": "openrouter:prime-intellect/intellect-4",
-        "pricing": {
-          "cachedInput": 0.01,
-          "currency": "USD",
-          "input": 0.09999999999999999,
-          "output": 0.39999999999999997,
-          "unit": "1M tokens"
-        },
-        "provider": "openrouter",
-        "providerModelId": "prime-intellect/intellect-4",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "official",
-            "label": "Official OpenRouter model catalog availability and token pricing",
-            "url": "https://openrouter.ai/api/v1/models"
-          }
-        ],
-        "status": "available",
-        "structuredOutput": true,
-        "tools": true
-      },
-      "type": "availability_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:prime-intellect/intellect-4",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:3f6e051b41fc9fa9830d6a42"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:prime-intellect/intellect-4:free",
-      "operation": "added",
-      "fields": [
-        "confidence",
-        "context",
-        "free",
-        "modalities",
-        "modelId",
-        "pricing",
-        "provider",
-        "providerModelId",
-        "reasoning",
-        "sources",
-        "status",
-        "structuredOutput",
-        "tools"
-      ],
-      "before": null,
-      "after": {
-        "confidence": "official",
-        "context": 1048576,
-        "free": true,
-        "modalities": [
-          "text"
-        ],
-        "modelId": "openrouter:prime-intellect/intellect-4:free",
-        "pricing": {
-          "currency": "USD",
-          "input": 0,
-          "output": 0,
-          "unit": "1M tokens"
-        },
-        "provider": "openrouter",
-        "providerModelId": "prime-intellect/intellect-4:free",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "official",
-            "label": "Official OpenRouter model catalog availability and token pricing",
-            "url": "https://openrouter.ai/api/v1/models"
-          }
-        ],
-        "status": "available",
-        "structuredOutput": true,
-        "tools": true
-      },
-      "type": "availability_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:prime-intellect/intellect-4:free",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:6e6e8a9c79ccb97ac67ea5f9"
+      "id": "change:241fd2028d21a8053d088e59"
     },
     {
       "dataset": "availability",
@@ -1301,15 +143,6 @@
         "pricing"
       ],
       "before": {
-        "pricing": {
-          "cachedInput": 0.0765,
-          "currency": "USD",
-          "input": 0.08499999999999999,
-          "output": 0.125,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
         "pricing": {
           "cachedInput": 0.044,
           "currency": "USD",
@@ -1318,6 +151,15 @@
           "unit": "1M tokens"
         }
       },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.031,
+          "currency": "USD",
+          "input": 0.035,
+          "output": 0.051,
+          "unit": "1M tokens"
+        }
+      },
       "type": "availability_updated",
       "date": "2026-12-19",
       "observedAt": "2026-12-19",
@@ -1326,406 +168,45 @@
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:2318378a988df4e191f9d2ee"
+      "id": "change:168c11067272cef5c3e2a3fc"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:qwen/qwen4-35b-a3b:batch",
-      "operation": "added",
-      "fields": [
-        "confidence",
-        "context",
-        "free",
-        "modalities",
-        "modelId",
-        "pricing",
-        "provider",
-        "providerModelId",
-        "reasoning",
-        "sources",
-        "status",
-        "structuredOutput",
-        "tools"
-      ],
-      "before": null,
-      "after": {
-        "confidence": "official",
-        "context": 1048576,
-        "free": false,
-        "modalities": [
-          "image",
-          "text",
-          "video"
-        ],
-        "modelId": "openrouter:qwen/qwen4-35b-a3b:batch",
-        "pricing": {
-          "cachedInput": 0.002,
-          "currency": "USD",
-          "input": 0.03,
-          "output": 0.18,
-          "unit": "1M tokens"
-        },
-        "provider": "openrouter",
-        "providerModelId": "qwen/qwen4-35b-a3b:batch",
-        "reasoning": true,
-        "sources": [
-          {
-            "confidence": "official",
-            "label": "Official OpenRouter model catalog availability and token pricing",
-            "url": "https://openrouter.ai/api/v1/models"
-          }
-        ],
-        "status": "available",
-        "structuredOutput": true,
-        "tools": true
-      },
-      "type": "availability_added",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:qwen/qwen4-35b-a3b:batch",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:7cf919eb5dadad4c96c87999"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-4.5",
-      "operation": "updated",
-      "fields": [
-        "status"
-      ],
-      "before": {
-        "status": "available"
-      },
-      "after": {
-        "status": "removed"
-      },
-      "type": "availability_removed",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:z-ai/glm-4.5",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:1034bfb24caf53e7ab604b70"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-4.5v",
-      "operation": "updated",
-      "fields": [
-        "status"
-      ],
-      "before": {
-        "status": "available"
-      },
-      "after": {
-        "status": "removed"
-      },
-      "type": "availability_removed",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:z-ai/glm-4.5v",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:2f9389923925c6589b5b6857"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-4.7",
+      "entityId": "openrouter:qwen/qwen3.6-35b-a3b",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.11,
+          "cachedInput": 0.105,
           "currency": "USD",
-          "input": 0.6,
-          "output": 2.2,
+          "input": 0.117,
+          "output": 0.878,
           "unit": "1M tokens"
         }
       },
       "after": {
         "pricing": {
-          "cachedInput": 0.08,
+          "cachedInput": 0.108,
           "currency": "USD",
-          "input": 0.39999999999999997,
-          "output": 1.75,
+          "input": 0.12,
+          "output": 0.8999999999999999,
           "unit": "1M tokens"
         }
       },
       "type": "availability_updated",
       "date": "2026-12-19",
       "observedAt": "2026-12-19",
-      "modelId": "openrouter:z-ai/glm-4.7",
+      "modelId": "openrouter:qwen/qwen3.6-35b-a3b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:9c75effb0378ec56fd5502a5"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-5",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.19999999999999998,
-          "currency": "USD",
-          "input": 1,
-          "output": 3.1999999999999997,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.12,
-          "currency": "USD",
-          "input": 0.6,
-          "output": 1.92,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:z-ai/glm-5",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:2791cf0265fa7ba4944cf2df"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-5-turbo",
-      "operation": "updated",
-      "fields": [
-        "status"
-      ],
-      "before": {
-        "status": "available"
-      },
-      "after": {
-        "status": "removed"
-      },
-      "type": "availability_removed",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:z-ai/glm-5-turbo",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:9f3d13221aaab0ab0ac190ae"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-5.1",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.26,
-          "currency": "USD",
-          "input": 1.4,
-          "output": 4.4,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.17013999999999999,
-          "currency": "USD",
-          "input": 0.94,
-          "output": 2.95,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:z-ai/glm-5.1",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:1538697315ac86a551fb75e6"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:~deepseek/deepseek-flash-latest",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.016499999999999997,
-          "currency": "USD",
-          "input": 0.034,
-          "output": 0.6,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.003,
-          "currency": "USD",
-          "input": 0.15,
-          "output": 0.6,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:~deepseek/deepseek-flash-latest",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:5a014b86a992fb058c8a5531"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:~moonshotai/kimi-pro-latest",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.135,
-          "currency": "USD",
-          "input": 1.35,
-          "output": 6.75,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.155,
-          "currency": "USD",
-          "input": 0.207,
-          "output": 8.1,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:~moonshotai/kimi-pro-latest",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:3e3cc456a3b6e4b3a287c265"
+      "id": "change:452d4b079bedfb9251591c17"
     }
   ],
   "pricingChanges": [
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-chat",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "currency": "USD",
-        "input": 0.32,
-        "output": 0.8899999999999999,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "currency": "USD",
-        "input": 0.2574,
-        "output": 1.0287,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:deepseek/deepseek-chat",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:8c8ee2542a5b78e5afdfec57:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.016499999999999997,
-        "currency": "USD",
-        "input": 0.034,
-        "output": 0.6,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.003,
-        "currency": "USD",
-        "input": 0.15,
-        "output": 0.6,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:1bd01a6321df8a155ac2f45c:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:google/gemma-3-27b-it",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.04,
-        "currency": "USD",
-        "input": 0.08,
-        "output": 0.44999999999999996,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.04,
-        "currency": "USD",
-        "input": 0.08,
-        "output": 0.16,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:google/gemma-3-27b-it",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:6d0d30e27d1f98e9f980e394:pricing"
-    },
     {
       "dataset": "availability",
       "entityId": "openrouter:minimax/minimax-m3.1-flash",
@@ -1734,17 +215,17 @@
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.0075,
-        "currency": "USD",
-        "input": 0.075,
-        "output": 0.3,
-        "unit": "1M tokens"
-      },
-      "after": {
         "cachedInput": 0.015,
         "currency": "USD",
         "input": 0.15,
         "output": 0.6,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.0075,
+        "currency": "USD",
+        "input": 0.075,
+        "output": 0.3,
         "unit": "1M tokens"
       },
       "type": "price_change",
@@ -1755,69 +236,7 @@
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:08bf7c43c1131ce1727c7053:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:moonshotai/kimi-k3.1-pro",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.135,
-        "currency": "USD",
-        "input": 1.35,
-        "output": 6.75,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.155,
-        "currency": "USD",
-        "input": 0.207,
-        "output": 8.1,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:moonshotai/kimi-k3.1-pro",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:4f8bbca77872a6cc65473cc8:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:openai/gpt-oss-120b",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.03,
-        "currency": "USD",
-        "input": 0.09,
-        "output": 0.36,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.0185,
-        "currency": "USD",
-        "input": 0.037,
-        "output": 0.16999999999999998,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:openai/gpt-oss-120b",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:10cacf988080463a073aa416:pricing"
+      "id": "change:241fd2028d21a8053d088e59:pricing"
     },
     {
       "dataset": "availability",
@@ -1827,17 +246,17 @@
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.0765,
-        "currency": "USD",
-        "input": 0.08499999999999999,
-        "output": 0.125,
-        "unit": "1M tokens"
-      },
-      "after": {
         "cachedInput": 0.044,
         "currency": "USD",
         "input": 0.049,
         "output": 0.072,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.031,
+        "currency": "USD",
+        "input": 0.035,
+        "output": 0.051,
         "unit": "1M tokens"
       },
       "type": "price_change",
@@ -1848,162 +267,38 @@
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:2318378a988df4e191f9d2ee:pricing"
+      "id": "change:168c11067272cef5c3e2a3fc:pricing"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-4.7",
+      "entityId": "openrouter:qwen/qwen3.6-35b-a3b",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.11,
+        "cachedInput": 0.105,
         "currency": "USD",
-        "input": 0.6,
-        "output": 2.2,
+        "input": 0.117,
+        "output": 0.878,
         "unit": "1M tokens"
       },
       "after": {
-        "cachedInput": 0.08,
+        "cachedInput": 0.108,
         "currency": "USD",
-        "input": 0.39999999999999997,
-        "output": 1.75,
+        "input": 0.12,
+        "output": 0.8999999999999999,
         "unit": "1M tokens"
       },
       "type": "price_change",
       "date": "2026-12-19",
       "observedAt": "2026-12-19",
-      "modelId": "openrouter:z-ai/glm-4.7",
+      "modelId": "openrouter:qwen/qwen3.6-35b-a3b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:9c75effb0378ec56fd5502a5:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-5",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.19999999999999998,
-        "currency": "USD",
-        "input": 1,
-        "output": 3.1999999999999997,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.12,
-        "currency": "USD",
-        "input": 0.6,
-        "output": 1.92,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:z-ai/glm-5",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:2791cf0265fa7ba4944cf2df:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-5.1",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.26,
-        "currency": "USD",
-        "input": 1.4,
-        "output": 4.4,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.17013999999999999,
-        "currency": "USD",
-        "input": 0.94,
-        "output": 2.95,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:z-ai/glm-5.1",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:1538697315ac86a551fb75e6:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:~deepseek/deepseek-flash-latest",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.016499999999999997,
-        "currency": "USD",
-        "input": 0.034,
-        "output": 0.6,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.003,
-        "currency": "USD",
-        "input": 0.15,
-        "output": 0.6,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:~deepseek/deepseek-flash-latest",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:5a014b86a992fb058c8a5531:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:~moonshotai/kimi-pro-latest",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.135,
-        "currency": "USD",
-        "input": 1.35,
-        "output": 6.75,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.155,
-        "currency": "USD",
-        "input": 0.207,
-        "output": 8.1,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-19",
-      "observedAt": "2026-12-19",
-      "modelId": "openrouter:~moonshotai/kimi-pro-latest",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:3e3cc456a3b6e4b3a287c265:pricing"
+      "id": "change:452d4b079bedfb9251591c17:pricing"
     }
   ],
   "openModelChanges": [],
@@ -216425,6 +214720,157 @@
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
       "id": "change:3e3cc456a3b6e4b3a287c265"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:meta/muse-glimmer-1.5",
+      "operation": "updated",
+      "fields": [
+        "tools"
+      ],
+      "before": {
+        "tools": null
+      },
+      "after": {
+        "tools": true
+      },
+      "type": "model_updated",
+      "date": "2026-12-19",
+      "observedAt": "2026-12-19",
+      "modelId": "openrouter:meta/muse-glimmer-1.5",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:cbc38ebdd6d816b3c2766ca3"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:meta/muse-glimmer-1.5",
+      "operation": "updated",
+      "fields": [
+        "tools"
+      ],
+      "before": {
+        "tools": null
+      },
+      "after": {
+        "tools": true
+      },
+      "type": "availability_updated",
+      "date": "2026-12-19",
+      "observedAt": "2026-12-19",
+      "modelId": "openrouter:meta/muse-glimmer-1.5",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:b956150cfbc217ddc166aa68"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:minimax/minimax-m3.1-flash",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.0075,
+          "currency": "USD",
+          "input": 0.075,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-19",
+      "observedAt": "2026-12-19",
+      "modelId": "openrouter:minimax/minimax-m3.1-flash",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:241fd2028d21a8053d088e59"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3.5-9b",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.044,
+          "currency": "USD",
+          "input": 0.049,
+          "output": 0.072,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.031,
+          "currency": "USD",
+          "input": 0.035,
+          "output": 0.051,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-19",
+      "observedAt": "2026-12-19",
+      "modelId": "openrouter:qwen/qwen3.5-9b",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:168c11067272cef5c3e2a3fc"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3.6-35b-a3b",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.105,
+          "currency": "USD",
+          "input": 0.117,
+          "output": 0.878,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.108,
+          "currency": "USD",
+          "input": 0.12,
+          "output": 0.8999999999999999,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-19",
+      "observedAt": "2026-12-19",
+      "modelId": "openrouter:qwen/qwen3.6-35b-a3b",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:452d4b079bedfb9251591c17"
     }
   ],
   "watchlist": [
