@@ -5,457 +5,562 @@
   "periodStart": "2026-12-20",
   "periodEnd": "2026-12-20",
   "summary": {
-    "newModels": 0,
+    "newModels": 4,
     "newNotableReleases": 0,
     "becameFree": 0,
     "noLongerFree": 0,
-    "priceChanges": 6,
-    "availabilityAdded": 0,
+    "priceChanges": 2,
+    "availabilityAdded": 4,
     "availabilityRemoved": 0,
     "newOpenModels": 0,
     "deprecations": 0,
     "historicalChanges": 0,
     "modelUpdates": 0,
     "modelRemovals": 0,
-    "availabilityUpdates": 6
+    "availabilityUpdates": 2
   },
   "highlights": [
     {
-      "id": "change:160dd042b3328c50dd213130:pricing",
+      "id": "change:4cbf393afd8ac1a19b6db1da:pricing",
       "level": "fact",
-      "text": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)'s token pricing changed on openrouter.",
+      "text": "Qwen: Qwen3.5-9B's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:c33c4f9aba76dd8a8c975545:pricing",
+      "id": "change:633c161c5efd1bcd730f3e76:pricing",
       "level": "fact",
-      "text": "Google: Gemma 3 4B's token pricing changed on openrouter.",
+      "text": "Qwen: Qwen3.6 35B A3B's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:128aef0bd37cf7839ac09b04:pricing",
-      "level": "fact",
-      "text": "MiniMax: MiniMax M3.1 Flash's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
+      "id": "change:27aa6e424e83d32c188e5c24",
+      "level": "derived",
+      "text": "MiniMax H3 Highspeed was added to the tracked model catalog.",
+      "url": "https://opencode.ai/zen/v1/models"
     },
     {
-      "id": "change:2c86b8efc70430af81d3ff91:pricing",
-      "level": "fact",
-      "text": "MoonshotAI: Kimi K2.5's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
+      "id": "change:0465b81508fc3329f69e6a88",
+      "level": "derived",
+      "text": "MiniMax H3 Image was added to the tracked model catalog.",
+      "url": "https://opencode.ai/zen/v1/models"
     },
     {
-      "id": "change:6540da3993880c3d9d9bb1b1:pricing",
-      "level": "fact",
-      "text": "Z.ai: GLM 5.1's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
+      "id": "change:316e337775f116e92ce12794",
+      "level": "derived",
+      "text": "MiniMax H3 Lite was added to the tracked model catalog.",
+      "url": "https://opencode.ai/zen/v1/models"
     },
     {
-      "id": "change:fa735bff52ee0182dc51e7b7:pricing",
+      "id": "change:c2f6aff5897977d3eb1ec740",
+      "level": "derived",
+      "text": "MiniMax H3 Video was added to the tracked model catalog.",
+      "url": "https://opencode.ai/zen/v1/models"
+    },
+    {
+      "id": "change:ceadae41b7dcae60087763bc",
       "level": "fact",
-      "text": "Z.ai: GLM 5.1 (TEE)'s token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
+      "text": "MiniMax H3 Highspeed became available on opencode.",
+      "url": "https://opencode.ai/zen/v1/models"
+    },
+    {
+      "id": "change:10c0abb508df9198d7fa66d5",
+      "level": "fact",
+      "text": "MiniMax H3 Image became available on opencode.",
+      "url": "https://opencode.ai/zen/v1/models"
+    },
+    {
+      "id": "change:1d3bec64fcba2f451dc1c211",
+      "level": "fact",
+      "text": "MiniMax H3 Lite became available on opencode.",
+      "url": "https://opencode.ai/zen/v1/models"
+    },
+    {
+      "id": "change:669f959eafbb1b9d72f96351",
+      "level": "fact",
+      "text": "MiniMax H3 Video became available on opencode.",
+      "url": "https://opencode.ai/zen/v1/models"
     }
   ],
-  "modelChanges": [],
+  "modelChanges": [
+    {
+      "dataset": "models",
+      "entityId": "opencode:minimax-h3-highspeed",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "opencode/minimax-h3-highspeed"
+        ],
+        "baseModels": [],
+        "confidence": "observed",
+        "identity": "unknown",
+        "modalities": [],
+        "name": "MiniMax H3 Highspeed",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-highspeed",
+      "provider": "Unknown",
+      "confidence": "observed",
+      "level": "derived",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:27aa6e424e83d32c188e5c24"
+    },
+    {
+      "dataset": "models",
+      "entityId": "opencode:minimax-h3-image",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "opencode/minimax-h3-image"
+        ],
+        "baseModels": [],
+        "confidence": "observed",
+        "identity": "unknown",
+        "modalities": [],
+        "name": "MiniMax H3 Image",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-image",
+      "provider": "Unknown",
+      "confidence": "observed",
+      "level": "derived",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:0465b81508fc3329f69e6a88"
+    },
+    {
+      "dataset": "models",
+      "entityId": "opencode:minimax-h3-lite",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "opencode/minimax-h3-lite"
+        ],
+        "baseModels": [],
+        "confidence": "observed",
+        "identity": "unknown",
+        "modalities": [],
+        "name": "MiniMax H3 Lite",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-lite",
+      "provider": "Unknown",
+      "confidence": "observed",
+      "level": "derived",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:316e337775f116e92ce12794"
+    },
+    {
+      "dataset": "models",
+      "entityId": "opencode:minimax-h3-video",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "opencode/minimax-h3-video"
+        ],
+        "baseModels": [],
+        "confidence": "observed",
+        "identity": "unknown",
+        "modalities": [],
+        "name": "MiniMax H3 Video",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-video",
+      "provider": "Unknown",
+      "confidence": "observed",
+      "level": "derived",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:c2f6aff5897977d3eb1ec740"
+    }
+  ],
   "availabilityChanges": [
     {
       "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
-      "operation": "updated",
+      "entityId": "opencode:minimax-h3-highspeed",
+      "operation": "added",
       "fields": [
-        "pricing"
+        "confidence",
+        "modalities",
+        "modelId",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status"
       ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0,
-          "currency": "USD",
-          "input": 0.049999999999999996,
-          "output": 0.15,
-          "unit": "1M tokens"
-        }
-      },
+      "before": null,
       "after": {
-        "pricing": {
-          "cachedInput": 0.002,
-          "currency": "USD",
-          "input": 0.045,
-          "output": 0.19999999999999998,
-          "unit": "1M tokens"
-        }
+        "confidence": "official",
+        "modalities": [],
+        "modelId": "opencode:minimax-h3-highspeed",
+        "provider": "opencode",
+        "providerModelId": "minimax-h3-highspeed",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "status": "available"
       },
-      "type": "availability_updated",
+      "type": "availability_added",
       "date": "2026-12-20",
       "observedAt": "2026-12-20",
-      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
-      "provider": "openrouter",
+      "modelId": "opencode:minimax-h3-highspeed",
+      "provider": "opencode",
       "confidence": "official",
       "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:160dd042b3328c50dd213130"
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:ceadae41b7dcae60087763bc"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:google/gemma-3-4b-it",
-      "operation": "updated",
+      "entityId": "opencode:minimax-h3-image",
+      "operation": "added",
       "fields": [
-        "pricing"
+        "confidence",
+        "modalities",
+        "modelId",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status"
       ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.02,
-          "currency": "USD",
-          "input": 0.049999999999999996,
-          "output": 0.09999999999999999,
-          "unit": "1M tokens"
-        }
-      },
+      "before": null,
       "after": {
-        "pricing": {
-          "cachedInput": 0.02,
-          "currency": "USD",
-          "input": 0.04,
-          "output": 0.049999999999999996,
-          "unit": "1M tokens"
-        }
+        "confidence": "official",
+        "modalities": [],
+        "modelId": "opencode:minimax-h3-image",
+        "provider": "opencode",
+        "providerModelId": "minimax-h3-image",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "status": "available"
       },
-      "type": "availability_updated",
+      "type": "availability_added",
       "date": "2026-12-20",
       "observedAt": "2026-12-20",
-      "modelId": "openrouter:google/gemma-3-4b-it",
-      "provider": "openrouter",
+      "modelId": "opencode:minimax-h3-image",
+      "provider": "opencode",
       "confidence": "official",
       "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:c33c4f9aba76dd8a8c975545"
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:10c0abb508df9198d7fa66d5"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:minimax/minimax-m3.1-flash",
-      "operation": "updated",
+      "entityId": "opencode:minimax-h3-lite",
+      "operation": "added",
       "fields": [
-        "pricing"
+        "confidence",
+        "modalities",
+        "modelId",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status"
       ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.015,
-          "currency": "USD",
-          "input": 0.15,
-          "output": 0.6,
-          "unit": "1M tokens"
-        }
-      },
+      "before": null,
       "after": {
-        "pricing": {
-          "cachedInput": 0.0075,
-          "currency": "USD",
-          "input": 0.075,
-          "output": 0.3,
-          "unit": "1M tokens"
-        }
+        "confidence": "official",
+        "modalities": [],
+        "modelId": "opencode:minimax-h3-lite",
+        "provider": "opencode",
+        "providerModelId": "minimax-h3-lite",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "status": "available"
       },
-      "type": "availability_updated",
+      "type": "availability_added",
       "date": "2026-12-20",
       "observedAt": "2026-12-20",
-      "modelId": "openrouter:minimax/minimax-m3.1-flash",
-      "provider": "openrouter",
+      "modelId": "opencode:minimax-h3-lite",
+      "provider": "opencode",
       "confidence": "official",
       "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:128aef0bd37cf7839ac09b04"
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:1d3bec64fcba2f451dc1c211"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:moonshotai/kimi-k2.5",
-      "operation": "updated",
+      "entityId": "opencode:minimax-h3-video",
+      "operation": "added",
       "fields": [
-        "pricing"
+        "confidence",
+        "modalities",
+        "modelId",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status"
       ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.15,
-          "currency": "USD",
-          "input": 0.6,
-          "output": 3,
-          "unit": "1M tokens"
-        }
-      },
+      "before": null,
       "after": {
-        "pricing": {
-          "cachedInput": 0.15,
-          "currency": "USD",
-          "input": 0.5,
-          "output": 2.5,
-          "unit": "1M tokens"
-        }
+        "confidence": "official",
+        "modalities": [],
+        "modelId": "opencode:minimax-h3-video",
+        "provider": "opencode",
+        "providerModelId": "minimax-h3-video",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "status": "available"
       },
-      "type": "availability_updated",
+      "type": "availability_added",
       "date": "2026-12-20",
       "observedAt": "2026-12-20",
-      "modelId": "openrouter:moonshotai/kimi-k2.5",
-      "provider": "openrouter",
+      "modelId": "opencode:minimax-h3-video",
+      "provider": "opencode",
       "confidence": "official",
       "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:2c86b8efc70430af81d3ff91"
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:669f959eafbb1b9d72f96351"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-5.1",
+      "entityId": "openrouter:qwen/qwen3.5-9b",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.17013999999999999,
+          "cachedInput": 0.0765,
           "currency": "USD",
-          "input": 0.94,
-          "output": 2.95,
+          "input": 0.08499999999999999,
+          "output": 0.125,
           "unit": "1M tokens"
         }
       },
       "after": {
         "pricing": {
-          "cachedInput": 0.1794,
+          "cachedInput": 0.07,
           "currency": "USD",
-          "input": 0.966,
-          "output": 3.036,
+          "input": 0.078,
+          "output": 0.11499999999999999,
           "unit": "1M tokens"
         }
       },
       "type": "availability_updated",
       "date": "2026-12-20",
       "observedAt": "2026-12-20",
-      "modelId": "openrouter:z-ai/glm-5.1",
+      "modelId": "openrouter:qwen/qwen3.5-9b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:6540da3993880c3d9d9bb1b1"
+      "id": "change:4cbf393afd8ac1a19b6db1da"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-5.1:tee",
+      "entityId": "openrouter:qwen/qwen3.6-35b-a3b",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.17013999999999999,
+          "cachedInput": 0.108,
           "currency": "USD",
-          "input": 0.94,
-          "output": 2.95,
+          "input": 0.12,
+          "output": 0.8999999999999999,
           "unit": "1M tokens"
         }
       },
       "after": {
         "pricing": {
-          "cachedInput": 0.19999999999999998,
+          "cachedInput": 0.105,
           "currency": "USD",
-          "input": 1.25,
-          "output": 4,
+          "input": 0.117,
+          "output": 0.878,
           "unit": "1M tokens"
         }
       },
       "type": "availability_updated",
       "date": "2026-12-20",
       "observedAt": "2026-12-20",
-      "modelId": "openrouter:z-ai/glm-5.1:tee",
+      "modelId": "openrouter:qwen/qwen3.6-35b-a3b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:fa735bff52ee0182dc51e7b7"
+      "id": "change:633c161c5efd1bcd730f3e76"
     }
   ],
   "pricingChanges": [
     {
       "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
+      "entityId": "openrouter:qwen/qwen3.5-9b",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
-        "cachedInput": 0,
+        "cachedInput": 0.0765,
         "currency": "USD",
-        "input": 0.049999999999999996,
-        "output": 0.15,
+        "input": 0.08499999999999999,
+        "output": 0.125,
         "unit": "1M tokens"
       },
       "after": {
-        "cachedInput": 0.002,
+        "cachedInput": 0.07,
         "currency": "USD",
-        "input": 0.045,
-        "output": 0.19999999999999998,
+        "input": 0.078,
+        "output": 0.11499999999999999,
         "unit": "1M tokens"
       },
       "type": "price_change",
       "date": "2026-12-20",
       "observedAt": "2026-12-20",
-      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
+      "modelId": "openrouter:qwen/qwen3.5-9b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:160dd042b3328c50dd213130:pricing"
+      "id": "change:4cbf393afd8ac1a19b6db1da:pricing"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:google/gemma-3-4b-it",
+      "entityId": "openrouter:qwen/qwen3.6-35b-a3b",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.02,
+        "cachedInput": 0.108,
         "currency": "USD",
-        "input": 0.049999999999999996,
-        "output": 0.09999999999999999,
+        "input": 0.12,
+        "output": 0.8999999999999999,
         "unit": "1M tokens"
       },
       "after": {
-        "cachedInput": 0.02,
+        "cachedInput": 0.105,
         "currency": "USD",
-        "input": 0.04,
-        "output": 0.049999999999999996,
+        "input": 0.117,
+        "output": 0.878,
         "unit": "1M tokens"
       },
       "type": "price_change",
       "date": "2026-12-20",
       "observedAt": "2026-12-20",
-      "modelId": "openrouter:google/gemma-3-4b-it",
+      "modelId": "openrouter:qwen/qwen3.6-35b-a3b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:c33c4f9aba76dd8a8c975545:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:minimax/minimax-m3.1-flash",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.015,
-        "currency": "USD",
-        "input": 0.15,
-        "output": 0.6,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.0075,
-        "currency": "USD",
-        "input": 0.075,
-        "output": 0.3,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-20",
-      "observedAt": "2026-12-20",
-      "modelId": "openrouter:minimax/minimax-m3.1-flash",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:128aef0bd37cf7839ac09b04:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:moonshotai/kimi-k2.5",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.15,
-        "currency": "USD",
-        "input": 0.6,
-        "output": 3,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.15,
-        "currency": "USD",
-        "input": 0.5,
-        "output": 2.5,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-20",
-      "observedAt": "2026-12-20",
-      "modelId": "openrouter:moonshotai/kimi-k2.5",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:2c86b8efc70430af81d3ff91:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-5.1",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.17013999999999999,
-        "currency": "USD",
-        "input": 0.94,
-        "output": 2.95,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.1794,
-        "currency": "USD",
-        "input": 0.966,
-        "output": 3.036,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-20",
-      "observedAt": "2026-12-20",
-      "modelId": "openrouter:z-ai/glm-5.1",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:6540da3993880c3d9d9bb1b1:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:z-ai/glm-5.1:tee",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.17013999999999999,
-        "currency": "USD",
-        "input": 0.94,
-        "output": 2.95,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.19999999999999998,
-        "currency": "USD",
-        "input": 1.25,
-        "output": 4,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-20",
-      "observedAt": "2026-12-20",
-      "modelId": "openrouter:z-ai/glm-5.1:tee",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:fa735bff52ee0182dc51e7b7:pricing"
+      "id": "change:633c161c5efd1bcd730f3e76:pricing"
     }
   ],
   "openModelChanges": [],
@@ -216083,6 +216188,420 @@
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
       "id": "change:fa735bff52ee0182dc51e7b7"
+    },
+    {
+      "dataset": "models",
+      "entityId": "opencode:minimax-h3-highspeed",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "opencode/minimax-h3-highspeed"
+        ],
+        "baseModels": [],
+        "confidence": "observed",
+        "identity": "unknown",
+        "modalities": [],
+        "name": "MiniMax H3 Highspeed",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-highspeed",
+      "provider": "Unknown",
+      "confidence": "observed",
+      "level": "derived",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:27aa6e424e83d32c188e5c24"
+    },
+    {
+      "dataset": "models",
+      "entityId": "opencode:minimax-h3-image",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "opencode/minimax-h3-image"
+        ],
+        "baseModels": [],
+        "confidence": "observed",
+        "identity": "unknown",
+        "modalities": [],
+        "name": "MiniMax H3 Image",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-image",
+      "provider": "Unknown",
+      "confidence": "observed",
+      "level": "derived",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:0465b81508fc3329f69e6a88"
+    },
+    {
+      "dataset": "models",
+      "entityId": "opencode:minimax-h3-lite",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "opencode/minimax-h3-lite"
+        ],
+        "baseModels": [],
+        "confidence": "observed",
+        "identity": "unknown",
+        "modalities": [],
+        "name": "MiniMax H3 Lite",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-lite",
+      "provider": "Unknown",
+      "confidence": "observed",
+      "level": "derived",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:316e337775f116e92ce12794"
+    },
+    {
+      "dataset": "models",
+      "entityId": "opencode:minimax-h3-video",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "opencode/minimax-h3-video"
+        ],
+        "baseModels": [],
+        "confidence": "observed",
+        "identity": "unknown",
+        "modalities": [],
+        "name": "MiniMax H3 Video",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-video",
+      "provider": "Unknown",
+      "confidence": "observed",
+      "level": "derived",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:c2f6aff5897977d3eb1ec740"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "opencode:minimax-h3-highspeed",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "modalities",
+        "modelId",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "modalities": [],
+        "modelId": "opencode:minimax-h3-highspeed",
+        "provider": "opencode",
+        "providerModelId": "minimax-h3-highspeed",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "status": "available"
+      },
+      "type": "availability_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-highspeed",
+      "provider": "opencode",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:ceadae41b7dcae60087763bc"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "opencode:minimax-h3-image",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "modalities",
+        "modelId",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "modalities": [],
+        "modelId": "opencode:minimax-h3-image",
+        "provider": "opencode",
+        "providerModelId": "minimax-h3-image",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "status": "available"
+      },
+      "type": "availability_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-image",
+      "provider": "opencode",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:10c0abb508df9198d7fa66d5"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "opencode:minimax-h3-lite",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "modalities",
+        "modelId",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "modalities": [],
+        "modelId": "opencode:minimax-h3-lite",
+        "provider": "opencode",
+        "providerModelId": "minimax-h3-lite",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "status": "available"
+      },
+      "type": "availability_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-lite",
+      "provider": "opencode",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:1d3bec64fcba2f451dc1c211"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "opencode:minimax-h3-video",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "modalities",
+        "modelId",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "modalities": [],
+        "modelId": "opencode:minimax-h3-video",
+        "provider": "opencode",
+        "providerModelId": "minimax-h3-video",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official Zen membership; not maker attribution or release date",
+            "url": "https://opencode.ai/zen/v1/models"
+          }
+        ],
+        "status": "available"
+      },
+      "type": "availability_added",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "opencode:minimax-h3-video",
+      "provider": "opencode",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://opencode.ai/zen/v1/models",
+      "id": "change:669f959eafbb1b9d72f96351"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3.5-9b",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.0765,
+          "currency": "USD",
+          "input": 0.08499999999999999,
+          "output": 0.125,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.07,
+          "currency": "USD",
+          "input": 0.078,
+          "output": 0.11499999999999999,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "openrouter:qwen/qwen3.5-9b",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:4cbf393afd8ac1a19b6db1da"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3.6-35b-a3b",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.108,
+          "currency": "USD",
+          "input": 0.12,
+          "output": 0.8999999999999999,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.105,
+          "currency": "USD",
+          "input": 0.117,
+          "output": 0.878,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-20",
+      "observedAt": "2026-12-20",
+      "modelId": "openrouter:qwen/qwen3.6-35b-a3b",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:633c161c5efd1bcd730f3e76"
     }
   ],
   "watchlist": [
@@ -216104,7 +216623,7 @@
     },
     {
       "kind": "incomplete",
-      "text": "51 current endpoints do not have complete, fresh pricing evidence, so they are not counted as free or paid."
+      "text": "55 current endpoints do not have complete, fresh pricing evidence, so they are not counted as free or paid."
     },
     {
       "kind": "source",
@@ -216125,16 +216644,16 @@
     "failedSources": 11
   },
   "snapshot": {
-    "trackedModels": 1156,
-    "canonicalModels": 1051,
-    "availableEndpoints": 523,
+    "trackedModels": 1160,
+    "canonicalModels": 1055,
+    "availableEndpoints": 527,
     "freeEndpoints": 18,
     "paidEndpoints": 454,
     "openModels": 113,
     "openSource": 106,
     "openWeights": 7,
     "proprietary": 0,
-    "unknownOpenness": 938,
+    "unknownOpenness": 942,
     "providers": 9,
     "notableReleasesThisYear": 8,
     "notableReleasesThisMonth": 0
