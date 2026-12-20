@@ -4999,6 +4999,54 @@
     "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
   },
   {
+    "id": "opencode:hy4",
+    "modelId": "opencode:hy4",
+    "provider": "opencode",
+    "providerModelId": "hy4",
+    "status": "available",
+    "free": false,
+    "context": 1048576,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": null,
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "pricing": {
+      "input": 0.834,
+      "output": 2.501,
+      "cachedInput": 0.042,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://models.dev/api.json",
+        "label": "Secondary catalog capabilities; exact provider model ID",
+        "confidence": "observed",
+        "lastChecked": "2026-12-20"
+      },
+      {
+        "url": "https://opencode.ai/docs/zen/",
+        "label": "Official published Zen token prices",
+        "confidence": "official",
+        "lastChecked": "2026-12-20"
+      },
+      {
+        "url": "https://opencode.ai/zen/v1/models",
+        "label": "Official Zen membership; not maker attribution or release date",
+        "confidence": "official",
+        "lastChecked": "2026-12-20"
+      }
+    ],
+    "firstSeen": "2026-12-20",
+    "lastChecked": "2026-12-20",
+    "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
+  },
+  {
     "id": "opencode:hy4-flash-free",
     "modelId": "opencode:hy4-flash-free",
     "provider": "opencode",
@@ -6111,6 +6159,55 @@
     "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
   },
   {
+    "id": "opencode:minimax-m3.1-flash",
+    "modelId": "opencode:minimax-m3.1-flash",
+    "provider": "opencode",
+    "providerModelId": "minimax-m3.1-flash",
+    "status": "available",
+    "free": false,
+    "context": 1000000,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": null,
+    "modalities": [
+      "image",
+      "text",
+      "video"
+    ],
+    "pricing": {
+      "input": 0.15,
+      "output": 0.6,
+      "cachedInput": 0.015,
+      "cachedOutput": 0.15,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://models.dev/api.json",
+        "label": "Secondary catalog capabilities; exact provider model ID",
+        "confidence": "observed",
+        "lastChecked": "2026-12-20"
+      },
+      {
+        "url": "https://opencode.ai/docs/zen/",
+        "label": "Official published Zen token prices",
+        "confidence": "official",
+        "lastChecked": "2026-12-20"
+      },
+      {
+        "url": "https://opencode.ai/zen/v1/models",
+        "label": "Official Zen membership; not maker attribution or release date",
+        "confidence": "official",
+        "lastChecked": "2026-12-20"
+      }
+    ],
+    "firstSeen": "2026-12-20",
+    "lastChecked": "2026-12-20",
+    "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
+  },
+  {
     "id": "opencode:minimax-m3.1-flash-free",
     "modelId": "opencode:minimax-m3.1-flash-free",
     "provider": "opencode",
@@ -6784,6 +6881,54 @@
       }
     ],
     "firstSeen": "2026-09-17",
+    "lastChecked": "2026-12-20",
+    "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
+  },
+  {
+    "id": "opencode:nemotron-3.5-super-vl",
+    "modelId": "opencode:nemotron-3.5-super-vl",
+    "provider": "opencode",
+    "providerModelId": "nemotron-3.5-super-vl",
+    "status": "available",
+    "free": false,
+    "context": 262144,
+    "reasoning": true,
+    "tools": true,
+    "structuredOutput": null,
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "pricing": {
+      "input": 0.15,
+      "output": 0.5,
+      "cachedInput": 0.02,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://models.dev/api.json",
+        "label": "Secondary catalog capabilities; exact provider model ID",
+        "confidence": "observed",
+        "lastChecked": "2026-12-20"
+      },
+      {
+        "url": "https://opencode.ai/docs/zen/",
+        "label": "Official published Zen token prices",
+        "confidence": "official",
+        "lastChecked": "2026-12-20"
+      },
+      {
+        "url": "https://opencode.ai/zen/v1/models",
+        "label": "Official Zen membership; not maker attribution or release date",
+        "confidence": "official",
+        "lastChecked": "2026-12-20"
+      }
+    ],
+    "firstSeen": "2026-12-20",
     "lastChecked": "2026-12-20",
     "notes": "Availability is official; capability and price provenance is field-specific in sources. Null means unknown. Free is token pricing, not an unlimited usage entitlement. Documented discounts and tier conditions may apply; consult source."
   },
@@ -9248,9 +9393,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.78,
-      "output": 2.34,
-      "cachedInput": 0.025740000000000002,
+      "input": 1,
+      "output": 3,
+      "cachedInput": 0.03,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -26396,9 +26541,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 1,
-      "cachedInput": 0.049999999999999996,
+      "input": 0.065,
+      "output": 0.75,
+      "cachedInput": 0.0325,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
