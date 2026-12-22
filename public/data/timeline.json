@@ -39,6 +39,48 @@
     }
   },
   {
+    "id": "event:37ccf743e851ec4c677e7e80",
+    "date": "2026-12-22",
+    "type": "availability_removed",
+    "modelId": "openrouter:inclusionai/ling-3.0-flash",
+    "title": "availability removed: inclusionai/ling-3.0-flash",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
+    "id": "event:3985243612002732ce8e171e",
+    "date": "2026-12-22",
+    "type": "availability_removed",
+    "modelId": "openrouter:nvidia/nemotron-3-nano-30b-a3b",
+    "title": "availability removed: nvidia/nemotron-3-nano-30b-a3b",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
     "id": "event:3f95e2cb4e13f139650d70f4",
     "date": "2026-12-22",
     "type": "price_change",
@@ -71,6 +113,45 @@
         "input": 0.474,
         "output": 1.4389999999999998,
         "cachedInput": 0.015,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:47c00df3076b358f3e6ce045",
+    "date": "2026-12-22",
+    "type": "price_change",
+    "modelId": "openrouter:deepseek/deepseek-v4-pro",
+    "title": "price change: deepseek/deepseek-v4-pro",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.888188,
+        "output": 1.5082,
+        "cachedInput": 0.19999999999999998,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.7843,
+        "output": 1.5734000000000001,
+        "cachedInput": 0.19999999999999998,
         "cachedOutput": null,
         "currency": "USD",
         "unit": "1M tokens"
@@ -156,6 +237,84 @@
     }
   },
   {
+    "id": "event:64f68fa4d6fd2fffd4f8a270",
+    "date": "2026-12-22",
+    "type": "price_change",
+    "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
+    "title": "price change: deepseek/deepseek-v4.1-flash-1214:batch",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.045,
+        "output": 0.19399999999999998,
+        "cachedInput": 0.002,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.045,
+        "output": 0.14700000000000002,
+        "cachedInput": 0.002,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:6929958419358aa1a401c5d5",
+    "date": "2026-12-22",
+    "type": "price_change",
+    "modelId": "openrouter:minimax/minimax-m3.1-flash",
+    "title": "price change: minimax/minimax-m3.1-flash",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6,
+        "cachedInput": 0.015,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.075,
+        "output": 0.3,
+        "cachedInput": 0.0075,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
     "id": "event:7609db96035bd8ac149b7577",
     "date": "2026-12-22",
     "type": "price_change",
@@ -234,6 +393,84 @@
     }
   },
   {
+    "id": "event:888f840f00299f488520712a",
+    "date": "2026-12-22",
+    "type": "price_change",
+    "modelId": "openrouter:google/gemma-3-27b-it",
+    "title": "price change: google/gemma-3-27b-it",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.08,
+        "output": 0.16,
+        "cachedInput": 0.04,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.08,
+        "output": 0.44999999999999996,
+        "cachedInput": 0.04,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:8b41e8c85730de7d6fc0be4f",
+    "date": "2026-12-22",
+    "type": "price_change",
+    "modelId": "openrouter:amazon/ergo-1.0:batch",
+    "title": "price change: amazon/ergo-1.0:batch",
+    "provider": "openrouter",
+    "notable": false,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.474,
+        "output": 1.4389999999999998,
+        "cachedInput": 0.015,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.47,
+        "output": 1.467,
+        "cachedInput": 0.015,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
     "id": "event:8c97b8e7a1b01d5c6a89b5ac",
     "date": "2026-12-22",
     "type": "price_change",
@@ -271,6 +508,27 @@
         "unit": "1M tokens"
       }
     }
+  },
+  {
+    "id": "event:8f01b514a8fd1005fffa1c31",
+    "date": "2026-12-22",
+    "type": "availability_added",
+    "modelId": "openrouter:anthropic/claude-opus-5.6:batch",
+    "title": "availability added: anthropic/claude-opus-5.6:batch",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": null,
+    "after": "available"
   },
   {
     "id": "event:9ce0e98b82f2bfbeb70815e8",
@@ -429,6 +687,66 @@
     }
   },
   {
+    "id": "event:af0ceb397af8d41df0cfabf8",
+    "date": "2026-12-22",
+    "type": "availability_added",
+    "modelId": "openrouter:particle-ai/particle-1:free",
+    "title": "availability added: particle-ai/particle-1:free",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "removed",
+    "after": "available"
+  },
+  {
+    "id": "event:bc40afa3b5bb1a637d1c868b",
+    "date": "2026-12-22",
+    "type": "price_change",
+    "modelId": "openrouter:z-ai/glm-5.1",
+    "title": "price change: z-ai/glm-5.1",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.966,
+        "output": 3.036,
+        "cachedInput": 0.1794,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 1.25,
+        "output": 4,
+        "cachedInput": 0.19999999999999998,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
     "id": "event:c282e24e4f3d25b9998ea635",
     "date": "2026-12-22",
     "type": "price_change",
@@ -487,6 +805,84 @@
     "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
     "before": null,
     "after": "available"
+  },
+  {
+    "id": "event:c746559151f7d4a267682159",
+    "date": "2026-12-22",
+    "type": "price_change",
+    "modelId": "openrouter:~deepseek/deepseek-flash-latest",
+    "title": "price change: ~deepseek/deepseek-flash-latest",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.034,
+        "output": 0.45999999999999996,
+        "cachedInput": 0.009,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6,
+        "cachedInput": 0.003,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:d18be182abc8643fe3691149",
+    "date": "2026-12-22",
+    "type": "price_change",
+    "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
+    "title": "price change: deepseek/deepseek-v4.1-flash-1214",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.034,
+        "output": 0.45999999999999996,
+        "cachedInput": 0.009,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6,
+        "cachedInput": 0.003,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
   },
   {
     "id": "event:d2dc7c79d3d1c3b6002a7ca9",
@@ -645,6 +1041,27 @@
     }
   },
   {
+    "id": "event:e3ebbebe6d6ead2ddcff600f",
+    "date": "2026-12-22",
+    "type": "availability_removed",
+    "modelId": "openrouter:nousresearch/hermes-4-405b",
+    "title": "availability removed: nousresearch/hermes-4-405b",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
     "id": "event:ef3ca84e0f5927d3abddd739",
     "date": "2026-12-22",
     "type": "price_change",
@@ -684,6 +1101,27 @@
     }
   },
   {
+    "id": "event:f8893abeb72a95e1aee3a028",
+    "date": "2026-12-22",
+    "type": "availability_added",
+    "modelId": "openrouter:anthropic/claude-sonnet-5.6:batch",
+    "title": "availability added: anthropic/claude-sonnet-5.6:batch",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": null,
+    "after": "available"
+  },
+  {
     "id": "event:fc88623eb20d54bb0824919c",
     "date": "2026-12-22",
     "type": "price_change",
@@ -721,6 +1159,25 @@
         "unit": "1M tokens"
       }
     }
+  },
+  {
+    "id": "history:214ad828c62a544d46d84c75",
+    "date": "2026-12-22",
+    "type": "repository_created",
+    "modelId": "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "title": "repository created: NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "provider": "NVIDIA",
+    "notable": false,
+    "confidence": "official",
+    "description": "Hugging Face repository creation date, not a verified model launch. Derivative checkpoints remain separate from foundation releases.",
+    "sources": [
+      {
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+        "label": "Official organization model card and Hub metadata",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ]
   },
   {
     "id": "event:095b071441791b50b06b3393",
@@ -2932,6 +3389,44 @@
         "unit": "1M tokens"
       }
     }
+  },
+  {
+    "id": "history:6f88a1baf6b92be187df5271",
+    "date": "2026-12-20",
+    "type": "repository_created",
+    "modelId": "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "title": "repository created: NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "provider": "NVIDIA",
+    "notable": false,
+    "confidence": "official",
+    "description": "Hugging Face repository creation date, not a verified model launch. Derivative checkpoints remain separate from foundation releases.",
+    "sources": [
+      {
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+        "label": "Official organization model card and Hub metadata",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ]
+  },
+  {
+    "id": "history:b5a075f0922f0f1332939550",
+    "date": "2026-12-20",
+    "type": "repository_created",
+    "modelId": "hf:nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+    "title": "repository created: NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+    "provider": "NVIDIA",
+    "notable": false,
+    "confidence": "official",
+    "description": "Hugging Face repository creation date, not a verified model launch. Derivative checkpoints remain separate from foundation releases.",
+    "sources": [
+      {
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+        "label": "Official organization model card and Hub metadata",
+        "confidence": "official",
+        "lastChecked": "2026-12-22"
+      }
+    ]
   },
   {
     "id": "event:0923629e02b5481136d2e622",
