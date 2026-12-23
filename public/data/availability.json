@@ -8429,9 +8429,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cachedInput": 0.003,
+      "input": 0.019000000000000003,
+      "output": 0.13,
+      "cachedInput": 0.0006,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -9702,8 +9702,8 @@
       "text"
     ],
     "pricing": {
-      "input": 0.448,
-      "output": 1.357,
+      "input": 0.48500000000000004,
+      "output": 1.466,
       "cachedInput": 0.015,
       "cachedOutput": null,
       "currency": "USD",
@@ -12801,9 +12801,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.888188,
-      "output": 1.5082,
-      "cachedInput": 0.19999999999999998,
+      "input": 0.7454299999999999,
+      "output": 1.5157,
+      "cachedInput": 0.21,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -13052,9 +13052,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cachedInput": 0.003,
+      "input": 0.019000000000000003,
+      "output": 0.13,
+      "cachedInput": 0.0006,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -13089,7 +13089,7 @@
     ],
     "pricing": {
       "input": 0.024,
-      "output": 0.093,
+      "output": 0.088,
       "cachedInput": 0.001,
       "cachedOutput": null,
       "currency": "USD",
@@ -15289,9 +15289,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.075,
-      "output": 0.22499999999999998,
-      "cachedInput": 0.0375,
+      "input": 0.06375,
+      "output": 0.19125,
+      "cachedInput": 0.031875,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -16376,8 +16376,8 @@
       "text"
     ],
     "pricing": {
-      "input": 3.1999999999999997,
-      "output": 17.6,
+      "input": 4,
+      "output": 22,
       "cachedInput": null,
       "cachedOutput": null,
       "currency": "USD",
@@ -17946,9 +17946,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cachedInput": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cachedInput": 0.0075,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -28921,6 +28921,41 @@
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
   {
+    "id": "openrouter:scaledown/toolcall-fast",
+    "modelId": "openrouter:scaledown/toolcall-fast",
+    "provider": "openrouter",
+    "providerModelId": "scaledown/toolcall-fast",
+    "status": "available",
+    "free": false,
+    "context": 100000,
+    "reasoning": null,
+    "tools": true,
+    "structuredOutput": null,
+    "modalities": [
+      "text"
+    ],
+    "pricing": {
+      "input": 0.04,
+      "output": 0,
+      "cachedInput": null,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-23"
+      }
+    ],
+    "firstSeen": "2026-12-23",
+    "lastChecked": "2026-12-23",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
     "id": "openrouter:scaledown/toolcall-fast:free",
     "modelId": "openrouter:scaledown/toolcall-fast:free",
     "provider": "openrouter",
@@ -31559,9 +31594,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.966,
-      "output": 3.036,
-      "cachedInput": 0.1794,
+      "input": 1.25,
+      "output": 4,
+      "cachedInput": 0.19999999999999998,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
