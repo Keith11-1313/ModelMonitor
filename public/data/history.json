@@ -8771,6 +8771,36 @@
         "openrouter:nousresearch/hermes-4-405b",
         "openrouter:nvidia/nemotron-3-nano-30b-a3b"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "opencode",
+      "available": 146,
+      "free": 11,
+      "paid": 88,
+      "unknown": 47,
+      "baseline": false,
+      "upsert": [],
+      "removed": []
+    },
+    {
+      "date": "2026-12-23",
+      "provider": "openrouter",
+      "available": 488,
+      "free": 18,
+      "paid": 462,
+      "unknown": 8,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "openrouter:google/gemini-nano-banana-3:batch",
+          "modelId": "openrouter:google/gemini-nano-banana-3:batch",
+          "free": false
+        }
+      ],
+      "removed": [
+        "openrouter:scaledown/toolcall-fast:free"
+      ]
     }
   ]
 }
