@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
   "baseline": false,
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "periodStart": "2026-12-25",
-  "periodEnd": "2026-12-25",
+  "periodEnd": "2026-12-26",
   "summary": {
     "newModels": 1,
     "newNotableReleases": 0,
     "becameFree": 0,
     "noLongerFree": 0,
-    "priceChanges": 7,
+    "priceChanges": 5,
     "availabilityAdded": 1,
     "availabilityRemoved": 0,
     "newOpenModels": 0,
@@ -17,74 +17,63 @@
     "historicalChanges": 0,
     "modelUpdates": 0,
     "modelRemovals": 0,
-    "availabilityUpdates": 7
+    "availabilityUpdates": 5
   },
   "highlights": [
     {
-      "id": "change:28a96be61b63df7e71d53c12:pricing",
-      "level": "fact",
-      "text": "DeepSeek: DeepSeek V4.1 Flash's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:b88daf6c60d95d7394f41f21:pricing",
+      "id": "change:b30df0fc21eb37e92e72c967:pricing",
       "level": "fact",
       "text": "DeepSeek: DeepSeek V4.1 Flash 1017's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:c679f139277f203df3d06323:pricing",
-      "level": "fact",
-      "text": "DeepSeek: DeepSeek V4.1 Flash 1214's token pricing changed on openrouter.",
-      "url": "https://openrouter.ai/api/v1/models"
-    },
-    {
-      "id": "change:111f1103031576aaefaac420:pricing",
+      "id": "change:9fcd4dba66acadf05d4fbdcb:pricing",
       "level": "fact",
       "text": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)'s token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:fb4f1b5cf0944d9931142488:pricing",
+      "id": "change:be2483ee42a1dc1d47a2d34b:pricing",
       "level": "fact",
-      "text": "Google: Gemma 4 26B A4B 's token pricing changed on openrouter.",
+      "text": "Google: Gemma 4 31B's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:5b79d461ff02eb1afe436b0e:pricing",
+      "id": "change:1765369aa4a8e5905a3a61df:pricing",
       "level": "fact",
       "text": "MiniMax: MiniMax M3.1 Flash's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:8a7c8ab4866a8b2c9debd2b1:pricing",
+      "id": "change:13ed2745027e456e507c564d:pricing",
       "level": "fact",
-      "text": "DeepSeek: DeepSeek Flash Latest's token pricing changed on openrouter.",
+      "text": "Qwen: Qwen3.5 397B A17B's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:bf2c84d9ee28d8d06d176bb2",
+      "id": "change:759ef802efafe86af458ccc1",
       "level": "fact",
-      "text": "MoonshotAI: Kimi K3.2 Flash was added to the tracked model catalog.",
+      "text": "Tencent: Hy4.1 flash (TEE) was added to the tracked model catalog.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:19b26b6d75e5dae60e7525af",
+      "id": "change:e450da727e555cf595fdf8d0",
       "level": "fact",
-      "text": "MoonshotAI: Kimi K3.2 Flash became available on openrouter.",
+      "text": "Tencent: Hy4.1 flash (TEE) became available on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     }
   ],
   "modelChanges": [
     {
       "dataset": "models",
-      "entityId": "openrouter:moonshotai/kimi-k3.2-flash",
+      "entityId": "openrouter:tencent/hy4.1-flash:tee",
       "operation": "added",
       "fields": [
         "aliases",
         "baseModels",
         "confidence",
         "context",
+        "hfId",
         "identity",
         "modalities",
         "name",
@@ -99,19 +88,19 @@
       "before": null,
       "after": {
         "aliases": [
-          "moonshotai/kimi-k3.2-flash",
-          "openrouter/moonshotai/kimi-k3.2-flash"
+          "openrouter/tencent/hy4.1-flash:tee",
+          "tencent/hy4.1-flash:tee"
         ],
         "baseModels": [],
         "confidence": "official",
         "context": 1048576,
+        "hfId": "tencent/Hy4.1-flash",
         "identity": "unknown",
         "modalities": [
           "image",
-          "text",
-          "video"
+          "text"
         ],
-        "name": "MoonshotAI: Kimi K3.2 Flash",
+        "name": "Tencent: Hy4.1 flash (TEE)",
         "openness": "unknown",
         "provider": "Unknown",
         "reasoning": true,
@@ -127,52 +116,17 @@
         "type": "model"
       },
       "type": "model_added",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
-      "modelId": "openrouter:moonshotai/kimi-k3.2-flash",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:tencent/hy4.1-flash:tee",
       "provider": "Unknown",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:bf2c84d9ee28d8d06d176bb2"
+      "id": "change:759ef802efafe86af458ccc1"
     }
   ],
   "availabilityChanges": [
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-v4.1-flash",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.002,
-          "currency": "USD",
-          "input": 0.13,
-          "output": 0.59,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.018,
-          "currency": "USD",
-          "input": 0.049999999999999996,
-          "output": 0.24,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
-      "modelId": "openrouter:deepseek/deepseek-v4.1-flash",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:28a96be61b63df7e71d53c12"
-    },
     {
       "dataset": "availability",
       "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1017",
@@ -182,15 +136,6 @@
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.0029,
-          "currency": "USD",
-          "input": 0.098,
-          "output": 0.29400000000000004,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
           "cachedInput": 0.0111,
           "currency": "USD",
           "input": 0.04,
@@ -198,50 +143,24 @@
           "unit": "1M tokens"
         }
       },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.0025,
+          "currency": "USD",
+          "input": 0.045,
+          "output": 0.25,
+          "unit": "1M tokens"
+        }
+      },
       "type": "availability_updated",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
       "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1017",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:b88daf6c60d95d7394f41f21"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.006,
-          "currency": "USD",
-          "input": 0.013000000000000001,
-          "output": 0.21,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.018,
-          "currency": "USD",
-          "input": 0.02,
-          "output": 0.09999999999999999,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
-      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:c679f139277f203df3d06323"
+      "id": "change:b30df0fc21eb37e92e72c967"
     },
     {
       "dataset": "availability",
@@ -254,8 +173,8 @@
         "pricing": {
           "cachedInput": 0.001,
           "currency": "USD",
-          "input": 0.024999999999999998,
-          "output": 0.15,
+          "input": 0.027,
+          "output": 0.159,
           "unit": "1M tokens"
         }
       },
@@ -263,55 +182,55 @@
         "pricing": {
           "cachedInput": 0.001,
           "currency": "USD",
-          "input": 0.027,
-          "output": 0.159,
+          "input": 0.026000000000000002,
+          "output": 0.151,
           "unit": "1M tokens"
         }
       },
       "type": "availability_updated",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
       "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:111f1103031576aaefaac420"
+      "id": "change:9fcd4dba66acadf05d4fbdcb"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:google/gemma-4-26b-a4b-it",
+      "entityId": "openrouter:google/gemma-4-31b-it",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.0375,
+          "cachedInput": 0.034,
           "currency": "USD",
-          "input": 0.075,
-          "output": 0.22499999999999998,
+          "input": 0.06899999999999999,
+          "output": 0.11499999999999999,
           "unit": "1M tokens"
         }
       },
       "after": {
         "pricing": {
-          "cachedInput": 0.028124999999999997,
+          "cachedInput": 0.034,
           "currency": "USD",
-          "input": 0.056249999999999994,
-          "output": 0.16875,
+          "input": 0.06899999999999999,
+          "output": 0.116,
           "unit": "1M tokens"
         }
       },
       "type": "availability_updated",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
-      "modelId": "openrouter:google/gemma-4-26b-a4b-it",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:google/gemma-4-31b-it",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:fb4f1b5cf0944d9931142488"
+      "id": "change:be2483ee42a1dc1d47a2d34b"
     },
     {
       "dataset": "availability",
@@ -322,15 +241,6 @@
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.015,
-          "currency": "USD",
-          "input": 0.15,
-          "output": 0.6,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
           "cachedInput": 0.0075,
           "currency": "USD",
           "input": 0.075,
@@ -338,19 +248,63 @@
           "unit": "1M tokens"
         }
       },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
       "type": "availability_updated",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
       "modelId": "openrouter:minimax/minimax-m3.1-flash",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:5b79d461ff02eb1afe436b0e"
+      "id": "change:1765369aa4a8e5905a3a61df"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:moonshotai/kimi-k3.2-flash",
+      "entityId": "openrouter:qwen/qwen3.5-397b-a17b",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.22,
+          "currency": "USD",
+          "input": 0.44999999999999996,
+          "output": 3,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.3,
+          "currency": "USD",
+          "input": 0.5,
+          "output": 3.5999999999999996,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3.5-397b-a17b",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:13ed2745027e456e507c564d"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:tencent/hy4.1-flash:tee",
       "operation": "added",
       "fields": [
         "confidence",
@@ -374,19 +328,18 @@
         "free": false,
         "modalities": [
           "image",
-          "text",
-          "video"
+          "text"
         ],
-        "modelId": "openrouter:moonshotai/kimi-k3.2-flash",
+        "modelId": "openrouter:tencent/hy4.1-flash:tee",
         "pricing": {
-          "cachedInput": 0.006,
+          "cachedInput": 0.015,
           "currency": "USD",
-          "input": 0.3,
-          "output": 1.2,
+          "input": 0.15,
+          "output": 0.6,
           "unit": "1M tokens"
         },
         "provider": "openrouter",
-        "providerModelId": "moonshotai/kimi-k3.2-flash",
+        "providerModelId": "tencent/hy4.1-flash:tee",
         "reasoning": true,
         "sources": [
           {
@@ -400,83 +353,17 @@
         "tools": true
       },
       "type": "availability_added",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
-      "modelId": "openrouter:moonshotai/kimi-k3.2-flash",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:tencent/hy4.1-flash:tee",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:19b26b6d75e5dae60e7525af"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:~deepseek/deepseek-flash-latest",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "pricing": {
-          "cachedInput": 0.006,
-          "currency": "USD",
-          "input": 0.013000000000000001,
-          "output": 0.21,
-          "unit": "1M tokens"
-        }
-      },
-      "after": {
-        "pricing": {
-          "cachedInput": 0.018,
-          "currency": "USD",
-          "input": 0.02,
-          "output": 0.09999999999999999,
-          "unit": "1M tokens"
-        }
-      },
-      "type": "availability_updated",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
-      "modelId": "openrouter:~deepseek/deepseek-flash-latest",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:8a7c8ab4866a8b2c9debd2b1"
+      "id": "change:e450da727e555cf595fdf8d0"
     }
   ],
   "pricingChanges": [
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-v4.1-flash",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.002,
-        "currency": "USD",
-        "input": 0.13,
-        "output": 0.59,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.018,
-        "currency": "USD",
-        "input": 0.049999999999999996,
-        "output": 0.24,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
-      "modelId": "openrouter:deepseek/deepseek-v4.1-flash",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:28a96be61b63df7e71d53c12:pricing"
-    },
     {
       "dataset": "availability",
       "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1017",
@@ -485,59 +372,28 @@
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.0029,
-        "currency": "USD",
-        "input": 0.098,
-        "output": 0.29400000000000004,
-        "unit": "1M tokens"
-      },
-      "after": {
         "cachedInput": 0.0111,
         "currency": "USD",
         "input": 0.04,
         "output": 0.3,
         "unit": "1M tokens"
       },
+      "after": {
+        "cachedInput": 0.0025,
+        "currency": "USD",
+        "input": 0.045,
+        "output": 0.25,
+        "unit": "1M tokens"
+      },
       "type": "price_change",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
       "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1017",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:b88daf6c60d95d7394f41f21:pricing"
-    },
-    {
-      "dataset": "availability",
-      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
-      "operation": "updated",
-      "fields": [
-        "pricing"
-      ],
-      "before": {
-        "cachedInput": 0.006,
-        "currency": "USD",
-        "input": 0.013000000000000001,
-        "output": 0.21,
-        "unit": "1M tokens"
-      },
-      "after": {
-        "cachedInput": 0.018,
-        "currency": "USD",
-        "input": 0.02,
-        "output": 0.09999999999999999,
-        "unit": "1M tokens"
-      },
-      "type": "price_change",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
-      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214",
-      "provider": "openrouter",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:c679f139277f203df3d06323:pricing"
+      "id": "change:b30df0fc21eb37e92e72c967:pricing"
     },
     {
       "dataset": "availability",
@@ -549,57 +405,57 @@
       "before": {
         "cachedInput": 0.001,
         "currency": "USD",
-        "input": 0.024999999999999998,
-        "output": 0.15,
+        "input": 0.027,
+        "output": 0.159,
         "unit": "1M tokens"
       },
       "after": {
         "cachedInput": 0.001,
         "currency": "USD",
-        "input": 0.027,
-        "output": 0.159,
+        "input": 0.026000000000000002,
+        "output": 0.151,
         "unit": "1M tokens"
       },
       "type": "price_change",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
       "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:111f1103031576aaefaac420:pricing"
+      "id": "change:9fcd4dba66acadf05d4fbdcb:pricing"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:google/gemma-4-26b-a4b-it",
+      "entityId": "openrouter:google/gemma-4-31b-it",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.0375,
+        "cachedInput": 0.034,
         "currency": "USD",
-        "input": 0.075,
-        "output": 0.22499999999999998,
+        "input": 0.06899999999999999,
+        "output": 0.11499999999999999,
         "unit": "1M tokens"
       },
       "after": {
-        "cachedInput": 0.028124999999999997,
+        "cachedInput": 0.034,
         "currency": "USD",
-        "input": 0.056249999999999994,
-        "output": 0.16875,
+        "input": 0.06899999999999999,
+        "output": 0.116,
         "unit": "1M tokens"
       },
       "type": "price_change",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
-      "modelId": "openrouter:google/gemma-4-26b-a4b-it",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:google/gemma-4-31b-it",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:fb4f1b5cf0944d9931142488:pricing"
+      "id": "change:be2483ee42a1dc1d47a2d34b:pricing"
     },
     {
       "dataset": "availability",
@@ -609,59 +465,59 @@
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.015,
-        "currency": "USD",
-        "input": 0.15,
-        "output": 0.6,
-        "unit": "1M tokens"
-      },
-      "after": {
         "cachedInput": 0.0075,
         "currency": "USD",
         "input": 0.075,
         "output": 0.3,
         "unit": "1M tokens"
       },
+      "after": {
+        "cachedInput": 0.015,
+        "currency": "USD",
+        "input": 0.15,
+        "output": 0.6,
+        "unit": "1M tokens"
+      },
       "type": "price_change",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
       "modelId": "openrouter:minimax/minimax-m3.1-flash",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:5b79d461ff02eb1afe436b0e:pricing"
+      "id": "change:1765369aa4a8e5905a3a61df:pricing"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:~deepseek/deepseek-flash-latest",
+      "entityId": "openrouter:qwen/qwen3.5-397b-a17b",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.006,
+        "cachedInput": 0.22,
         "currency": "USD",
-        "input": 0.013000000000000001,
-        "output": 0.21,
+        "input": 0.44999999999999996,
+        "output": 3,
         "unit": "1M tokens"
       },
       "after": {
-        "cachedInput": 0.018,
+        "cachedInput": 0.3,
         "currency": "USD",
-        "input": 0.02,
-        "output": 0.09999999999999999,
+        "input": 0.5,
+        "output": 3.5999999999999996,
         "unit": "1M tokens"
       },
       "type": "price_change",
-      "date": "2026-12-25",
-      "observedAt": "2026-12-25",
-      "modelId": "openrouter:~deepseek/deepseek-flash-latest",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3.5-397b-a17b",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:8a7c8ab4866a8b2c9debd2b1:pricing"
+      "id": "change:13ed2745027e456e507c564d:pricing"
     }
   ],
   "openModelChanges": [],
@@ -224046,6 +223902,302 @@
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
       "id": "change:8a7c8ab4866a8b2c9debd2b1"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:tencent/hy4.1-flash:tee",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "hfId",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "reasoning",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "openrouter/tencent/hy4.1-flash:tee",
+          "tencent/hy4.1-flash:tee"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 1048576,
+        "hfId": "tencent/Hy4.1-flash",
+        "identity": "unknown",
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "name": "Tencent: Hy4.1 flash (TEE)",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:tencent/hy4.1-flash:tee",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:759ef802efafe86af458ccc1"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1017",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.0111,
+          "currency": "USD",
+          "input": 0.04,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.0025,
+          "currency": "USD",
+          "input": 0.045,
+          "output": 0.25,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1017",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:b30df0fc21eb37e92e72c967"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.001,
+          "currency": "USD",
+          "input": 0.027,
+          "output": 0.159,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.001,
+          "currency": "USD",
+          "input": 0.026000000000000002,
+          "output": 0.151,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:9fcd4dba66acadf05d4fbdcb"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:google/gemma-4-31b-it",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.034,
+          "currency": "USD",
+          "input": 0.06899999999999999,
+          "output": 0.11499999999999999,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.034,
+          "currency": "USD",
+          "input": 0.06899999999999999,
+          "output": 0.116,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:google/gemma-4-31b-it",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:be2483ee42a1dc1d47a2d34b"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:minimax/minimax-m3.1-flash",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.0075,
+          "currency": "USD",
+          "input": 0.075,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:minimax/minimax-m3.1-flash",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:1765369aa4a8e5905a3a61df"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3.5-397b-a17b",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.22,
+          "currency": "USD",
+          "input": 0.44999999999999996,
+          "output": 3,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.3,
+          "currency": "USD",
+          "input": 0.5,
+          "output": 3.5999999999999996,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3.5-397b-a17b",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:13ed2745027e456e507c564d"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:tencent/hy4.1-flash:tee",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "reasoning",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 1048576,
+        "free": false,
+        "modalities": [
+          "image",
+          "text"
+        ],
+        "modelId": "openrouter:tencent/hy4.1-flash:tee",
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "tencent/hy4.1-flash:tee",
+        "reasoning": true,
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:tencent/hy4.1-flash:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:e450da727e555cf595fdf8d0"
     }
   ],
   "watchlist": [
@@ -224083,21 +224235,21 @@
     }
   ],
   "health": {
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-26",
     "sources": 25,
     "failedSources": 10
   },
   "snapshot": {
-    "trackedModels": 1184,
-    "canonicalModels": 1079,
-    "availableEndpoints": 538,
+    "trackedModels": 1185,
+    "canonicalModels": 1080,
+    "availableEndpoints": 539,
     "freeEndpoints": 18,
-    "paidEndpoints": 465,
+    "paidEndpoints": 466,
     "openModels": 114,
     "openSource": 107,
     "openWeights": 7,
     "proprietary": 0,
-    "unknownOpenness": 965,
+    "unknownOpenness": 966,
     "providers": 9,
     "notableReleasesThisYear": 8,
     "notableReleasesThisMonth": 0
