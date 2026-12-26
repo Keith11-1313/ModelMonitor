@@ -8918,9 +8918,9 @@
       "video"
     ],
     "pricing": {
-      "input": 4,
-      "output": 20,
-      "cachedInput": 0.39999999999999997,
+      "input": 2,
+      "output": 10,
+      "cachedInput": 0.19999999999999998,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -9702,8 +9702,8 @@
       "text"
     ],
     "pricing": {
-      "input": 0.48500000000000004,
-      "output": 1.466,
+      "input": 0.5,
+      "output": 1.286,
       "cachedInput": 0.015,
       "cachedOutput": null,
       "currency": "USD",
@@ -17946,9 +17946,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cachedInput": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cachedInput": 0.0075,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -19591,9 +19591,9 @@
       "video"
     ],
     "pricing": {
-      "input": 4,
-      "output": 20,
-      "cachedInput": 0.39999999999999997,
+      "input": 2,
+      "output": 10,
+      "cachedInput": 0.19999999999999998,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -26280,7 +26280,7 @@
       "text"
     ],
     "pricing": {
-      "input": 0.09999999999999999,
+      "input": 0.09,
       "output": 0.3,
       "cachedInput": 0.09999999999999999,
       "cachedOutput": null,
@@ -26297,6 +26297,41 @@
       }
     ],
     "firstSeen": "2026-09-18",
+    "lastChecked": "2026-12-26",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "modelId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "provider": "openrouter",
+    "providerModelId": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "status": "available",
+    "free": false,
+    "context": 262144,
+    "reasoning": null,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "text"
+    ],
+    "pricing": {
+      "input": 0.09999999999999999,
+      "output": 0.32,
+      "cachedInput": 0.049999999999999996,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-26"
+      }
+    ],
+    "firstSeen": "2026-12-26",
     "lastChecked": "2026-12-26",
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
@@ -26544,6 +26579,41 @@
       }
     ],
     "firstSeen": "2026-09-18",
+    "lastChecked": "2026-12-26",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:qwen/qwen3-coder-next:tee",
+    "modelId": "openrouter:qwen/qwen3-coder-next:tee",
+    "provider": "openrouter",
+    "providerModelId": "qwen/qwen3-coder-next:tee",
+    "status": "available",
+    "free": false,
+    "context": 262144,
+    "reasoning": null,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "text"
+    ],
+    "pricing": {
+      "input": 0.11,
+      "output": 0.7999999999999999,
+      "cachedInput": 0.0495,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-26"
+      }
+    ],
+    "firstSeen": "2026-12-26",
     "lastChecked": "2026-12-26",
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },

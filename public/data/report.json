@@ -2,27 +2,645 @@
   "schemaVersion": 2,
   "baseline": false,
   "generatedAt": "2026-12-26",
-  "periodStart": "2026-12-25",
+  "periodStart": "2026-12-26",
   "periodEnd": "2026-12-26",
   "summary": {
-    "newModels": 0,
+    "newModels": 2,
     "newNotableReleases": 0,
     "becameFree": 0,
     "noLongerFree": 0,
-    "priceChanges": 0,
-    "availabilityAdded": 0,
+    "priceChanges": 5,
+    "availabilityAdded": 2,
     "availabilityRemoved": 0,
     "newOpenModels": 0,
     "deprecations": 0,
     "historicalChanges": 0,
     "modelUpdates": 0,
     "modelRemovals": 0,
-    "availabilityUpdates": 0
+    "availabilityUpdates": 5
   },
-  "highlights": [],
-  "modelChanges": [],
-  "availabilityChanges": [],
-  "pricingChanges": [],
+  "highlights": [
+    {
+      "id": "change:4a52d86ce54ea7e24bc74414:pricing",
+      "level": "fact",
+      "text": "Amazon Ergo (batch)'s token pricing changed on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:4856d38b002443e4c8cd26d9:pricing",
+      "level": "fact",
+      "text": "MiniMax: MiniMax M3.1 Flash's token pricing changed on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:18eaf1c96e2c99b096660281:pricing",
+      "level": "fact",
+      "text": "MoonshotAI: Kimi K3.1 Pro (TEE)'s token pricing changed on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:20e21c36882c63020fa0cf2a:pricing",
+      "level": "fact",
+      "text": "Qwen: Qwen3 30B A3B Instruct 2507's token pricing changed on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:a466bfc7c715b9617023f4fb:pricing",
+      "level": "fact",
+      "text": "MoonshotAI: Kimi Pro Latest (TEE)'s token pricing changed on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:3a13baa6f2b00213954edbf9",
+      "level": "fact",
+      "text": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE) was added to the tracked model catalog.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:0e82a2c8d8041ecfc174e816",
+      "level": "fact",
+      "text": "Qwen: Qwen3 Coder Next (TEE) was added to the tracked model catalog.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:26f7beeffdb0bef1da066797",
+      "level": "fact",
+      "text": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE) became available on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "change:9f7725d3b8de3a8f81e4d36d",
+      "level": "fact",
+      "text": "Qwen: Qwen3 Coder Next (TEE) became available on openrouter.",
+      "url": "https://openrouter.ai/api/v1/models"
+    }
+  ],
+  "modelChanges": [
+    {
+      "dataset": "models",
+      "entityId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "hfId",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "openrouter/qwen/qwen3-30b-a3b-instruct-2507:tee",
+          "qwen/qwen3-30b-a3b-instruct-2507:tee"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 262144,
+        "hfId": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+        "identity": "unknown",
+        "modalities": [
+          "text"
+        ],
+        "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:3a13baa6f2b00213954edbf9"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:qwen/qwen3-coder-next:tee",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "hfId",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "openrouter/qwen/qwen3-coder-next:tee",
+          "qwen/qwen3-coder-next:tee"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 262144,
+        "hfId": "Qwen/Qwen3-Coder-Next",
+        "identity": "unknown",
+        "modalities": [
+          "text"
+        ],
+        "name": "Qwen: Qwen3 Coder Next (TEE)",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3-coder-next:tee",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:0e82a2c8d8041ecfc174e816"
+    }
+  ],
+  "availabilityChanges": [
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:amazon/ergo-1.0:batch",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.48500000000000004,
+          "output": 1.466,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.5,
+          "output": 1.286,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:amazon/ergo-1.0:batch",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:4a52d86ce54ea7e24bc74414"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:minimax/minimax-m3.1-flash",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.0075,
+          "currency": "USD",
+          "input": 0.075,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:minimax/minimax-m3.1-flash",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:4856d38b002443e4c8cd26d9"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:moonshotai/kimi-k3.1-pro:tee",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.39999999999999997,
+          "currency": "USD",
+          "input": 4,
+          "output": 20,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.19999999999999998,
+          "currency": "USD",
+          "input": 2,
+          "output": 10,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:moonshotai/kimi-k3.1-pro:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:18eaf1c96e2c99b096660281"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.09999999999999999,
+          "currency": "USD",
+          "input": 0.09999999999999999,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.09999999999999999,
+          "currency": "USD",
+          "input": 0.09,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:20e21c36882c63020fa0cf2a"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 262144,
+        "free": false,
+        "modalities": [
+          "text"
+        ],
+        "modelId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+        "pricing": {
+          "cachedInput": 0.049999999999999996,
+          "currency": "USD",
+          "input": 0.09999999999999999,
+          "output": 0.32,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:26f7beeffdb0bef1da066797"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3-coder-next:tee",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 262144,
+        "free": false,
+        "modalities": [
+          "text"
+        ],
+        "modelId": "openrouter:qwen/qwen3-coder-next:tee",
+        "pricing": {
+          "cachedInput": 0.0495,
+          "currency": "USD",
+          "input": 0.11,
+          "output": 0.7999999999999999,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "qwen/qwen3-coder-next:tee",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3-coder-next:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:9f7725d3b8de3a8f81e4d36d"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:~moonshotai/kimi-pro-latest:tee",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.39999999999999997,
+          "currency": "USD",
+          "input": 4,
+          "output": 20,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.19999999999999998,
+          "currency": "USD",
+          "input": 2,
+          "output": 10,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:~moonshotai/kimi-pro-latest:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:a466bfc7c715b9617023f4fb"
+    }
+  ],
+  "pricingChanges": [
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:amazon/ergo-1.0:batch",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "cachedInput": 0.015,
+        "currency": "USD",
+        "input": 0.48500000000000004,
+        "output": 1.466,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.015,
+        "currency": "USD",
+        "input": 0.5,
+        "output": 1.286,
+        "unit": "1M tokens"
+      },
+      "type": "price_change",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:amazon/ergo-1.0:batch",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:4a52d86ce54ea7e24bc74414:pricing"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:minimax/minimax-m3.1-flash",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "cachedInput": 0.015,
+        "currency": "USD",
+        "input": 0.15,
+        "output": 0.6,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.0075,
+        "currency": "USD",
+        "input": 0.075,
+        "output": 0.3,
+        "unit": "1M tokens"
+      },
+      "type": "price_change",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:minimax/minimax-m3.1-flash",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:4856d38b002443e4c8cd26d9:pricing"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:moonshotai/kimi-k3.1-pro:tee",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "cachedInput": 0.39999999999999997,
+        "currency": "USD",
+        "input": 4,
+        "output": 20,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.19999999999999998,
+        "currency": "USD",
+        "input": 2,
+        "output": 10,
+        "unit": "1M tokens"
+      },
+      "type": "price_change",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:moonshotai/kimi-k3.1-pro:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:18eaf1c96e2c99b096660281:pricing"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "cachedInput": 0.09999999999999999,
+        "currency": "USD",
+        "input": 0.09999999999999999,
+        "output": 0.3,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.09999999999999999,
+        "currency": "USD",
+        "input": 0.09,
+        "output": 0.3,
+        "unit": "1M tokens"
+      },
+      "type": "price_change",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:20e21c36882c63020fa0cf2a:pricing"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:~moonshotai/kimi-pro-latest:tee",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "cachedInput": 0.39999999999999997,
+        "currency": "USD",
+        "input": 4,
+        "output": 20,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.19999999999999998,
+        "currency": "USD",
+        "input": 2,
+        "output": 10,
+        "unit": "1M tokens"
+      },
+      "type": "price_change",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:~moonshotai/kimi-pro-latest:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:a466bfc7c715b9617023f4fb:pricing"
+    }
+  ],
   "openModelChanges": [],
   "historicalChanges": [],
   "changeLog": [
@@ -223701,6 +224319,411 @@
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
       "id": "change:e450da727e555cf595fdf8d0"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "hfId",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "openrouter/qwen/qwen3-30b-a3b-instruct-2507:tee",
+          "qwen/qwen3-30b-a3b-instruct-2507:tee"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 262144,
+        "hfId": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+        "identity": "unknown",
+        "modalities": [
+          "text"
+        ],
+        "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:3a13baa6f2b00213954edbf9"
+    },
+    {
+      "dataset": "models",
+      "entityId": "openrouter:qwen/qwen3-coder-next:tee",
+      "operation": "added",
+      "fields": [
+        "aliases",
+        "baseModels",
+        "confidence",
+        "context",
+        "hfId",
+        "identity",
+        "modalities",
+        "name",
+        "openness",
+        "provider",
+        "sources",
+        "structuredOutput",
+        "tools",
+        "type"
+      ],
+      "before": null,
+      "after": {
+        "aliases": [
+          "openrouter/qwen/qwen3-coder-next:tee",
+          "qwen/qwen3-coder-next:tee"
+        ],
+        "baseModels": [],
+        "confidence": "official",
+        "context": 262144,
+        "hfId": "Qwen/Qwen3-Coder-Next",
+        "identity": "unknown",
+        "modalities": [
+          "text"
+        ],
+        "name": "Qwen: Qwen3 Coder Next (TEE)",
+        "openness": "unknown",
+        "provider": "Unknown",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter catalog metadata for this provider-scoped endpoint; not maker attribution or release evidence",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "structuredOutput": true,
+        "tools": true,
+        "type": "model"
+      },
+      "type": "model_added",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3-coder-next:tee",
+      "provider": "Unknown",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:0e82a2c8d8041ecfc174e816"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:amazon/ergo-1.0:batch",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.48500000000000004,
+          "output": 1.466,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.5,
+          "output": 1.286,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:amazon/ergo-1.0:batch",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:4a52d86ce54ea7e24bc74414"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:minimax/minimax-m3.1-flash",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.0075,
+          "currency": "USD",
+          "input": 0.075,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:minimax/minimax-m3.1-flash",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:4856d38b002443e4c8cd26d9"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:moonshotai/kimi-k3.1-pro:tee",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.39999999999999997,
+          "currency": "USD",
+          "input": 4,
+          "output": 20,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.19999999999999998,
+          "currency": "USD",
+          "input": 2,
+          "output": 10,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:moonshotai/kimi-k3.1-pro:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:18eaf1c96e2c99b096660281"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.09999999999999999,
+          "currency": "USD",
+          "input": 0.09999999999999999,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.09999999999999999,
+          "currency": "USD",
+          "input": 0.09,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:20e21c36882c63020fa0cf2a"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 262144,
+        "free": false,
+        "modalities": [
+          "text"
+        ],
+        "modelId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+        "pricing": {
+          "cachedInput": 0.049999999999999996,
+          "currency": "USD",
+          "input": 0.09999999999999999,
+          "output": 0.32,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3-30b-a3b-instruct-2507:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:26f7beeffdb0bef1da066797"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:qwen/qwen3-coder-next:tee",
+      "operation": "added",
+      "fields": [
+        "confidence",
+        "context",
+        "free",
+        "modalities",
+        "modelId",
+        "pricing",
+        "provider",
+        "providerModelId",
+        "sources",
+        "status",
+        "structuredOutput",
+        "tools"
+      ],
+      "before": null,
+      "after": {
+        "confidence": "official",
+        "context": 262144,
+        "free": false,
+        "modalities": [
+          "text"
+        ],
+        "modelId": "openrouter:qwen/qwen3-coder-next:tee",
+        "pricing": {
+          "cachedInput": 0.0495,
+          "currency": "USD",
+          "input": 0.11,
+          "output": 0.7999999999999999,
+          "unit": "1M tokens"
+        },
+        "provider": "openrouter",
+        "providerModelId": "qwen/qwen3-coder-next:tee",
+        "sources": [
+          {
+            "confidence": "official",
+            "label": "Official OpenRouter model catalog availability and token pricing",
+            "url": "https://openrouter.ai/api/v1/models"
+          }
+        ],
+        "status": "available",
+        "structuredOutput": true,
+        "tools": true
+      },
+      "type": "availability_added",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:qwen/qwen3-coder-next:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:9f7725d3b8de3a8f81e4d36d"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:~moonshotai/kimi-pro-latest:tee",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.39999999999999997,
+          "currency": "USD",
+          "input": 4,
+          "output": 20,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.19999999999999998,
+          "currency": "USD",
+          "input": 2,
+          "output": 10,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2026-12-26",
+      "observedAt": "2026-12-26",
+      "modelId": "openrouter:~moonshotai/kimi-pro-latest:tee",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:a466bfc7c715b9617023f4fb"
     }
   ],
   "watchlist": [
@@ -223743,16 +224766,16 @@
     "failedSources": 10
   },
   "snapshot": {
-    "trackedModels": 1185,
-    "canonicalModels": 1080,
-    "availableEndpoints": 539,
+    "trackedModels": 1187,
+    "canonicalModels": 1082,
+    "availableEndpoints": 541,
     "freeEndpoints": 18,
-    "paidEndpoints": 466,
+    "paidEndpoints": 468,
     "openModels": 114,
     "openSource": 107,
     "openWeights": 7,
     "proprietary": 0,
-    "unknownOpenness": 966,
+    "unknownOpenness": 968,
     "providers": 9,
     "notableReleasesThisYear": 8,
     "notableReleasesThisMonth": 0
