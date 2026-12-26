@@ -8832,7 +8832,7 @@
     "modelId": "openrouter:~moonshotai/kimi-latest:tee",
     "provider": "openrouter",
     "providerModelId": "~moonshotai/kimi-latest:tee",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 1048576,
     "reasoning": true,
@@ -8862,7 +8862,8 @@
     ],
     "firstSeen": "2026-12-19",
     "lastChecked": "2026-12-26",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-12-26"
   },
   {
     "id": "openrouter:~moonshotai/kimi-pro-latest",
@@ -18774,6 +18775,41 @@
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },
   {
+    "id": "openrouter:mistralai/mistral-nemo:tee",
+    "modelId": "openrouter:mistralai/mistral-nemo:tee",
+    "provider": "openrouter",
+    "providerModelId": "mistralai/mistral-nemo:tee",
+    "status": "available",
+    "free": false,
+    "context": 131072,
+    "reasoning": null,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "text"
+    ],
+    "pricing": {
+      "input": 0.03,
+      "output": 0.03,
+      "cachedInput": 0.015,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-26"
+      }
+    ],
+    "firstSeen": "2026-12-26",
+    "lastChecked": "2026-12-26",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
     "id": "openrouter:mistralai/mistral-saba",
     "modelId": "openrouter:mistralai/mistral-saba",
     "provider": "openrouter",
@@ -19468,7 +19504,7 @@
     "modelId": "openrouter:moonshotai/kimi-k3:tee",
     "provider": "openrouter",
     "providerModelId": "moonshotai/kimi-k3:tee",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 1048576,
     "reasoning": true,
@@ -19498,7 +19534,8 @@
     ],
     "firstSeen": "2026-12-19",
     "lastChecked": "2026-12-26",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-12-26"
   },
   {
     "id": "openrouter:moonshotai/kimi-k3.1-pro",
@@ -26902,6 +26939,42 @@
       }
     ],
     "firstSeen": "2026-09-18",
+    "lastChecked": "2026-12-26",
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+  },
+  {
+    "id": "openrouter:qwen/qwen3-vl-30b-a3b-instruct:tee",
+    "modelId": "openrouter:qwen/qwen3-vl-30b-a3b-instruct:tee",
+    "provider": "openrouter",
+    "providerModelId": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+    "status": "available",
+    "free": false,
+    "context": 262144,
+    "reasoning": null,
+    "tools": true,
+    "structuredOutput": true,
+    "modalities": [
+      "image",
+      "text"
+    ],
+    "pricing": {
+      "input": 0.16999999999999998,
+      "output": 0.65,
+      "cachedInput": 0.08499999999999999,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-26"
+      }
+    ],
+    "firstSeen": "2026-12-26",
     "lastChecked": "2026-12-26",
     "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
   },

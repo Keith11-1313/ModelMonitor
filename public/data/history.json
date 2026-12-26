@@ -8950,6 +8950,31 @@
         }
       ],
       "removed": []
+    },
+    {
+      "date": "2026-12-26",
+      "provider": "openrouter",
+      "available": 493,
+      "free": 18,
+      "paid": 467,
+      "unknown": 8,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "openrouter:mistralai/mistral-nemo:tee",
+          "modelId": "openrouter:mistralai/mistral-nemo:tee",
+          "free": false
+        },
+        {
+          "id": "openrouter:qwen/qwen3-vl-30b-a3b-instruct:tee",
+          "modelId": "openrouter:qwen/qwen3-vl-30b-a3b-instruct:tee",
+          "free": false
+        }
+      ],
+      "removed": [
+        "openrouter:~moonshotai/kimi-latest:tee",
+        "openrouter:moonshotai/kimi-k3:tee"
+      ]
     }
   ]
 }
