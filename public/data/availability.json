@@ -10574,7 +10574,7 @@
     "modelId": "openrouter:anthropic/claude-opus-4.1:batch",
     "provider": "openrouter",
     "providerModelId": "anthropic/claude-opus-4.1:batch",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 200000,
     "reasoning": true,
@@ -10604,7 +10604,8 @@
     ],
     "firstSeen": "2026-09-18",
     "lastChecked": "2026-12-28",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-12-28"
   },
   {
     "id": "openrouter:anthropic/claude-opus-4.5",
@@ -12980,9 +12981,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.098,
-      "output": 0.29400000000000004,
-      "cachedInput": 0.0029,
+      "input": 0.04,
+      "output": 0.3,
+      "cachedInput": 0.0111,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -13566,7 +13567,7 @@
     "modelId": "openrouter:google/gemini-2.5-pro-preview",
     "provider": "openrouter",
     "providerModelId": "google/gemini-2.5-pro-preview",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 1048576,
     "reasoning": true,
@@ -13597,7 +13598,8 @@
     ],
     "firstSeen": "2026-09-18",
     "lastChecked": "2026-12-28",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-12-28"
   },
   {
     "id": "openrouter:google/gemini-2.5-pro:batch",
@@ -13758,7 +13760,7 @@
     "modelId": "openrouter:google/gemini-3-pro-image-preview",
     "provider": "openrouter",
     "providerModelId": "google/gemini-3-pro-image-preview",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 65536,
     "reasoning": true,
@@ -13787,7 +13789,8 @@
     ],
     "firstSeen": "2026-09-18",
     "lastChecked": "2026-12-28",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-12-28"
   },
   {
     "id": "openrouter:google/gemini-3.1-flash-image",
@@ -13830,7 +13833,7 @@
     "modelId": "openrouter:google/gemini-3.1-flash-image-preview",
     "provider": "openrouter",
     "providerModelId": "google/gemini-3.1-flash-image-preview",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 65536,
     "reasoning": true,
@@ -13859,7 +13862,8 @@
     ],
     "firstSeen": "2026-09-18",
     "lastChecked": "2026-12-28",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-12-28"
   },
   {
     "id": "openrouter:google/gemini-3.1-flash-lite",
@@ -13977,7 +13981,7 @@
     "modelId": "openrouter:google/gemini-3.1-flash-lite-preview",
     "provider": "openrouter",
     "providerModelId": "google/gemini-3.1-flash-lite-preview",
-    "status": "available",
+    "status": "removed",
     "free": false,
     "context": 1048576,
     "reasoning": true,
@@ -14009,7 +14013,8 @@
     ],
     "firstSeen": "2026-09-18",
     "lastChecked": "2026-12-28",
-    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement."
+    "notes": "OpenRouter free endpoints have zero token pricing but remain subject to account and provider rate limits. A free endpoint is not an unlimited entitlement.",
+    "removedAt": "2026-12-28"
   },
   {
     "id": "openrouter:google/gemini-3.1-flash-lite:batch",
@@ -15436,8 +15441,8 @@
       "video"
     ],
     "pricing": {
-      "input": 0.08900000000000001,
-      "output": 0.149,
+      "input": 0.19999999999999998,
+      "output": 0.39999999999999997,
       "cachedInput": 0.045,
       "cachedOutput": null,
       "currency": "USD",
@@ -17207,9 +17212,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.29,
+      "input": 0.3,
       "output": 1.2,
-      "cachedInput": 0.039,
+      "cachedInput": 0.04,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -18019,9 +18024,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cachedInput": 0.015,
+      "input": 0.075,
+      "output": 0.3,
+      "cachedInput": 0.0075,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -25564,7 +25569,7 @@
     "context": 127072,
     "reasoning": null,
     "tools": null,
-    "structuredOutput": null,
+    "structuredOutput": true,
     "modalities": [
       "image",
       "text"
@@ -25600,7 +25605,7 @@
     "context": 128000,
     "reasoning": true,
     "tools": null,
-    "structuredOutput": null,
+    "structuredOutput": true,
     "modalities": [
       "text"
     ],
@@ -25707,7 +25712,7 @@
     "context": 128000,
     "reasoning": true,
     "tools": null,
-    "structuredOutput": null,
+    "structuredOutput": true,
     "modalities": [
       "image",
       "text"
@@ -26636,8 +26641,8 @@
       "text"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
+      "input": 0.07,
+      "output": 0.28,
       "cachedInput": null,
       "cachedOutput": null,
       "currency": "USD",
@@ -28429,8 +28434,8 @@
       "video"
     ],
     "pricing": {
-      "input": 0.06,
-      "output": 0.36,
+      "input": 0.02,
+      "output": 0.15,
       "cachedInput": 0.003,
       "cachedOutput": null,
       "currency": "USD",

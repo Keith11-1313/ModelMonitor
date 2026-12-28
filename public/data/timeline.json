@@ -1,5 +1,65 @@
 [
   {
+    "id": "event:08f92438ac87334410c8f704",
+    "date": "2026-12-28",
+    "type": "price_change",
+    "modelId": "openrouter:meta/muse-glimmer-1.5",
+    "title": "price change: meta/muse-glimmer-1.5",
+    "provider": "openrouter",
+    "notable": false,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-28"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.29,
+        "output": 1.2,
+        "cachedInput": 0.039,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.3,
+        "output": 1.2,
+        "cachedInput": 0.04,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:15227829201c775f72fc88f2",
+    "date": "2026-12-28",
+    "type": "availability_removed",
+    "modelId": "openrouter:google/gemini-3-pro-image-preview",
+    "title": "availability removed: google/gemini-3-pro-image-preview",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-28"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
     "id": "event:1e664e5f4b962bab0ee71cb1",
     "date": "2026-12-28",
     "type": "price_change",
@@ -32,6 +92,66 @@
         "input": 0.098,
         "output": 0.29400000000000004,
         "cachedInput": 0.0029,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:209cb3bcd5a4887adcca8635",
+    "date": "2026-12-28",
+    "type": "availability_removed",
+    "modelId": "openrouter:anthropic/claude-opus-4.1:batch",
+    "title": "availability removed: anthropic/claude-opus-4.1:batch",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-28"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
+    "id": "event:2866aa44172001ce919d8527",
+    "date": "2026-12-28",
+    "type": "price_change",
+    "modelId": "openrouter:google/gemma-4-31b-it",
+    "title": "price change: google/gemma-4-31b-it",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-28"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.08900000000000001,
+        "output": 0.149,
+        "cachedInput": 0.045,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.19999999999999998,
+        "output": 0.39999999999999997,
+        "cachedInput": 0.045,
         "cachedOutput": null,
         "currency": "USD",
         "unit": "1M tokens"
@@ -117,6 +237,84 @@
     }
   },
   {
+    "id": "event:3be1291ae52f3588b07916da",
+    "date": "2026-12-28",
+    "type": "price_change",
+    "modelId": "openrouter:minimax/minimax-m3.1-flash",
+    "title": "price change: minimax/minimax-m3.1-flash",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-28"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6,
+        "cachedInput": 0.015,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.075,
+        "output": 0.3,
+        "cachedInput": 0.0075,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:45254219dbbabe51881c5313",
+    "date": "2026-12-28",
+    "type": "price_change",
+    "modelId": "openrouter:qwen/qwen3-coder-30b-a3b-instruct",
+    "title": "price change: qwen/qwen3-coder-30b-a3b-instruct",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-28"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.15,
+        "output": 0.6,
+        "cachedInput": null,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.07,
+        "output": 0.28,
+        "cachedInput": null,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
     "id": "event:4a77d57059434b1a1b320296",
     "date": "2026-12-28",
     "type": "price_change",
@@ -149,6 +347,66 @@
         "input": 0.08900000000000001,
         "output": 0.149,
         "cachedInput": 0.045,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:4b7bd34857d7e9acc92335ca",
+    "date": "2026-12-28",
+    "type": "availability_removed",
+    "modelId": "openrouter:google/gemini-3.1-flash-image-preview",
+    "title": "availability removed: google/gemini-3.1-flash-image-preview",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-28"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
+    "id": "event:597851b455b856cb4a83cf72",
+    "date": "2026-12-28",
+    "type": "price_change",
+    "modelId": "openrouter:deepseek/deepseek-v4.1-flash-1017",
+    "title": "price change: deepseek/deepseek-v4.1-flash-1017",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-28"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.098,
+        "output": 0.29400000000000004,
+        "cachedInput": 0.0029,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.04,
+        "output": 0.3,
+        "cachedInput": 0.0111,
         "cachedOutput": null,
         "currency": "USD",
         "unit": "1M tokens"
@@ -234,6 +492,45 @@
     }
   },
   {
+    "id": "event:8f4428fa413ef36b214649b5",
+    "date": "2026-12-28",
+    "type": "price_change",
+    "modelId": "openrouter:qwen/qwen4-35b-a3b",
+    "title": "price change: qwen/qwen4-35b-a3b",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-28"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.06,
+        "output": 0.36,
+        "cachedInput": 0.003,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.02,
+        "output": 0.15,
+        "cachedInput": 0.003,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
     "id": "event:974d35c9f17aa1b25941d0ce",
     "date": "2026-12-28",
     "type": "price_change",
@@ -312,6 +609,27 @@
     }
   },
   {
+    "id": "event:d6394020d35a642da70ea108",
+    "date": "2026-12-28",
+    "type": "availability_removed",
+    "modelId": "openrouter:google/gemini-2.5-pro-preview",
+    "title": "availability removed: google/gemini-2.5-pro-preview",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-28"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
+  },
+  {
     "id": "event:e2d05e5bd7dbe70fc344ff9d",
     "date": "2026-12-28",
     "type": "price_change",
@@ -349,6 +667,27 @@
         "unit": "1M tokens"
       }
     }
+  },
+  {
+    "id": "event:e75a9f5b4cf272b263685ff9",
+    "date": "2026-12-28",
+    "type": "availability_removed",
+    "modelId": "openrouter:google/gemini-3.1-flash-lite-preview",
+    "title": "availability removed: google/gemini-3.1-flash-lite-preview",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-28"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "available",
+    "after": "removed"
   },
   {
     "id": "event:fdec79080cebd00123d7f020",
