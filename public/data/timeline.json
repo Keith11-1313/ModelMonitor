@@ -462,6 +462,45 @@
     }
   },
   {
+    "id": "event:5804be2dd88c3e009b1f6106",
+    "date": "2026-12-30",
+    "type": "price_change",
+    "modelId": "openrouter:google/gemma-4-31b-it",
+    "title": "price change: google/gemma-4-31b-it",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-30"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.061000000000000006,
+        "output": 0.103,
+        "cachedInput": 0.031,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.087,
+        "output": 0.14600000000000002,
+        "cachedInput": 0.044,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
     "id": "event:5b061063fd9f73ff92b47a7d",
     "date": "2026-12-30",
     "type": "price_change",
@@ -845,6 +884,45 @@
         "input": 0.07740000000000001,
         "output": 1.554,
         "cachedInput": 0.0765,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "event:e2f96563e36e0b6f649ac25c",
+    "date": "2026-12-30",
+    "type": "price_change",
+    "modelId": "openrouter:deepseek/deepseek-v4-pro",
+    "title": "price change: deepseek/deepseek-v4-pro",
+    "provider": "openrouter",
+    "notable": false,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2026-12-30"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.8999999999999999,
+        "output": 1.7,
+        "cachedInput": 0.08,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.89908,
+        "output": 1.79816,
+        "cachedInput": 0.07448,
         "cachedOutput": null,
         "currency": "USD",
         "unit": "1M tokens"
