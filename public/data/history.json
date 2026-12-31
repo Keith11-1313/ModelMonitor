@@ -9150,6 +9150,27 @@
       "baseline": false,
       "upsert": [],
       "removed": []
+    },
+    {
+      "date": "2026-12-31",
+      "provider": "openrouter",
+      "available": 489,
+      "free": 18,
+      "paid": 463,
+      "unknown": 8,
+      "baseline": false,
+      "upsert": [
+        {
+          "id": "openrouter:z-ai/glm-5.4:tee",
+          "modelId": "openrouter:z-ai/glm-5.4:tee",
+          "free": false
+        }
+      ],
+      "removed": [
+        "openrouter:microsoft/phi-4",
+        "openrouter:mistralai/codestral-2508",
+        "openrouter:mistralai/codestral-2508:batch"
+      ]
     }
   ]
 }
