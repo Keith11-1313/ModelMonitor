@@ -2199,7 +2199,7 @@
     "sources": [
       {
         "url": "https://models.dev/api.json",
-        "label": "Secondary catalog prices; not verified official pricing",
+        "label": "Secondary catalog capabilities; exact provider model ID",
         "confidence": "observed",
         "lastChecked": "2027-01-01"
       },
@@ -2207,7 +2207,7 @@
         "url": "https://opencode.ai/docs/zen/",
         "label": "Official published Zen token prices",
         "confidence": "official",
-        "lastChecked": "2026-11-09"
+        "lastChecked": "2027-01-01"
       },
       {
         "url": "https://opencode.ai/zen/v1/models",
@@ -2250,7 +2250,7 @@
     "sources": [
       {
         "url": "https://models.dev/api.json",
-        "label": "Secondary catalog prices; not verified official pricing",
+        "label": "Secondary catalog capabilities; exact provider model ID",
         "confidence": "observed",
         "lastChecked": "2027-01-01"
       },
@@ -2258,7 +2258,7 @@
         "url": "https://opencode.ai/docs/zen/",
         "label": "Official published Zen token prices",
         "confidence": "official",
-        "lastChecked": "2026-11-09"
+        "lastChecked": "2027-01-01"
       },
       {
         "url": "https://opencode.ai/zen/v1/models",
@@ -2301,7 +2301,7 @@
     "sources": [
       {
         "url": "https://models.dev/api.json",
-        "label": "Secondary catalog prices; not verified official pricing",
+        "label": "Secondary catalog capabilities; exact provider model ID",
         "confidence": "observed",
         "lastChecked": "2027-01-01"
       },
@@ -2309,7 +2309,7 @@
         "url": "https://opencode.ai/docs/zen/",
         "label": "Official published Zen token prices",
         "confidence": "official",
-        "lastChecked": "2026-11-09"
+        "lastChecked": "2027-01-01"
       },
       {
         "url": "https://opencode.ai/zen/v1/models",
@@ -5476,15 +5476,28 @@
     "provider": "opencode",
     "providerModelId": "jev-1.16",
     "status": "available",
-    "free": null,
+    "free": false,
     "context": null,
     "reasoning": null,
     "tools": null,
     "structuredOutput": null,
     "modalities": [],
-    "pricing": null,
+    "pricing": {
+      "input": 0.042,
+      "output": 0,
+      "cachedInput": null,
+      "cachedOutput": null,
+      "currency": "USD",
+      "unit": "1M tokens"
+    },
     "confidence": "official",
     "sources": [
+      {
+        "url": "https://opencode.ai/docs/zen/",
+        "label": "Official published Zen token prices",
+        "confidence": "official",
+        "lastChecked": "2027-01-01"
+      },
       {
         "url": "https://opencode.ai/zen/v1/models",
         "label": "Official Zen membership; not maker attribution or release date",
@@ -8479,9 +8492,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cachedInput": 0.003,
+      "input": 0.03,
+      "output": 0.12,
+      "cachedInput": 0.0006,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -9755,8 +9768,8 @@
       "text"
     ],
     "pricing": {
-      "input": 0.44,
-      "output": 1.317,
+      "input": 0.40900000000000003,
+      "output": 1.226,
       "cachedInput": 0.015,
       "cachedOutput": null,
       "currency": "USD",
@@ -12997,9 +13010,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.049999999999999996,
-      "output": 0.24,
-      "cachedInput": 0.024,
+      "input": 0.13,
+      "output": 0.59,
+      "cachedInput": 0.002,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -13141,9 +13154,9 @@
       "text"
     ],
     "pricing": {
-      "input": 0.15,
-      "output": 0.6,
-      "cachedInput": 0.003,
+      "input": 0.03,
+      "output": 0.12,
+      "cachedInput": 0.0006,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -15382,9 +15395,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.0455,
-      "output": 0.221,
-      "cachedInput": 0.02275,
+      "input": 0.032878,
+      "output": 0.12055300000000001,
+      "cachedInput": 0.009225,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -15493,9 +15506,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.059,
-      "output": 0.098,
-      "cachedInput": 0.029,
+      "input": 0.079,
+      "output": 0.13199999999999998,
+      "cachedInput": 0.039,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -18077,9 +18090,9 @@
       "video"
     ],
     "pricing": {
-      "input": 0.075,
-      "output": 0.3,
-      "cachedInput": 0.0075,
+      "input": 0.15,
+      "output": 0.6,
+      "cachedInput": 0.015,
       "cachedOutput": null,
       "currency": "USD",
       "unit": "1M tokens"
@@ -24816,8 +24829,8 @@
       "text"
     ],
     "pricing": {
-      "input": 0.16999999999999998,
-      "output": 0.36,
+      "input": 0.07,
+      "output": 0.19999999999999998,
       "cachedInput": 0.09,
       "cachedOutput": null,
       "currency": "USD",
@@ -27346,8 +27359,8 @@
       "video"
     ],
     "pricing": {
-      "input": 0.26,
-      "output": 2.6,
+      "input": 0.195,
+      "output": 1.56,
       "cachedInput": 0.27,
       "cachedOutput": null,
       "currency": "USD",
