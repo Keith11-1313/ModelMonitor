@@ -78,6 +78,45 @@
     }
   },
   {
+    "id": "event:5e5e5174c4621a2ced2b1747",
+    "date": "2027-01-02",
+    "type": "price_change",
+    "modelId": "openrouter:google/gemma-4-31b-it",
+    "title": "price change: google/gemma-4-31b-it",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2027-01-02"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.059,
+        "output": 0.098,
+        "cachedInput": 0.029,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.083,
+        "output": 0.14,
+        "cachedInput": 0.041999999999999996,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
     "id": "event:7878c4577458cc45f3b2b2ee",
     "date": "2027-01-02",
     "type": "price_change",
@@ -154,6 +193,27 @@
         "unit": "1M tokens"
       }
     }
+  },
+  {
+    "id": "event:b12273f83e284d651e83cad2",
+    "date": "2027-01-02",
+    "type": "availability_added",
+    "modelId": "openrouter:upstage/solar-mini4",
+    "title": "availability added: upstage/solar-mini4",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2027-01-02"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": "removed",
+    "after": "available"
   },
   {
     "id": "event:c6dcc6fa711ca07d68a59bc8",
@@ -271,6 +331,64 @@
         "unit": "1M tokens"
       }
     }
+  },
+  {
+    "id": "event:ffd1bf45aeb831a5e8097051",
+    "date": "2027-01-02",
+    "type": "price_change",
+    "modelId": "openrouter:deepseek/deepseek-v4.1-flash",
+    "title": "price change: deepseek/deepseek-v4.1-flash",
+    "provider": "openrouter",
+    "notable": true,
+    "confidence": "official",
+    "sources": [
+      {
+        "url": "https://openrouter.ai/api/v1/models",
+        "label": "Official OpenRouter model catalog availability and token pricing",
+        "confidence": "official",
+        "lastChecked": "2027-01-02"
+      }
+    ],
+    "description": "Observed by ModelMonitor on this date; not an asserted launch date.",
+    "before": {
+      "pricing": {
+        "input": 0.049999999999999996,
+        "output": 0.24,
+        "cachedInput": 0.024,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    },
+    "after": {
+      "pricing": {
+        "input": 0.13,
+        "output": 0.59,
+        "cachedInput": 0.002,
+        "cachedOutput": null,
+        "currency": "USD",
+        "unit": "1M tokens"
+      }
+    }
+  },
+  {
+    "id": "history:df3274a4255dcb0bfbccea17",
+    "date": "2027-01-02",
+    "type": "repository_created",
+    "modelId": "hf:nvidia/gr00t2-robodojo",
+    "title": "repository created: gr00t2-robodojo",
+    "provider": "NVIDIA",
+    "notable": false,
+    "confidence": "official",
+    "description": "Hugging Face repository creation date, not a verified model launch. Derivative checkpoints remain separate from foundation releases.",
+    "sources": [
+      {
+        "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+        "label": "Official organization model card and Hub metadata",
+        "confidence": "official",
+        "lastChecked": "2027-01-02"
+      }
+    ]
   },
   {
     "id": "event:05734ee8e921ddbeb1940f17",
