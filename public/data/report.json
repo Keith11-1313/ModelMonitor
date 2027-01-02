@@ -5,105 +5,41 @@
   "periodStart": "2027-01-02",
   "periodEnd": "2027-01-02",
   "summary": {
-    "newModels": 1,
+    "newModels": 0,
     "newNotableReleases": 0,
     "becameFree": 0,
     "noLongerFree": 0,
-    "priceChanges": 2,
-    "availabilityAdded": 1,
+    "priceChanges": 3,
+    "availabilityAdded": 0,
     "availabilityRemoved": 0,
     "newOpenModels": 0,
     "deprecations": 0,
     "historicalChanges": 0,
     "modelUpdates": 0,
     "modelRemovals": 0,
-    "availabilityUpdates": 2
+    "availabilityUpdates": 3
   },
   "highlights": [
     {
-      "id": "change:b17665ac8600e29f0a079ed5:pricing",
+      "id": "change:dd73d11ab90d70351d23c643:pricing",
       "level": "fact",
       "text": "DeepSeek: DeepSeek V4.1 Flash's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:7ed76c15d0d8e22171553fb7:pricing",
+      "id": "change:16bb61c2815979c548799cf9:pricing",
       "level": "fact",
-      "text": "Google: Gemma 4 31B's token pricing changed on openrouter.",
+      "text": "MiniMax: MiniMax M3.1 Flash's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "id": "change:16a1e045c621fd2a9eb12cbf",
+      "id": "change:1fa122a493306942edf98039:pricing",
       "level": "fact",
-      "text": "gr00t2-robodojo was added to the tracked model catalog.",
-      "url": "https://huggingface.co/nvidia/gr00t2-robodojo"
-    },
-    {
-      "id": "change:c1b2f97ab63d570d20dcf7cf",
-      "level": "fact",
-      "text": "Upstage: Solar Mini 4 became available on openrouter.",
+      "text": "Z.ai: GLM 5.2's token pricing changed on openrouter.",
       "url": "https://openrouter.ai/api/v1/models"
     }
   ],
-  "modelChanges": [
-    {
-      "dataset": "models",
-      "entityId": "hf:nvidia/gr00t2-robodojo",
-      "operation": "added",
-      "fields": [
-        "aliases",
-        "architecture",
-        "baseModels",
-        "confidence",
-        "dateBasis",
-        "hfId",
-        "identity",
-        "license",
-        "modalities",
-        "name",
-        "openness",
-        "parameters",
-        "provider",
-        "sources",
-        "type"
-      ],
-      "before": null,
-      "after": {
-        "aliases": [
-          "nvidia/gr00t2-robodojo"
-        ],
-        "architecture": "GrootN2",
-        "baseModels": [],
-        "confidence": "official",
-        "dateBasis": "repository_creation_not_release",
-        "hfId": "nvidia/gr00t2-robodojo",
-        "identity": "known",
-        "license": "other",
-        "modalities": [],
-        "name": "gr00t2-robodojo",
-        "openness": "unknown",
-        "parameters": 11200211464,
-        "provider": "NVIDIA",
-        "sources": [
-          {
-            "confidence": "official",
-            "label": "Official organization model card and Hub metadata",
-            "url": "https://huggingface.co/nvidia/gr00t2-robodojo"
-          }
-        ],
-        "type": "model"
-      },
-      "type": "model_added",
-      "date": "2027-01-02",
-      "observedAt": "2027-01-02",
-      "modelId": "hf:nvidia/gr00t2-robodojo",
-      "provider": "NVIDIA",
-      "confidence": "official",
-      "level": "fact",
-      "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
-      "id": "change:16a1e045c621fd2a9eb12cbf"
-    }
-  ],
+  "modelChanges": [],
   "availabilityChanges": [
     {
       "dataset": "availability",
@@ -114,19 +50,19 @@
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.024,
+          "cachedInput": 0.002,
           "currency": "USD",
-          "input": 0.049999999999999996,
-          "output": 0.24,
+          "input": 0.13,
+          "output": 0.59,
           "unit": "1M tokens"
         }
       },
       "after": {
         "pricing": {
-          "cachedInput": 0.002,
+          "cachedInput": 0.024,
           "currency": "USD",
-          "input": 0.13,
-          "output": 0.59,
+          "input": 0.049999999999999996,
+          "output": 0.24,
           "unit": "1M tokens"
         }
       },
@@ -138,65 +74,77 @@
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:b17665ac8600e29f0a079ed5"
+      "id": "change:dd73d11ab90d70351d23c643"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:google/gemma-4-31b-it",
+      "entityId": "openrouter:minimax/minimax-m3.1-flash",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
         "pricing": {
-          "cachedInput": 0.029,
+          "cachedInput": 0.015,
           "currency": "USD",
-          "input": 0.059,
-          "output": 0.098,
+          "input": 0.15,
+          "output": 0.6,
           "unit": "1M tokens"
         }
       },
       "after": {
         "pricing": {
-          "cachedInput": 0.041999999999999996,
+          "cachedInput": 0.0075,
           "currency": "USD",
-          "input": 0.083,
-          "output": 0.14,
+          "input": 0.075,
+          "output": 0.3,
           "unit": "1M tokens"
         }
       },
       "type": "availability_updated",
       "date": "2027-01-02",
       "observedAt": "2027-01-02",
-      "modelId": "openrouter:google/gemma-4-31b-it",
+      "modelId": "openrouter:minimax/minimax-m3.1-flash",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:7ed76c15d0d8e22171553fb7"
+      "id": "change:16bb61c2815979c548799cf9"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:upstage/solar-mini4",
+      "entityId": "openrouter:z-ai/glm-5.2",
       "operation": "updated",
       "fields": [
-        "status"
+        "pricing"
       ],
       "before": {
-        "status": "removed"
+        "pricing": {
+          "cachedInput": 0.055,
+          "currency": "USD",
+          "input": 0.065,
+          "output": 5.2,
+          "unit": "1M tokens"
+        }
       },
       "after": {
-        "status": "available"
+        "pricing": {
+          "cachedInput": 0.0715,
+          "currency": "USD",
+          "input": 0.08449999999999999,
+          "output": 4.68,
+          "unit": "1M tokens"
+        }
       },
-      "type": "availability_added",
+      "type": "availability_updated",
       "date": "2027-01-02",
       "observedAt": "2027-01-02",
-      "modelId": "openrouter:upstage/solar-mini4",
+      "modelId": "openrouter:z-ai/glm-5.2",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:c1b2f97ab63d570d20dcf7cf"
+      "id": "change:1fa122a493306942edf98039"
     }
   ],
   "pricingChanges": [
@@ -208,17 +156,17 @@
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.024,
-        "currency": "USD",
-        "input": 0.049999999999999996,
-        "output": 0.24,
-        "unit": "1M tokens"
-      },
-      "after": {
         "cachedInput": 0.002,
         "currency": "USD",
         "input": 0.13,
         "output": 0.59,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.024,
+        "currency": "USD",
+        "input": 0.049999999999999996,
+        "output": 0.24,
         "unit": "1M tokens"
       },
       "type": "price_change",
@@ -229,38 +177,69 @@
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:b17665ac8600e29f0a079ed5:pricing"
+      "id": "change:dd73d11ab90d70351d23c643:pricing"
     },
     {
       "dataset": "availability",
-      "entityId": "openrouter:google/gemma-4-31b-it",
+      "entityId": "openrouter:minimax/minimax-m3.1-flash",
       "operation": "updated",
       "fields": [
         "pricing"
       ],
       "before": {
-        "cachedInput": 0.029,
+        "cachedInput": 0.015,
         "currency": "USD",
-        "input": 0.059,
-        "output": 0.098,
+        "input": 0.15,
+        "output": 0.6,
         "unit": "1M tokens"
       },
       "after": {
-        "cachedInput": 0.041999999999999996,
+        "cachedInput": 0.0075,
         "currency": "USD",
-        "input": 0.083,
-        "output": 0.14,
+        "input": 0.075,
+        "output": 0.3,
         "unit": "1M tokens"
       },
       "type": "price_change",
       "date": "2027-01-02",
       "observedAt": "2027-01-02",
-      "modelId": "openrouter:google/gemma-4-31b-it",
+      "modelId": "openrouter:minimax/minimax-m3.1-flash",
       "provider": "openrouter",
       "confidence": "official",
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
-      "id": "change:7ed76c15d0d8e22171553fb7:pricing"
+      "id": "change:16bb61c2815979c548799cf9:pricing"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:z-ai/glm-5.2",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "cachedInput": 0.055,
+        "currency": "USD",
+        "input": 0.065,
+        "output": 5.2,
+        "unit": "1M tokens"
+      },
+      "after": {
+        "cachedInput": 0.0715,
+        "currency": "USD",
+        "input": 0.08449999999999999,
+        "output": 4.68,
+        "unit": "1M tokens"
+      },
+      "type": "price_change",
+      "date": "2027-01-02",
+      "observedAt": "2027-01-02",
+      "modelId": "openrouter:z-ai/glm-5.2",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:1fa122a493306942edf98039:pricing"
     }
   ],
   "openModelChanges": [],
@@ -231164,6 +231143,111 @@
       "level": "fact",
       "url": "https://openrouter.ai/api/v1/models",
       "id": "change:c1b2f97ab63d570d20dcf7cf"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:deepseek/deepseek-v4.1-flash",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.002,
+          "currency": "USD",
+          "input": 0.13,
+          "output": 0.59,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.024,
+          "currency": "USD",
+          "input": 0.049999999999999996,
+          "output": 0.24,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2027-01-02",
+      "observedAt": "2027-01-02",
+      "modelId": "openrouter:deepseek/deepseek-v4.1-flash",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:dd73d11ab90d70351d23c643"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:minimax/minimax-m3.1-flash",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.015,
+          "currency": "USD",
+          "input": 0.15,
+          "output": 0.6,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.0075,
+          "currency": "USD",
+          "input": 0.075,
+          "output": 0.3,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2027-01-02",
+      "observedAt": "2027-01-02",
+      "modelId": "openrouter:minimax/minimax-m3.1-flash",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:16bb61c2815979c548799cf9"
+    },
+    {
+      "dataset": "availability",
+      "entityId": "openrouter:z-ai/glm-5.2",
+      "operation": "updated",
+      "fields": [
+        "pricing"
+      ],
+      "before": {
+        "pricing": {
+          "cachedInput": 0.055,
+          "currency": "USD",
+          "input": 0.065,
+          "output": 5.2,
+          "unit": "1M tokens"
+        }
+      },
+      "after": {
+        "pricing": {
+          "cachedInput": 0.0715,
+          "currency": "USD",
+          "input": 0.08449999999999999,
+          "output": 4.68,
+          "unit": "1M tokens"
+        }
+      },
+      "type": "availability_updated",
+      "date": "2027-01-02",
+      "observedAt": "2027-01-02",
+      "modelId": "openrouter:z-ai/glm-5.2",
+      "provider": "openrouter",
+      "confidence": "official",
+      "level": "fact",
+      "url": "https://openrouter.ai/api/v1/models",
+      "id": "change:1fa122a493306942edf98039"
     }
   ],
   "watchlist": [
